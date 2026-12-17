@@ -1,0 +1,3469 @@
+{
+  "schema_version": 1,
+  "conference": "genai-creativity-cycle-2023",
+  "session": "2023-09-13_07_diversity-and-cultural-identity",
+  "extracted_at": "2026-12-17T12:00:00+11:00",
+  "extracted_by": "claude-opus-5-5",
+  "sources": [
+    {
+      "path": "summaries/2023-09-13_07_diversity-and-cultural-identity.md",
+      "sha256": "d1b74e5b4a55f29d"
+    },
+    {
+      "path": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+      "sha256": "9aa2a8d74bcb7424"
+    }
+  ],
+  "coverage_notes": "Full ~43-minute panel from a machine-generated publisher transcript; no slides. Name corrections from corpus.json: 'Alison check ... marason' = Allison Sherrick, 'Jocelyn Mariah may' = Jocelyn Miyara, 'brick'/'Bret' = BRIC, 'electronica' = elekhlekha; the moderator calls Kengchakaj 'gang'. Several turns start inline under another speaker's label (Jocelyn's first answer at 00:06:40, Allen's closing question at 00:30:52); these were attributed by the inline labels. Misplaced turn edges ('getting same question to you', 'really tricky', 'opened up our doors') were not used as evidence. Matthew Allen is the moderator: his substantive remarks use attribution mc. Audience questions use attribution audience with speaker 'Audience member'. Uncorrected garbles: tuning-system project name ('J'), 'Gong samba'/'DOM', the AI rapper's name, 'selfish ... Deray II' (solfège / Do-Re-Mi), 'creationist' (source of the jar example), the Sinatra song title. Sherrick's personal AI use is cut off ('way more than') and part of her NLP description is garbled. Audience show-of-hands results not captured. Two examples (jar by Dave, boys/girls sharing online) are relayed from earlier symposium speakers.",
+  "source_attribution": {
+    "citation": "Engelberg Center Live!, *GenAI & the Creativity Cycle: Diversity, inclusivity, sustainability, and cultural identity — What role for AI?* (Sept. 29, 2023), https://eclive.engelberg.center/episodes/genai-the-creativity-cycle-diversity-inclusivity-sustainability-and-cultural-identity-what-role-for-ai-A6B1brCt",
+    "source_url": "https://eclive.engelberg.center/episodes/genai-the-creativity-cycle-diversity-inclusivity-sustainability-and-cultural-identity-what-role-for-ai-A6B1brCt",
+    "licence": "CC BY 4.0 International",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Knowledge items extracted from the transcript by claude-opus-5-5 on 2026-12-17: statements paraphrase, evidence quotes are verbatim. Not endorsed by the speakers or the publisher."
+  },
+  "items": [
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#cultural-heritage-underdiscussed-in-genai-debate",
+      "type": "claim",
+      "title": "Cultural heritage and cultural effects of AI are rarely discussed compared with creativity, money, technical and IP issues",
+      "statement": "The moderator observed that over roughly the past year most talk about generative AI focused on creativity, money, technical issues and (in the previous panel) copyright and intellectual property, while the cultural heritage and cultural effects of AI were a topic that does not get discussed much.",
+      "concepts": [
+        "cultural-heritage",
+        "generative-ai",
+        "ai-discourse"
+      ],
+      "tags": [
+        "cultural-heritage",
+        "ai-ethics"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "high",
+      "speaker": "Matthew Allen (BRIC Arts)",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:01:10",
+          "kind": "speech",
+          "quote": "a lot of that talk is geared around, you know, creativity, money, technical issues"
+        },
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:01:10",
+          "kind": "speech",
+          "quote": "But cultural heritage and cultural aspects of how AI is being affected or affecting things is a topic that doesn't really get discussed much"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#labelling-heritage-materials-and-ml-datasets",
+      "type": "concept",
+      "title": "Interplay between labelling cultural heritage materials and creating datasets for ML/AI",
+      "statement": "The panel was framed around the necessary interplay between how cultural heritage materials are labelled and how datasets for machine learning and AI are created, with a view on emerging practices for ethical sharing of cultural heritage.",
+      "details": "Moderator reading the panel's stated focus; 'pneus' is a transcription error (likely 'nexus').",
+      "concepts": [
+        "cultural-heritage-metadata",
+        "training-data",
+        "ethical-sharing",
+        "dataset-creation"
+      ],
+      "tags": [
+        "cultural-heritage",
+        "glam",
+        "ai-ethics"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "high",
+      "speaker": "Matthew Allen (BRIC Arts)",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:01:10",
+          "kind": "speech",
+          "quote": "this panel will focus on the pneus of the necessary interplay between labeling of cultural heritage materials, and the creation of data sets for ml AI with a particular view on emerging practices around ethical sharing of cultural heritage"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#archipelago-commons-repository-platform",
+      "type": "tool",
+      "title": "Archipelago Commons: open-source repository platform supported by METRO",
+      "statement": "The Metropolitan New York Library Council (METRO) supports the open-source development of Archipelago Commons, a repository platform it deploys for digital collections; its standard deployment includes a natural language processing container.",
+      "concepts": [
+        "digital-repository",
+        "open-source",
+        "digital-collections"
+      ],
+      "tags": [
+        "libraries",
+        "glam",
+        "cultural-heritage"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Allison Sherrick (METRO)",
+      "maturity": "production",
+      "evidence_type": "production_experience",
+      "model_specificity": "not_applicable",
+      "context": "METRO's repository hosting and digital collection services for libraries and archives",
+      "links": [
+        {
+          "rel": "uses",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#nlp-post-processing-of-repository-text"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:04:45",
+          "kind": "speech",
+          "quote": "we support the open source development of archipelago Commons, which is a repository platform"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#nlp-post-processing-of-repository-text",
+      "type": "pattern",
+      "title": "Run NLP entity extraction and sentiment analysis as a post-processing step on every OCR text and transcript file in a repository",
+      "statement": "Text in a digital repository can be enriched automatically by post-processing it with natural language processing. For several years METRO's standard Archipelago deployment has included an NLP container that post-processes each OCR-extracted text, transcript (VTT) file and other text file for entity extraction and sentiment analysis as part of the everyday repository workflow.",
+      "details": "'VGTs' in the transcript is most likely VTT (caption/transcript) files. The first sentence generalises from her description of METRO's pipeline.",
+      "concepts": [
+        "natural-language-processing",
+        "entity-extraction",
+        "sentiment-analysis",
+        "ocr",
+        "metadata-enrichment",
+        "data-pipeline"
+      ],
+      "tags": [
+        "libraries",
+        "archives",
+        "glam",
+        "metadata"
+      ],
+      "framing": "generalised",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Allison Sherrick (METRO)",
+      "maturity": "production",
+      "evidence_type": "production_experience",
+      "model_specificity": "not_applicable",
+      "context": "METRO, Archipelago Commons repository deployments",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#archipelago-commons-repository-platform"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:04:45",
+          "kind": "speech",
+          "quote": "For the past several years we've been in our standard deployment using a natural language processing container"
+        },
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:04:45",
+          "kind": "speech",
+          "quote": "we do post processing on the each OCR extracted text VGTs other kinds of text files to do natural language processing, entity extraction and sentiment analysis"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#keep-machine-metadata-separate-from-human-metadata",
+      "type": "pattern",
+      "title": "Keep machine-generated metadata distinct from human-curated metadata, in its own interface and classes",
+      "statement": "Machine-extracted information should be stored and displayed separately from human-made descriptions. In METRO's deployments the NLP-extracted entities are shown in a separate interface, have their own classes, and are kept distinct from the human-mediated or human-curated metadata descriptions.",
+      "details": "The sentence is partly garbled ('NLP extracted entities or Keynote, we have classes for that'). She described the practice; the general principle is the extractor's restatement.",
+      "concepts": [
+        "provenance-of-metadata",
+        "human-in-the-loop",
+        "metadata-quality",
+        "ai-generated-content-labelling",
+        "data-provenance"
+      ],
+      "tags": [
+        "libraries",
+        "archives",
+        "glam",
+        "metadata",
+        "data-governance"
+      ],
+      "stance": "recommended",
+      "framing": "generalised",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Allison Sherrick (METRO)",
+      "maturity": "production",
+      "evidence_type": "production_experience",
+      "model_specificity": "not_applicable",
+      "context": "METRO, Archipelago Commons repository deployments",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#nlp-post-processing-of-repository-text"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:04:45",
+          "kind": "speech",
+          "quote": "we have a separate interface and our deployments or where the the"
+        },
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:05:32",
+          "kind": "speech",
+          "quote": "And then that information is kept distinct from the human mediated or human curated metadata descriptions"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#image-analysis-for-cataloguing-pipeline",
+      "type": "tool",
+      "title": "Image analysis tools planned for an internal cataloguing and metadata description pipeline",
+      "statement": "METRO is beginning, in its upcoming phases of work, to use image analysis tools as part of a potential internal cataloguing and metadata description pipeline in its repository environments.",
+      "details": "Planned for 'this year and into the next year' (2023-2024); maturity set to idea because she called the pipeline 'potential'.",
+      "concepts": [
+        "image-analysis",
+        "computer-vision",
+        "cataloguing",
+        "metadata-enrichment"
+      ],
+      "tags": [
+        "libraries",
+        "glam",
+        "metadata"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Allison Sherrick (METRO)",
+      "maturity": "idea",
+      "evidence_type": "production_experience",
+      "model_specificity": "not_applicable",
+      "context": "METRO repository environments",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:05:32",
+          "kind": "speech",
+          "quote": "we are beginning to use Image Analysis tools as part of a potential internal cataloging and metadata description pipeline"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#kengchakaj-everyday-ai-but-not-in-creative-work",
+      "type": "claim",
+      "title": "Much of everyday life is unconsciously AI-powered, but a music collective had not yet used AI in its creative work",
+      "statement": "Kengchakaj said that many things in everyday life are probably powered by AI without people being aware of it, but that his collective had not yet used AI in its own creative work, partly because they 'hit the wall' (explained later as the absence of any dataset for their tuning system).",
+      "concepts": [
+        "ambient-ai",
+        "ai-adoption",
+        "ai-in-music"
+      ],
+      "tags": [
+        "music",
+        "arts"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Kengchakaj (elekhlekha artist collective)",
+      "maturity": "not_applicable",
+      "evidence_type": "anecdote",
+      "model_specificity": "not_applicable",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#no-dataset-for-southeast-asian-tuning-system",
+          "note": "the 'wall' is explained later"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:06:06",
+          "kind": "speech",
+          "quote": "probably a lot of things that kind of everyday life that I'm kind of unconsciously, that kind of powered by AI somehow"
+        },
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:06:06",
+          "kind": "speech",
+          "quote": "in my own creative work. We haven't really used AI yet. And one of the reasons we kind of hit the wall"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#miyara-gpt-midjourney-experimentation",
+      "type": "tool",
+      "title": "GPT and Midjourney used only for personal experimentation by a Creative Commons programme manager",
+      "statement": "Jocelyn Miyara said she does little AI work in her job; for fun she has played with GPT and Midjourney but has not incorporated them into her day-to-day work.",
+      "details": "'my journey' in the transcript is read as Midjourney from context.",
+      "concepts": [
+        "ai-adoption",
+        "image-generation",
+        "large-language-models"
+      ],
+      "tags": [
+        "personal-use"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Jocelyn Miyara (Creative Commons)",
+      "maturity": "not_applicable",
+      "evidence_type": "anecdote",
+      "model_specificity": "model_family_specific",
+      "models": [
+        "GPT",
+        "Midjourney"
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:06:40",
+          "kind": "speech",
+          "quote": "In terms of using AI at work, I'm not doing a lot of it. For fun, I played around with GPT. I've played around with my journey"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#creative-commons-convening-communities-on-ai",
+      "type": "practice",
+      "title": "Creative Commons convenes communities and different perspectives around AI through events",
+      "statement": "Miyara said that much of her AI work at Creative Commons is talking about AI while organising events like this symposium, thinking about how to convene communities and different perspectives around AI.",
+      "concepts": [
+        "community-convening",
+        "multi-stakeholder-dialogue",
+        "ai-governance"
+      ],
+      "tags": [
+        "open-culture",
+        "civil-society"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Jocelyn Miyara (Creative Commons)",
+      "maturity": "production",
+      "evidence_type": "production_experience",
+      "model_specificity": "not_applicable",
+      "context": "Creative Commons open culture programme; the 'Generative AI and the Creativity Cycle' symposium",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:06:40",
+          "kind": "speech",
+          "quote": "So we talked about AI a lot and organizing things like this. We are really thinking about how we can convene communities and different perspectives around AI"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#chatgpt-for-brainstorming-conference-names",
+      "type": "example",
+      "title": "A self-described AI avoider used ChatGPT to brainstorm workshop names and a conference theme",
+      "statement": "Matthew Allen said that as a TV producer, community-media advocate and music journalist he actively tries to avoid AI, but admitted using ChatGPT to brainstorm naming conventions for workshops and the theme of the BRIC Media Maker Weekend conference he produces; that year's theme was 'AI evolution, media innovation and disruption'.",
+      "details": "'chat GBT' read as ChatGPT; 'brick'/'Bret' read as BRIC (corpus).",
+      "concepts": [
+        "brainstorming",
+        "ai-assisted-naming",
+        "ai-adoption"
+      ],
+      "tags": [
+        "media-production",
+        "events"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "high",
+      "speaker": "Matthew Allen (BRIC Arts)",
+      "maturity": "not_applicable",
+      "evidence_type": "anecdote",
+      "model_specificity": "model_family_specific",
+      "models": [
+        "ChatGPT"
+      ],
+      "links": [
+        {
+          "rel": "uses",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#bric-media-maker-weekend"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:07:06",
+          "kind": "speech",
+          "quote": "Just for transparency, I have actively tried to avoid using AI"
+        },
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:07:06",
+          "kind": "speech",
+          "quote": "I did use chat GBT to assist me in naming conventions for a conference that I created and produced"
+        },
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:07:06",
+          "kind": "speech",
+          "quote": "It's called AI evolution, media innovation and disruption"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#bric-media-maker-weekend",
+      "type": "resource",
+      "title": "BRIC Media Maker Weekend conference (theme: AI evolution, media innovation and disruption)",
+      "statement": "BRIC Media Maker Weekend is a conference created and produced by Matthew Allen at BRIC; its theme that year was 'AI evolution, media innovation and disruption'.",
+      "concepts": [
+        "community-media"
+      ],
+      "tags": [
+        "events",
+        "media-production"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "high",
+      "speaker": "Matthew Allen (BRIC Arts)",
+      "maturity": "not_applicable",
+      "evidence_type": "not_applicable",
+      "model_specificity": "not_applicable",
+      "url_source": "not_captured",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:07:06",
+          "kind": "speech",
+          "quote": "a conference that I created and produced for at Bret called the brick media maker weekend"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#bric-public-access-media-center",
+      "type": "resource",
+      "title": "BRIC: Brooklyn public access station that helps residents make their own TV shows and podcasts",
+      "statement": "BRIC Arts Media runs Brooklyn Free Speech TV and a podcast network: a public access media centre that gives people in Brooklyn the opportunity to create their own television shows and podcasts, which it broadcasts for them. Matthew Allen is a community producer liaison there.",
+      "details": "'brick' corrected to BRIC (corpus).",
+      "concepts": [
+        "community-media",
+        "public-access-media"
+      ],
+      "tags": [
+        "media-production",
+        "civil-society"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "high",
+      "speaker": "Matthew Allen (BRIC Arts)",
+      "maturity": "not_applicable",
+      "evidence_type": "not_applicable",
+      "model_specificity": "not_applicable",
+      "url_source": "not_captured",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:01:10",
+          "kind": "speech",
+          "quote": "the media center of brick which is a public access station in Brooklyn that gives people in Brooklyn an opportunity to create their own television shows and podcasts"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#ai-plays-to-the-average",
+      "type": "concept",
+      "title": "AI algorithms 'play to the average', so outputs tend to be normative and leave many people out",
+      "statement": "Jocelyn Miyara argued that people hope to see themselves reflected online, but AI algorithms often play to the average: when everything is put in, the outputs are often normative, which leaves out a lot of people and shows a normative presence instead of the world's diversity.",
+      "concepts": [
+        "algorithmic-bias",
+        "representation",
+        "normativity",
+        "regression-to-the-mean",
+        "cultural-identity"
+      ],
+      "tags": [
+        "ai-ethics",
+        "diversity-and-inclusion"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Jocelyn Miyara (Creative Commons)",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:08:21",
+          "kind": "speech",
+          "quote": "one of the things that we hope to see on the internet is ourselves and ourselves reflected"
+        },
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:08:21",
+          "kind": "speech",
+          "quote": "AI algorithms work is that they often play to the average. And so when all of this information gets put in, you end up seeing outputs that are often normative. And that leaves out a lot of people"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#bias-in-input-amplified-by-output-norms",
+      "type": "problem",
+      "title": "Bias enters twice: through historically biased training content and through the norms a model produces",
+      "statement": "Miyara described a two-stage bias problem: all content created by humanity over time already carries biases, so biased material goes in; the model then creates norms, so more bias comes out. The result is a normative picture rather than the diversity seen around the world.",
+      "concepts": [
+        "training-data-bias",
+        "bias-amplification",
+        "algorithmic-bias",
+        "representation"
+      ],
+      "tags": [
+        "ai-ethics",
+        "diversity-and-inclusion",
+        "training-data"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Jocelyn Miyara (Creative Commons)",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#ai-plays-to-the-average"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:08:21",
+          "kind": "speech",
+          "quote": "all of this content that has been created by all of humanity across time, already has its own biases, biases, so you're putting all of that in, and then you're creating norms, and more biases come out"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#ai-rapper-dropped-by-capitol-records",
+      "type": "example",
+      "title": "Computer-generated rapper signed by Capitol Records was dropped in under 48 hours over racist stereotypes",
+      "statement": "Matthew Allen described a computer-generated rap artist (name garbled in the transcript as 'mn Mecca, or MF Mecca') that Capitol Records briefly gave a record contract; it was dropped less than 48 hours later because it trafficked in racist Black stereotypes, including heavy use of the N-word, and had been created by non-Black people as a 'racially ambiguous' rapper. He linked this to AI producing normative output that leaves certain cultures out.",
+      "details": "Allen relays a public news story and says he wrote an article about it; the rapper's name is not reliably captured. Classified cited_research as a public source relayed by the speaker.",
+      "concepts": [
+        "cultural-appropriation",
+        "racial-stereotyping",
+        "ai-generated-artists",
+        "representation"
+      ],
+      "tags": [
+        "music-industry",
+        "ai-ethics",
+        "diversity-and-inclusion"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "high",
+      "speaker": "Matthew Allen (BRIC Arts)",
+      "maturity": "not_applicable",
+      "evidence_type": "cited_research",
+      "model_specificity": "not_applicable",
+      "numbers": [
+        {
+          "value": "<48 hours",
+          "measures": "time between the AI rapper being signed and being dropped by Capitol Records",
+          "metric_type": "claimed"
+        }
+      ],
+      "links": [
+        {
+          "rel": "example_of",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#ai-plays-to-the-average"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:09:26",
+          "kind": "speech",
+          "quote": "Capitol Records, very briefly, gave a record contract to a computer generated rap artists"
+        },
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:09:26",
+          "kind": "speech",
+          "quote": "it was swiftly dropped less than 48 hours later because it was dealing with a lot of racist black stereotypes"
+        },
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:09:26",
+          "kind": "speech",
+          "quote": "non black computer generated created a racially ambiguous rapper who had all these negative stereotypes is profusely using the N word in its raps"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#colonial-context-of-glam-collections",
+      "type": "problem",
+      "title": "Digitised museum, library and archive collections often carry a colonial context into AI training data",
+      "statement": "Miyara noted that galleries, libraries, archives and museums (GLAM) worldwide are digitising their collections, but much of that material comes from a colonial context: the institutions originated with people who travelled the globe collecting other cultures. How items were collected, described and showcased can be problematic, so feeding them into AI raises considerations for sharing.",
+      "concepts": [
+        "colonial-collections",
+        "training-data-bias",
+        "cultural-heritage-metadata",
+        "digitisation",
+        "ethical-sharing"
+      ],
+      "tags": [
+        "glam",
+        "cultural-heritage",
+        "ai-ethics",
+        "training-data"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Jocelyn Miyara (Creative Commons)",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#bias-in-input-amplified-by-output-norms"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:10:30",
+          "kind": "speech",
+          "quote": "there's all this wonderful digital material from galleries, libraries, archives, and museums. And much of that comes from a colonial context"
+        },
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:10:30",
+          "kind": "speech",
+          "quote": "the way that those items were collected, and the way that they're described and showcased, can also have have problems. And so when you feed all of that into AI, there are some considerations when it comes to sharing"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#ai-job-loss-falls-on-underrepresented-communities",
+      "type": "problem",
+      "title": "AI may displace jobs among underrepresented communities that then lack access to the new AI-created jobs",
+      "statement": "Matthew Allen relayed a conversation with someone from Microsoft who said AI would cost many people their jobs while opening up new back-end jobs. Allen's concern was that people from disenfranchised or underrepresented communities could lose their jobs without having the opportunities to get the new jobs AI creates.",
+      "details": "The 'jobs lost and jobs created' view is second-hand from an unnamed Microsoft contact; the equity concern is Allen's own.",
+      "concepts": [
+        "job-displacement",
+        "labour-market",
+        "equity",
+        "digital-divide"
+      ],
+      "tags": [
+        "future-of-work",
+        "diversity-and-inclusion"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "high",
+      "speaker": "Matthew Allen (BRIC Arts)",
+      "maturity": "not_applicable",
+      "evidence_type": "anecdote",
+      "model_specificity": "not_applicable",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:11:10",
+          "kind": "speech",
+          "quote": "I was having a conversation with someone from Microsoft a couple of weeks ago"
+        },
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:11:10",
+          "kind": "speech",
+          "quote": "a lot of people may lose their jobs when it comes to AI. And then it'll also open up a lot of jobs for people on the back end also"
+        },
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:11:10",
+          "kind": "speech",
+          "quote": "people from disenfranchised or underrepresented communities that could lose their jobs in the process, and not have the kind of opportunities to get the new jobs"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#lack-of-transparency-in-large-ai-tools",
+      "type": "problem",
+      "title": "Severe lack of public transparency about how large AI tools are built: datasets, methods and selection policies",
+      "statement": "Allison Sherrick said there is a severe lack of public transparency about the practices and development of popular large AI tools: their datasets, their methodology, and their internal policies on how materials are selected for, or deselected from, training datasets.",
+      "concepts": [
+        "ai-transparency",
+        "training-data-provenance",
+        "dataset-curation",
+        "data-governance"
+      ],
+      "tags": [
+        "ai-ethics",
+        "training-data",
+        "big-tech"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Allison Sherrick (METRO)",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:12:02",
+          "kind": "speech",
+          "quote": "there really is a severe lack of transparency on the public knowledge around the practices and development mechanisms for some of these very popular large AI tools, their data sets, their methodology, their internal policies about how they select and potentially deselect materials for inclusion in datasets"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#ghost-work-behind-training-datasets",
+      "type": "problem",
+      "title": "Large AI tools were trained on datasets built through microwork or 'ghost work' by exploited, marginalised communities",
+      "statement": "Sherrick said many large AI tools have been trained on datasets created through microwork or 'ghost work' performed by already extremely exploited and marginalised communities outside Western systems, and asked how that harm will compound over time if these tools keep being used without understanding how they were developed and who did the underlying data work.",
+      "details": "Given in answer to the moderator's question about AI job losses in underrepresented communities.",
+      "concepts": [
+        "ghost-work",
+        "microwork",
+        "data-labelling-labour",
+        "labour-exploitation",
+        "training-data-provenance"
+      ],
+      "tags": [
+        "ai-ethics",
+        "future-of-work",
+        "training-data"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Allison Sherrick (METRO)",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#lack-of-transparency-in-large-ai-tools"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:12:02",
+          "kind": "speech",
+          "quote": "how many of these large, these large tools have been trained on datasets that were created using microwork, or ghost work for already extremely exploited and marginalized communities outside of our western"
+        },
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:12:02",
+          "kind": "speech",
+          "quote": "how is that going to be compounded again, and again, if we keep using these tools without understanding how they've been developed, the people who put in the work to create the underlying data sets"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#using-ai-tools-without-understanding-their-making",
+      "type": "anti_pattern",
+      "title": "Using AI tools without understanding how they were developed compounds hidden harms over time",
+      "statement": "Sherrick cautioned that continuing to use AI tools without understanding how they were developed, and who created the underlying datasets, compounds the harms embedded in them again and again over time.",
+      "details": "Stated by the speaker as a question; the extractor framed it as an anti-pattern.",
+      "concepts": [
+        "responsible-ai-procurement",
+        "ai-transparency",
+        "supply-chain-ethics"
+      ],
+      "tags": [
+        "ai-ethics"
+      ],
+      "stance": "cautioned",
+      "framing": "generalised",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Allison Sherrick (METRO)",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#ghost-work-behind-training-datasets"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:12:02",
+          "kind": "speech",
+          "quote": "how is that going to be compounded again, and again, if we keep using these tools without understanding how they've been developed"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#southeast-asian-tuning-system-project",
+      "type": "example",
+      "title": "Artist collective project to relearn a Southeast Asian tuning system that may soon be lost",
+      "statement": "Kengchakaj's two-person collective runs a project (its name is garbled as 'J' in the transcript) about relearning a tuning system from Southeast Asia that may be lost in time. They hoped AI could help them find the narrative or recover 'lost voices', but found no dataset existed and that the work raised deep questions about how to approach it.",
+      "details": "'last voices' is presumably 'lost voices'. Project name not captured.",
+      "concepts": [
+        "musical-tuning-systems",
+        "cultural-revitalisation",
+        "endangered-cultural-knowledge"
+      ],
+      "tags": [
+        "music",
+        "southeast-asia",
+        "cultural-heritage"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Kengchakaj (elekhlekha artist collective)",
+      "maturity": "not_stated",
+      "evidence_type": "anecdote",
+      "model_specificity": "not_applicable",
+      "context": "elekhlekha artist collective (two people), Thai musician trained in Western music",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:13:37",
+          "kind": "speech",
+          "quote": "our project is about kind of relearning this tuning system from Southeast Asia that maybe kind of lost in time sometime soon"
+        },
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:13:37",
+          "kind": "speech",
+          "quote": "maybe we can use AI to help us find that narrative or find that last voices"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#no-dataset-for-southeast-asian-tuning-system",
+      "type": "problem",
+      "title": "No dataset exists for an endangered non-Western tuning system, so AI cannot be used until one is built from scratch",
+      "statement": "When the collective tried to use AI to help relearn a Southeast Asian tuning system, they found that no such dataset existed at all, so they would have to start from scratch to build one; this is the 'wall' that kept them from using AI.",
+      "concepts": [
+        "data-scarcity",
+        "low-resource-domains",
+        "dataset-creation",
+        "underrepresented-cultures"
+      ],
+      "tags": [
+        "music",
+        "training-data",
+        "cultural-heritage"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Kengchakaj (elekhlekha artist collective)",
+      "maturity": "not_applicable",
+      "evidence_type": "anecdote",
+      "model_specificity": "not_applicable",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#southeast-asian-tuning-system-project"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:13:37",
+          "kind": "speech",
+          "quote": "what we find is, first, there's no this kind of data set existed at all in the so we have to kind of start from scratch"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#cultural-dataset-building-needs-systematic-funding",
+      "type": "claim",
+      "title": "Building datasets for endangered cultural knowledge is systematic work that needs funding, not a job for a few people",
+      "statement": "Kengchakaj said building the tuning-system dataset is too much work for the two members of his collective, and that digging into these questions is not work for a few individuals but systematic work that needs funding.",
+      "concepts": [
+        "dataset-creation",
+        "funding",
+        "capacity-constraints",
+        "cultural-revitalisation"
+      ],
+      "tags": [
+        "music",
+        "cultural-heritage",
+        "training-data"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Kengchakaj (elekhlekha artist collective)",
+      "maturity": "not_applicable",
+      "evidence_type": "anecdote",
+      "model_specificity": "not_applicable",
+      "numbers": [
+        {
+          "value": "2",
+          "measures": "people in the collective doing the tuning-system work",
+          "metric_type": "claimed"
+        }
+      ],
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#no-dataset-for-southeast-asian-tuning-system"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:13:37",
+          "kind": "speech",
+          "quote": "it's a lot of work for just two of us to work"
+        },
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:13:37",
+          "kind": "speech",
+          "quote": "not just like, a few people where it's kind of like maybe a systematic kind of work that needs funding and all that"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#naming-pitches-as-input-vocabulary",
+      "type": "problem",
+      "title": "Choosing the vocabulary for a dataset embeds bias: should non-Western pitches be named with Western solfège?",
+      "statement": "In building data for a Southeast Asian tuning system, Kengchakaj, trained in Western music, faced the question of how to name the pitch information: whether to use Western solfège (Do-Re-Mi) as the input vocabulary or something else. The labelling scheme for the data is itself a cultural choice.",
+      "details": "'selfish' / 'Deray II' are read as solfège / Do-Re-Mi from context. The general framing (labelling scheme as cultural choice) is the extractor's.",
+      "concepts": [
+        "labelling-schemes",
+        "ontology-design",
+        "cultural-bias",
+        "dataset-creation",
+        "musical-tuning-systems"
+      ],
+      "tags": [
+        "music",
+        "training-data",
+        "cultural-heritage"
+      ],
+      "framing": "generalised",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Kengchakaj (elekhlekha artist collective)",
+      "maturity": "not_applicable",
+      "evidence_type": "anecdote",
+      "model_specificity": "not_applicable",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#southeast-asian-tuning-system-project"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:13:37",
+          "kind": "speech",
+          "quote": "how are we coin those pitch information names? Are we going to use selfish are we going to use Deray II as a as kind of like input"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#lost-thai-note-names-assimilation",
+      "type": "example",
+      "title": "Original Thai note names have disappeared through assimilation, and Thai music pedagogy now uses Do-Re-Mi",
+      "statement": "Kengchakaj said some of the original note names of the tradition have disappeared as part of assimilation to Western culture: 'we don't have our note name anymore', and Thai traditional music pedagogy itself now uses Do-Re-Mi.",
+      "concepts": [
+        "cultural-assimilation",
+        "endangered-cultural-knowledge",
+        "music-pedagogy"
+      ],
+      "tags": [
+        "music",
+        "southeast-asia",
+        "cultural-heritage"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Kengchakaj (elekhlekha artist collective)",
+      "maturity": "not_applicable",
+      "evidence_type": "anecdote",
+      "model_specificity": "not_applicable",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#naming-pitches-as-input-vocabulary"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:13:37",
+          "kind": "speech",
+          "quote": "some of the note name that were supposed to be called, has disappeared as well. It's been gone. And it's kind of like one of the thing that we kind of assimilate to Western culture"
+        },
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:13:37",
+          "kind": "speech",
+          "quote": "we also in Thai pedagogy, Thai, traditional music, pedagogy, we also use Doremi"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#who-has-authority-to-name-cultural-elements",
+      "type": "open_question",
+      "title": "Who has the authority to coin new names for lost cultural elements, and must tradition be consulted?",
+      "statement": "Kengchakaj left open whether to keep using Do-Re-Mi or create new note names, and asked who he, or his collective, are to come up with new names, and whether tradition should be consulted.",
+      "concepts": [
+        "cultural-authority",
+        "naming-and-classification",
+        "community-consultation",
+        "cultural-revitalisation"
+      ],
+      "tags": [
+        "music",
+        "cultural-heritage",
+        "ai-ethics"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Kengchakaj (elekhlekha artist collective)",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#lost-thai-note-names-assimilation"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:13:37",
+          "kind": "speech",
+          "quote": "are we gonna keep using that? Or are we gonna come up with a new way? And who am I? Or who are we, that gonna come up with that new name?"
+        },
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:13:37",
+          "kind": "speech",
+          "quote": "And should be consulted tradition?"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#western-music-theory-not-universal",
+      "type": "claim",
+      "title": "Do-Re-Mi, the pentatonic scale and the circle of fifths reflect a European way of thinking about music theory",
+      "statement": "Matthew Allen agreed that Do-Re-Mi and related music theory are a very European way of thinking about music, and that other cultures don't always use the pentatonic scale or the circle of fifths in the way composers like Mozart, Chopin and Beethoven did, which was transferred to the West over many years.",
+      "concepts": [
+        "eurocentrism",
+        "music-theory",
+        "cultural-bias"
+      ],
+      "tags": [
+        "music"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "high",
+      "speaker": "Matthew Allen (BRIC Arts)",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "links": [
+        {
+          "rel": "agrees_with",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#naming-pitches-as-input-vocabulary"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:16:08",
+          "kind": "speech",
+          "quote": "that is a very much European way of thinking about music theory, when other cultures don't always employ the use of the pentatonic scale, or the use of the circle of fifths in the same way that people like Mozart, and Chopin and Beethoven"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#educate-public-to-prevent-cultural-discrimination",
+      "type": "practice",
+      "title": "Educating everyday users on proper use of generative AI to prevent cultural discrimination",
+      "statement": "Matthew Allen argued that as many people begin to use AI in everyday life beyond tools like ChatGPT, education and access for the everyday citizen matter for preventing discrimination and bias, and asked how important it is to educate people on the proper way to use generative AI.",
+      "details": "Posed as a question to Miyara; Miyara's answer focused on categorisation and context rather than education.",
+      "concepts": [
+        "ai-literacy",
+        "public-education",
+        "cultural-discrimination"
+      ],
+      "tags": [
+        "education",
+        "ai-ethics"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "high",
+      "speaker": "Matthew Allen (BRIC Arts)",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#education-levels-the-playing-field"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:16:08",
+          "kind": "speech",
+          "quote": "that leads to this idea of education and access for the everyday citizen"
+        },
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:16:08",
+          "kind": "speech",
+          "quote": "how important it is to educate people on the proper way to use generative AI to sort of prevent any sort of cultural discrimination surrounding AI"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#ai-voice-clone-sinatra-example",
+      "type": "example",
+      "title": "Everyday generative AI use includes voice clones such as making Frank Sinatra's voice sing a modern song on YouTube",
+      "statement": "As an example of everyday generative AI use beyond ChatGPT, Allen mentioned people putting songs on YouTube that make Frank Sinatra's voice sing another artist's song.",
+      "details": "The song and original artist are garbled in the transcript ('get low by Little Johnny side voice').",
+      "concepts": [
+        "voice-cloning",
+        "generative-audio"
+      ],
+      "tags": [
+        "music",
+        "consumer-ai"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "medium",
+      "speaker": "Matthew Allen (BRIC Arts)",
+      "maturity": "not_applicable",
+      "evidence_type": "anecdote",
+      "model_specificity": "not_applicable",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:16:08",
+          "kind": "speech",
+          "quote": "using something that they put on YouTube to make Frank Sinatra's voice sing get low by Little Johnny side voice"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#western-categorisation-vs-global-perspective",
+      "type": "concept",
+      "title": "AI attempts a global perspective but in a specific (Western) flavour of categorisation",
+      "statement": "Miyara said the way the Western world categorises things is hard to apply to a global perspective, and that AI is attempting to be a global perspective 'in a very specific flavor' without necessarily achieving it. She likened music-note naming to the labels put on collection items: both are forms of categorisation.",
+      "concepts": [
+        "classification-systems",
+        "eurocentrism",
+        "cultural-bias",
+        "knowledge-organisation"
+      ],
+      "tags": [
+        "glam",
+        "ai-ethics",
+        "cultural-heritage"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Jocelyn Miyara (Creative Commons)",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#naming-pitches-as-input-vocabulary"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:17:49",
+          "kind": "speech",
+          "quote": "the way that the Western world categorizes certain things, and how challenging that can be when it comes to a global perspective"
+        },
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:17:49",
+          "kind": "speech",
+          "quote": "in a very specific flavor, it's what's attempting to be a global perspective, but not necessarily always achieving that"
+        },
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:17:49",
+          "kind": "speech",
+          "quote": "this music notes as a means of categorization, similar to how we categorize things and collections and how there are these labels that are put on collections items"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#jar-by-dave-metadata-retreatment",
+      "type": "example",
+      "title": "'The jar by Dave': a museum record labelled only 'slavery' was re-described with the maker's name, identity and poetry",
+      "statement": "Miyara retold an earlier presenter's example of a jar, which she believed was at the Smithsonian, known as 'the jar by Dave'. Its metadata had little description and was labelled only 'slavery'; on re-treatment the institution added Dave's full name, 'African American', and the context that he was also a poet, because poetry was inscribed on the jar.",
+      "details": "Relayed from an earlier presenter (transcribed as 'a creationist'), likely another session of the symposium; Miyara was unsure the institution was the Smithsonian.",
+      "concepts": [
+        "metadata-remediation",
+        "reparative-description",
+        "cultural-heritage-metadata"
+      ],
+      "tags": [
+        "glam",
+        "museums",
+        "cultural-heritage"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "medium",
+      "speaker": "Jocelyn Miyara (Creative Commons)",
+      "maturity": "not_applicable",
+      "evidence_type": "not_stated",
+      "model_specificity": "not_applicable",
+      "context": "A museum collection record (possibly the Smithsonian Institution)",
+      "links": [
+        {
+          "rel": "example_of",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#recontextualising-records-takes-care"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:17:49",
+          "kind": "speech",
+          "quote": "It's called the jar by Dave. And they were able to go back and figure out that the Save had a full name that they could add to this collection"
+        },
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:17:49",
+          "kind": "speech",
+          "quote": "it was only labeled slavery, and they put in African American and they added more context added in, that this person was also a poet"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#recontextualising-records-takes-care",
+      "type": "practice",
+      "title": "Re-describing a historical record to bring it into a modern context takes care, treatment and work",
+      "statement": "Drawing on the 'jar by Dave' example, Miyara said that going back into a record to rethink it, bring it into a modern context and take care of it requires considerable care, treatment and work.",
+      "concepts": [
+        "metadata-remediation",
+        "reparative-description",
+        "context"
+      ],
+      "tags": [
+        "glam",
+        "cultural-heritage"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Jocelyn Miyara (Creative Commons)",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:17:49",
+          "kind": "speech",
+          "quote": "it takes such care and treatment and work to go back into that record and to rethink it, and to bring it into a modern context and to take care of that"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#recontextualise-ai-outputs-no-single-method",
+      "type": "claim",
+      "title": "AI outputs could be re-contextualised like historical records, but there is no single way; it starts with awareness of context",
+      "statement": "Miyara said the same re-contextualisation applied to collection records could be done with AI outputs, but it takes care and work and there is no one way to do it; it starts with being aware of where the work comes from and what context it has.",
+      "concepts": [
+        "ai-output-provenance",
+        "context",
+        "metadata-remediation"
+      ],
+      "tags": [
+        "ai-ethics",
+        "glam"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Jocelyn Miyara (Creative Commons)",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#recontextualising-records-takes-care"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:17:49",
+          "kind": "speech",
+          "quote": "I think the same thing could be done with AI outputs, but I think it takes care and work and I don't think there's one way I think it's just being aware of what that work is coming from and what context it has"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#ai-as-part-of-sociotechnical-toolkit",
+      "type": "concept",
+      "title": "AI as one tool in a wider multidisciplinary, socio-technical toolkit",
+      "statement": "Asked how AI can amplify efforts for diversity, inclusivity and sustainability, Sherrick said it can be a tool in a wider toolkit that is multidisciplinary and socio-technical.",
+      "concepts": [
+        "socio-technical-systems",
+        "multidisciplinary-approach",
+        "ai-as-tool"
+      ],
+      "tags": [
+        "glam",
+        "ai-strategy"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Allison Sherrick (METRO)",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "links": [
+        {
+          "rel": "agrees_with",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#ai-as-tool-not-solution"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:19:56",
+          "kind": "speech",
+          "quote": "I think it can be a tool in our wider toolkit that is more multi disciplinary and socio technical"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#missing-voices-in-heritage-collections",
+      "type": "problem",
+      "title": "Voices, perspectives and experiences are missing or poorly represented in cultural heritage collections",
+      "statement": "Sherrick said it is known that voices are missing from the historical record and that some perspectives and experiences are absent from, or not well represented in, cultural heritage collections.",
+      "concepts": [
+        "representation",
+        "archival-silences",
+        "collection-gaps"
+      ],
+      "tags": [
+        "glam",
+        "cultural-heritage",
+        "diversity-and-inclusion"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Allison Sherrick (METRO)",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:19:56",
+          "kind": "speech",
+          "quote": "We know there's voices missing from the historical record, we know there are perspectives and experiences that are not present in cultural hair or not well represented in cultural heritage collections"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#ai-analysis-at-scale-to-audit-legacy-collections",
+      "type": "pattern",
+      "title": "Use AI analysis at scale to audit legacy collections for gaps and for terminology to remediate",
+      "statement": "Sherrick saw a potential benefit of AI tools in using their analysis capabilities at scale to analyse legacy collections, identify areas that need improvement, and find terminology that can be remediated, updated and made more inclusive, continuing libraries' ongoing work of remediating metadata and descriptions.",
+      "concepts": [
+        "metadata-remediation",
+        "collection-audit",
+        "bias-detection",
+        "inclusive-language",
+        "analysis-at-scale"
+      ],
+      "tags": [
+        "glam",
+        "libraries",
+        "metadata",
+        "diversity-and-inclusion"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Allison Sherrick (METRO)",
+      "maturity": "idea",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "links": [
+        {
+          "rel": "addresses",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#missing-voices-in-heritage-collections"
+        },
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#ai-as-part-of-sociotechnical-toolkit"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:19:56",
+          "kind": "speech",
+          "quote": "we have the chance to, to remediate, to continue to remediate our, our metadata, our descriptions, and to do analysis on our legacy collections"
+        },
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:19:56",
+          "kind": "speech",
+          "quote": "using the analysis capabilities at scale, to analyze our collections and identify areas where we need to improve and also identify, potentially like a terminology that we can remediate, update, make more inclusive"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#remediate-without-erasing-historical-record",
+      "type": "trade_off",
+      "title": "Updating biased descriptions versus preserving the historical record of past wrongs",
+      "statement": "Sherrick said that while institutions remediate and update terminology, they also have a responsibility to preserve how they described things historically, so that they are not wiping away the historical record of the wrongs they did. Remediation gains inclusivity; overwriting the old description would lose evidence of past harm.",
+      "details": "The gain/loss phrasing of the trade-off is the extractor's; she stated the responsibility.",
+      "concepts": [
+        "metadata-remediation",
+        "version-history",
+        "accountability",
+        "reparative-description"
+      ],
+      "tags": [
+        "glam",
+        "archives",
+        "cultural-heritage"
+      ],
+      "stance": "recommended",
+      "framing": "generalised",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Allison Sherrick (METRO)",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "links": [
+        {
+          "rel": "refines",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#ai-analysis-at-scale-to-audit-legacy-collections"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:19:56",
+          "kind": "speech",
+          "quote": "we also have a responsibility to preserve how we did things historically, so that we're not wiping away a historical record of wrongs that we did"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#multidisciplinary-arts-in-community-media",
+      "type": "claim",
+      "title": "Multidisciplinary arts are extremely important in community media work",
+      "statement": "Matthew Allen, describing himself as a 15-year veteran of BRIC media, said multidisciplinary arts are extremely important in his work with community media, contemporary art, performance art and music, and asked whether AI can be used to democratise creativity and empower marginalised groups.",
+      "details": "'regards media' is presumably BRIC media.",
+      "concepts": [
+        "multidisciplinary-approach",
+        "community-media",
+        "democratising-creativity"
+      ],
+      "tags": [
+        "arts",
+        "media-production"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "high",
+      "speaker": "Matthew Allen (BRIC Arts)",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "numbers": [
+        {
+          "value": "15 years",
+          "measures": "Matthew Allen's tenure in (BRIC) media",
+          "metric_type": "claimed"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:21:08",
+          "kind": "speech",
+          "quote": "as a 15 year veteran of regards media, I can tell you that multidisciplinary Arts is extremely important in my line of work"
+        },
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:21:08",
+          "kind": "speech",
+          "quote": "can AI be used to democratize creativity, in art, and in a way that empowers a lot of marginalized groups?"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#non-western-tuning-differs-in-pitch-itself",
+      "type": "concept",
+      "title": "A non-Western tuning system differs not only in note names but in the pitches themselves",
+      "statement": "Kengchakaj said the Southeast Asian tuning system his collective works with differs from the Western one not only in the names of notes (Do-Re-Mi) but in the pitch information itself.",
+      "concepts": [
+        "musical-tuning-systems",
+        "microtonality",
+        "cultural-difference"
+      ],
+      "tags": [
+        "music",
+        "southeast-asia"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Kengchakaj (elekhlekha artist collective)",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:21:56",
+          "kind": "speech",
+          "quote": "it's not only like the name node, or Doremi, but also like the pitch information itself that are different"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#algorithmic-music-to-unlearn-western-ears",
+      "type": "practice",
+      "title": "Use algorithmically generated music to relearn and unlearn culturally trained hearing",
+      "statement": "Kengchakaj's collective has started using algorithmically generated music (not AI as such) in its tuning-system project. Because the pitches differ from Western tuning, the work forced him to relearn and 'unlearn my ears, my Western ears', and the algorithmic work slowly helped him do so.",
+      "concepts": [
+        "algorithmic-composition",
+        "perceptual-bias",
+        "unlearning",
+        "musical-tuning-systems"
+      ],
+      "tags": [
+        "music",
+        "arts",
+        "southeast-asia"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Kengchakaj (elekhlekha artist collective)",
+      "maturity": "experiment",
+      "evidence_type": "anecdote",
+      "model_specificity": "not_applicable",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#southeast-asian-tuning-system-project"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:21:56",
+          "kind": "speech",
+          "quote": "we haven't really used AI yet. But we start to use, like, algorithmic generated music, in our own project"
+        },
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:21:56",
+          "kind": "speech",
+          "quote": "read, relearn and unlearn my ears, my Western ears. And by doing all of this algorithmic work, I slowly kind of like unlearn that"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#exposure-normalises-unfamiliar-tunings",
+      "type": "prediction",
+      "title": "With repeated presentation, non-Western tunings heard as 'out of tune' may come to sound normal to audiences",
+      "statement": "Kengchakaj said audiences may at first hear the tuning-system music as out of tune, but hoped that if the work is presented more, it could be normalised so that listeners hear it as just another sound they know, not out of tune.",
+      "concepts": [
+        "perceptual-bias",
+        "exposure-effect",
+        "musical-tuning-systems",
+        "normalisation"
+      ],
+      "tags": [
+        "music",
+        "audiences"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Kengchakaj (elekhlekha artist collective)",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#algorithmic-music-to-unlearn-western-ears"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:21:56",
+          "kind": "speech",
+          "quote": "in the beginning, maybe you, you might hear it as it out of tune still, but right now, and hopefully, in the future, if we have a chance to present this work more, this could be normalized"
+        },
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:21:56",
+          "kind": "speech",
+          "quote": "this is just another sound that you, you will know. And it's fine. It is not out of tune"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#southeast-asian-one-gong-per-player-practice",
+      "type": "concept",
+      "title": "Southeast Asian indigenous gong practice: each player has only one gong, so music needs everyone listening together",
+      "statement": "Kengchakaj described an indigenous practice found throughout Southeast Asia in which each member of a gong ensemble has only one gong, so the players have to play together and listen to each other to create the ritual music.",
+      "concepts": [
+        "indigenous-music-practice",
+        "interdependence",
+        "collective-performance"
+      ],
+      "tags": [
+        "music",
+        "southeast-asia",
+        "cultural-heritage"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Kengchakaj (elekhlekha artist collective)",
+      "maturity": "not_applicable",
+      "evidence_type": "anecdote",
+      "model_specificity": "not_applicable",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:21:56",
+          "kind": "speech",
+          "quote": "inspired from an edited indigenous practice you find throughout Southeast Asia, where each one of the ensemble have only one Gong. And they have to kind of play together and kind of listen to each other"
+        },
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:21:56",
+          "kind": "speech",
+          "quote": "And in order to create this one ritual music"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#gong-ensemble-with-live-coders",
+      "type": "example",
+      "title": "Gong ensemble recreated with live coders, each given one pitch, plus audience members with found objects",
+      "statement": "Kengchakaj's collective recreates the one-gong-per-player practice with live coders instead of physical gongs, giving each coder one specific pitch, and invites the audience to join with whatever is in their pockets or with found objects. Because each participant has only one sound, the music can only be made together.",
+      "details": "Project name garbled ('Gong samba'); 'actual DOM' presumably 'actual gong'.",
+      "concepts": [
+        "live-coding",
+        "participatory-performance",
+        "human-machine-collaboration"
+      ],
+      "tags": [
+        "music",
+        "arts",
+        "performance"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Kengchakaj (elekhlekha artist collective)",
+      "maturity": "experiment",
+      "evidence_type": "anecdote",
+      "model_specificity": "not_applicable",
+      "context": "elekhlekha collective performance project",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#southeast-asian-one-gong-per-player-practice"
+        },
+        {
+          "rel": "example_of",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#constrain-agency-to-force-collaboration"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:21:56",
+          "kind": "speech",
+          "quote": "we start doing that with live coders, and kind of like give them specific pitch to do that"
+        },
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:21:56",
+          "kind": "speech",
+          "quote": "we also ask audience to join in with whatever they have in their pocket or found object"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#constrain-agency-to-force-collaboration",
+      "type": "pattern",
+      "title": "Give each participant, human or machine, only one voice so no one can make the work alone and collaboration is forced",
+      "statement": "Constraining every participant to a single contribution forces collaboration: in the live-coded gong ensemble each participant has only one sound, so neither the machine nor the human can create the music alone; both 'lose agency', which forces human-machine collaboration. Kengchakaj was unsure this counts as AI but hoped it 'democratize[s] this agency a little bit'.",
+      "details": "'matching also lose agency' is presumably 'machine also loses agency'. The general principle is the extractor's restatement of his description.",
+      "concepts": [
+        "human-machine-collaboration",
+        "interdependence",
+        "agency",
+        "design-constraints",
+        "democratising-creativity"
+      ],
+      "tags": [
+        "music",
+        "arts",
+        "interaction-design"
+      ],
+      "framing": "generalised",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Kengchakaj (elekhlekha artist collective)",
+      "maturity": "experiment",
+      "evidence_type": "anecdote",
+      "model_specificity": "not_applicable",
+      "benefit": "Forces collaboration and, as hoped by the speaker, democratises agency",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:21:56",
+          "kind": "speech",
+          "quote": "you only have one sound, you have to play with me in order to create this music"
+        },
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:21:56",
+          "kind": "speech",
+          "quote": "we kind of create this collaboration between machine and human and kind of like matching also lose agency, human also lose agency because none of us could do it"
+        },
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:21:56",
+          "kind": "speech",
+          "quote": "Not sure if it's connected to AI, but hopefully it democratize this agency a little bit"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#audience-participation-with-found-objects",
+      "type": "practice",
+      "title": "Invite audiences to join a performance with items from their pockets or found objects",
+      "statement": "In the gong ensemble project, Kengchakaj's collective asks the audience to join in with whatever they have in their pockets or with found objects, making them part of the collaboration.",
+      "concepts": [
+        "participatory-performance",
+        "audience-engagement",
+        "democratising-creativity"
+      ],
+      "tags": [
+        "music",
+        "performance"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Kengchakaj (elekhlekha artist collective)",
+      "maturity": "experiment",
+      "evidence_type": "anecdote",
+      "model_specificity": "not_applicable",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#gong-ensemble-with-live-coders"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:21:56",
+          "kind": "speech",
+          "quote": "we also ask audience to join in with whatever they have in their pocket or found object"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#technology-to-unlearn-bias-and-as-inspiration",
+      "type": "practice",
+      "title": "Use technology to unlearn one's own biased hearing and as a source of inspiration for other ways of doing things",
+      "statement": "Kengchakaj said he currently collaborates with technology by using it to unlearn his biased ear and as a point of inspiration, showing that there may be another way to do or hear something.",
+      "concepts": [
+        "unlearning",
+        "perceptual-bias",
+        "creative-inspiration",
+        "human-machine-collaboration"
+      ],
+      "tags": [
+        "music",
+        "arts"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Kengchakaj (elekhlekha artist collective)",
+      "maturity": "experiment",
+      "evidence_type": "anecdote",
+      "model_specificity": "not_applicable",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#algorithmic-music-to-unlearn-western-ears"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:29:32",
+          "kind": "speech",
+          "quote": "the way I collaborate with with the technology right now is I use it to kind of unlearn my bias ear in the sense that as a point also as a point of inspiration as well that oh Maybe there's another way we can do this"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#interdependent-human-machine-collaboration",
+      "type": "concept",
+      "title": "Human-machine collaboration should be interlocked, interplaying and interdependent rather than replacement",
+      "statement": "Asked how to ease people into collaborating with AI rather than letting it replace them, Kengchakaj said collaboration between human and machine may need to be more interlocked, more interplay, more interdependent.",
+      "concepts": [
+        "human-machine-collaboration",
+        "interdependence",
+        "augmentation-vs-replacement"
+      ],
+      "tags": [
+        "arts",
+        "music",
+        "human-ai-interaction"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Kengchakaj (elekhlekha artist collective)",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#constrain-agency-to-force-collaboration"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:29:32",
+          "kind": "speech",
+          "quote": "not only collaboration between human but also maybe collaborate collaboration between human and machine"
+        },
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:29:32",
+          "kind": "speech",
+          "quote": "Maybe it has to be more interlocked. More interplay, more in inter, what's the word inter dependent?"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#fear-ai-replaces-indigenous-creative-processes",
+      "type": "problem",
+      "title": "Fear that generative AI could commodify or outright replace traditional and indigenous creative processes",
+      "statement": "Matthew Allen raised the fear that generative AI could replace tried and true traditional ways of creating, especially music and art that matter greatly in underserved communities, and could commodify or outright replace the process of creating indigenous work; he asked how to push back and reassure the public that such traditions can be enhanced rather than replaced.",
+      "concepts": [
+        "cultural-commodification",
+        "augmentation-vs-replacement",
+        "indigenous-art"
+      ],
+      "tags": [
+        "arts",
+        "cultural-heritage",
+        "ai-ethics"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "high",
+      "speaker": "Matthew Allen (BRIC Arts)",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:24:53",
+          "kind": "speech",
+          "quote": "the fear of it replacing sort of these tried and trued traditional ways that we create things"
+        },
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:24:53",
+          "kind": "speech",
+          "quote": "there's a fear that it could commodify or replace outright, you know, the process of creating indigenous work"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#traditional-knowledge-labels-local-contexts",
+      "type": "resource",
+      "title": "Traditional Knowledge (TK) labels by Local Contexts: labels that advise how traditional knowledge works should be shared",
+      "statement": "Local Contexts makes Traditional Knowledge labels, applied to traditional knowledge works to advise people how to share them. For example, a label may say a work is meant to be seen by women, so that an institution can share it in a way that honours that preference.",
+      "concepts": [
+        "traditional-knowledge-labels",
+        "indigenous-data-sovereignty",
+        "cultural-protocols",
+        "ethical-sharing"
+      ],
+      "tags": [
+        "glam",
+        "indigenous-knowledge",
+        "cultural-heritage"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Jocelyn Miyara (Creative Commons)",
+      "maturity": "not_applicable",
+      "evidence_type": "not_applicable",
+      "model_specificity": "not_applicable",
+      "url_source": "not_captured",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:26:13",
+          "kind": "speech",
+          "quote": "a really wonderful set of labels called traditional knowledge labels that are made by local contexts and are applied to traditional knowledge works in order to advise people on how to share them"
+        },
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:26:13",
+          "kind": "speech",
+          "quote": "there might be a label that says that this is a work that's meant to be seen by women"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#apply-sharing-protocols-at-ai-ingestion",
+      "type": "pattern",
+      "title": "Apply community sharing protocols such as Traditional Knowledge labels to how works are ingested into AI",
+      "statement": "Miyara thought it would be really important to apply community-defined sharing protocols such as Traditional Knowledge labels not only to how institutions display works but also to the way those works might get ingested into AI.",
+      "concepts": [
+        "traditional-knowledge-labels",
+        "training-data-governance",
+        "consent",
+        "data-provenance",
+        "indigenous-data-sovereignty"
+      ],
+      "tags": [
+        "ai-ethics",
+        "training-data",
+        "indigenous-knowledge"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Jocelyn Miyara (Creative Commons)",
+      "maturity": "idea",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "links": [
+        {
+          "rel": "uses",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#traditional-knowledge-labels-local-contexts"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:26:13",
+          "kind": "speech",
+          "quote": "I think it would be really important to kind of apply that to the way that those works might get ingested into AI"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#caution-about-indigenous-looking-ai-outputs",
+      "type": "practice",
+      "title": "Be cautious about AI output that looks like indigenous art but was not made by an indigenous person",
+      "statement": "On outputs, Miyara said it is important to be cautious about things that seem like an indigenous work of art but may not have been made by an indigenous person.",
+      "concepts": [
+        "cultural-appropriation",
+        "authenticity",
+        "ai-generated-content",
+        "indigenous-art"
+      ],
+      "tags": [
+        "arts",
+        "indigenous-knowledge",
+        "ai-ethics"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Jocelyn Miyara (Creative Commons)",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:26:13",
+          "kind": "speech",
+          "quote": "thinking about what might be something that seems like an indigenous work of art maybe isn't made by an indigenous person, and being cautious about that"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#ask-communities-for-permission-and-collaboration",
+      "type": "practice",
+      "title": "Ask indigenous communities for permission and collaboration: do they want to participate, and how?",
+      "statement": "Sherrick said a place to engage is to actually ask for permission, interaction and collaboration: ask communities whether they want to participate in the process, how they want to participate, and what needs to be done differently for indigenous communities.",
+      "concepts": [
+        "consent",
+        "community-participation",
+        "co-design",
+        "indigenous-data-sovereignty"
+      ],
+      "tags": [
+        "ai-ethics",
+        "indigenous-knowledge"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Allison Sherrick (METRO)",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "links": [
+        {
+          "rel": "addresses",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#fear-ai-replaces-indigenous-creative-processes"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:27:10",
+          "kind": "speech",
+          "quote": "I think a place to engage would be to actually ask for permission, and, and interaction and collaboration and say, Do you want to participate in this process? How do you want to participate? What do we need to do differently for the indigenous communities?"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#indigenous-language-support-at-50-percent-accuracy",
+      "type": "claim",
+      "title": "Some large tech companies claim indigenous-language support while internal metrics accept about 50% accuracy",
+      "statement": "Sherrick said that for some language model training, large tech corporations claim multiple-language support for certain indigenous languages while internally using metrics under which a 50% accuracy rate is enough to claim multilingual support.",
+      "details": "No company, model or source named.",
+      "concepts": [
+        "low-resource-languages",
+        "multilingual-models",
+        "evaluation-metrics",
+        "indigenous-languages"
+      ],
+      "tags": [
+        "big-tech",
+        "language-technology",
+        "ai-ethics"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Allison Sherrick (METRO)",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_stated",
+      "numbers": [
+        {
+          "value": "50%",
+          "measures": "accuracy rate under which some large tech companies internally claim multilingual support for indigenous languages",
+          "metric_type": "claimed"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:27:10",
+          "kind": "speech",
+          "quote": "some of these large tech corporations that say they have, oh, they have multiple language support for certain indigenous languages and things. But internally, they're using metrics where they can have a 50% accuracy rate. And then they'll claim that they have multilingual support"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#low-accuracy-language-support-as-commodification",
+      "type": "claim",
+      "title": "Claiming to preserve a language with output that is half wrong may be commodification or box-ticking, not preservation",
+      "statement": "Sherrick asked whether a company whose output in an indigenous language is 50% inaccurate can really claim to be saving or preserving that language, or whether it is commodifying it and 'checking it off your list' to say it is preserving cultural heritage; she concluded that consent is needed within the communities being represented.",
+      "concepts": [
+        "cultural-commodification",
+        "language-preservation",
+        "ethics-washing",
+        "low-resource-languages"
+      ],
+      "tags": [
+        "language-technology",
+        "ai-ethics",
+        "indigenous-knowledge"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Allison Sherrick (METRO)",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "numbers": [
+        {
+          "value": "50%",
+          "measures": "share of inaccurate output in the hypothetical she posed",
+          "metric_type": "illustrative"
+        }
+      ],
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#indigenous-language-support-at-50-percent-accuracy"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:27:10",
+          "kind": "speech",
+          "quote": "if 50% of the communication that you're producing is inaccurate"
+        },
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:27:10",
+          "kind": "speech",
+          "quote": "Can you really claim that you are saving this indigenous language that you're preserving it? Or are you commodifying? Are you? Are you checking it off your list"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#consent-from-represented-communities",
+      "type": "practice",
+      "title": "Obtain consent from the communities an AI system claims to represent",
+      "statement": "Sherrick said there needs to be consent within the communities that technology builders say they are representing. Matthew Allen agreed that consent is extremely important, speaking as a Black man about collaboration with, or incorporation of things indigenous to, African American, Caribbean American and other communities.",
+      "details": "First quote Sherrick (main claim); second quote moderator Matthew Allen agreeing.",
+      "concepts": [
+        "consent",
+        "community-representation",
+        "indigenous-data-sovereignty"
+      ],
+      "tags": [
+        "ai-ethics",
+        "diversity-and-inclusion"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Allison Sherrick (METRO)",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#ask-communities-for-permission-and-collaboration"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:27:10",
+          "kind": "speech",
+          "quote": "we need to have consent within the communities that we say we are representing"
+        },
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:28:23",
+          "kind": "speech",
+          "quote": "Consent is an extremely important thing when it comes to these sorts of things, particularly, as you know, me, as a black man"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#what-problem-are-you-trying-to-solve",
+      "type": "practice",
+      "title": "Judge an AI use by asking what problem it is meant to solve and whether it actually solved it, considering impact as well as output",
+      "statement": "Miyara's advice for ethical generative AI: ask what problem you are trying to solve and whether what you did actually solved it, and think about the impact of using AI as well as the output it produces.",
+      "concepts": [
+        "problem-framing",
+        "impact-assessment",
+        "responsible-ai"
+      ],
+      "tags": [
+        "ai-ethics",
+        "ai-strategy"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Jocelyn Miyara (Creative Commons)",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:31:20",
+          "kind": "speech",
+          "quote": "what problem are you trying to solve? And did what you just do actually solve that problem?"
+        },
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:31:20",
+          "kind": "speech",
+          "quote": "I think it's important to think about the impact of the use of your, your AI as well as the output"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#levis-ai-generated-diverse-models",
+      "type": "example",
+      "title": "Levi's used generative AI images of diverse models instead of hiring diverse models",
+      "statement": "Miyara cited a Levi's ad campaign in which the company used generative AI to create images of a diverse set of models instead of hiring them. The campaign looked diverse, but it missed the chance to hire and pay real diverse models who could probably use the money.",
+      "details": "A public company example relayed by the speaker (cited_research per schema edge case); no source named.",
+      "concepts": [
+        "synthetic-media",
+        "ai-generated-models",
+        "representation",
+        "job-displacement"
+      ],
+      "tags": [
+        "advertising",
+        "fashion",
+        "diversity-and-inclusion"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Jocelyn Miyara (Creative Commons)",
+      "maturity": "not_applicable",
+      "evidence_type": "cited_research",
+      "model_specificity": "not_applicable",
+      "links": [
+        {
+          "rel": "example_of",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#synthetic-diversity-replaces-real-people"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:31:20",
+          "kind": "speech",
+          "quote": "Levi's decided to, instead of hiring a diverse set of models, user generated AI to create images of a diverse set of models"
+        },
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:31:20",
+          "kind": "speech",
+          "quote": "that created a diverse looking ad campaign, but you missed out on hiring a bunch of diverse models and actually paying people"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#synthetic-diversity-replaces-real-people",
+      "type": "anti_pattern",
+      "title": "Achieving diversity in outputs by synthesising it can defeat the goal by replacing the real people it should include",
+      "statement": "Producing diverse-looking output with generative AI can solve the surface problem while undermining the underlying one: in the Levi's example, an AI-generated diverse campaign meant that diverse models were not hired or paid.",
+      "details": "Generalised by the extractor from Miyara's Levi's example and her 'what problem are you trying to solve' advice.",
+      "concepts": [
+        "synthetic-media",
+        "representation",
+        "impact-assessment",
+        "diversity-washing"
+      ],
+      "tags": [
+        "ai-ethics",
+        "diversity-and-inclusion"
+      ],
+      "stance": "cautioned",
+      "framing": "generalised",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Jocelyn Miyara (Creative Commons)",
+      "maturity": "not_applicable",
+      "evidence_type": "cited_research",
+      "model_specificity": "not_applicable",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#what-problem-are-you-trying-to-solve"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:31:20",
+          "kind": "speech",
+          "quote": "that created a diverse looking ad campaign, but you missed out on hiring a bunch of diverse models and actually paying people who, you know, could probably use the money"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#invest-in-ethical-culturally-specific-datasets",
+      "type": "practice",
+      "title": "Put more resources into finding and creating ethical datasets for under-documented cultural heritage",
+      "statement": "On ethics, Kengchakaj said cultural heritage needs much more research and resources on input data; focusing just on pitch information, there is already a lack of it, so one could start by putting more resources into finding datasets that are more ethical.",
+      "details": "Part of the sentence is garbled ('more to itself').",
+      "concepts": [
+        "dataset-creation",
+        "data-scarcity",
+        "ethical-data-sourcing",
+        "underrepresented-cultures"
+      ],
+      "tags": [
+        "cultural-heritage",
+        "music",
+        "training-data"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "medium",
+      "speaker": "Kengchakaj (elekhlekha artist collective)",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "links": [
+        {
+          "rel": "addresses",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#no-dataset-for-southeast-asian-tuning-system"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:32:00",
+          "kind": "speech",
+          "quote": "there's a lot more research and resources, finding that we need to maybe working on that and thinking about as, let's say, input, just just focus on the pitch information that's already like, there's a lack of that information"
+        },
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:32:00",
+          "kind": "speech",
+          "quote": "maybe we could start with putting more resources into finding data sets that are more to itself, and ethical in a way"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#ai-as-tool-not-solution",
+      "type": "concept",
+      "title": "Frame AI as a tool, not a solution",
+      "statement": "Sherrick said starting from the framework of AI as a tool, not as a solution, is always a good place, because there is a lot of hype presenting AI as a solution to all problems where everything will be 'golden and magical'; there is no hand-waving it in certain situations.",
+      "concepts": [
+        "ai-as-tool",
+        "ai-hype",
+        "technosolutionism"
+      ],
+      "tags": [
+        "ai-strategy",
+        "ai-ethics"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Allison Sherrick (METRO)",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:32:54",
+          "kind": "speech",
+          "quote": "I think starting from the framework of AI as a tool, not as a solution is always a good place"
+        },
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:32:54",
+          "kind": "speech",
+          "quote": "there's a lot of emphasis and hype right now on like, a nice solution to all the problems and everything will be golden and magical"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#cross-disciplinary-stewardship-of-cultural-heritage",
+      "type": "practice",
+      "title": "Keep doing cross-disciplinary work and widen the voices listened to, not just technical or internal perspectives",
+      "statement": "Sherrick said institutions still have to keep doing cross-disciplinary work to be good stewards of cultural heritage and the historical record, and need more collaboration drawing on cross-disciplinary expertise so they are not coming from only a technical or internally focused perspective but keep widening the voices they listen to.",
+      "concepts": [
+        "multidisciplinary-approach",
+        "stewardship",
+        "stakeholder-inclusion"
+      ],
+      "tags": [
+        "glam",
+        "cultural-heritage",
+        "ai-strategy"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Allison Sherrick (METRO)",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#ai-as-tool-not-solution"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:32:54",
+          "kind": "speech",
+          "quote": "we're gonna still have to keep doing our cross disciplinary work to be good stewards of cultural heritage, and the historical record"
+        },
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:32:54",
+          "kind": "speech",
+          "quote": "make sure that we're not coming from just a technical perspective, or just a internally focused perspective, but that we keep trying to widen the voices that we're listening to"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#press-big-tech-for-training-data-transparency",
+      "type": "practice",
+      "title": "Press big tech companies to disclose where their training materials come from as a condition of using their outputs",
+      "statement": "As a practical step, Sherrick said institutions need to keep pressing big tech companies for more transparency, insisting on understanding where their training materials are sourced from if they want to keep using the outputs these companies create.",
+      "concepts": [
+        "ai-transparency",
+        "training-data-provenance",
+        "responsible-ai-procurement"
+      ],
+      "tags": [
+        "big-tech",
+        "ai-ethics",
+        "glam"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Allison Sherrick (METRO)",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "links": [
+        {
+          "rel": "addresses",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#lack-of-transparency-in-large-ai-tools"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:32:54",
+          "kind": "speech",
+          "quote": "I think that we need to keep pressing for more transparency for big tech companies"
+        },
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:32:54",
+          "kind": "speech",
+          "quote": "we need to better understand where your your training materials are sourced from, if we want to keep using the outputs that these big tech companies are creating"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#only-educated-guesses-about-big-tech-tooling",
+      "type": "limitation",
+      "title": "Outsiders can only make broad-strokes educated guesses about how big-tech AI tools work under the hood",
+      "statement": "Sherrick said that, given current transparency, the cultural heritage community is making only very broad-strokes, educated guesses about big-tech tooling under the hood.",
+      "concepts": [
+        "ai-transparency",
+        "black-box-models",
+        "information-asymmetry"
+      ],
+      "tags": [
+        "big-tech",
+        "ai-ethics"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Allison Sherrick (METRO)",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#lack-of-transparency-in-large-ai-tools"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:32:54",
+          "kind": "speech",
+          "quote": "I think we're making some very, like broad strokes, educated guesses, and they're toolings under the hood"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#audience-poll-optimism-about-ai",
+      "type": "example",
+      "title": "Moderator's show-of-hands poll on optimism versus pessimism about AI (results not captured)",
+      "statement": "Before questions, Matthew Allen asked the audience for a show of hands on who was optimistic about the direction of AI before the event, who felt AI is a bad idea that will lead to bad places, and (jokingly) who would now watch The Terminator and The Matrix differently.",
+      "details": "Audience responses are not recorded in the transcript.",
+      "concepts": [
+        "audience-poll",
+        "public-attitudes-to-ai"
+      ],
+      "tags": [
+        "events"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "medium",
+      "speaker": "Matthew Allen (BRIC Arts)",
+      "maturity": "not_applicable",
+      "evidence_type": "anecdote",
+      "model_specificity": "not_applicable",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:34:15",
+          "kind": "speech",
+          "quote": "how many of you were optimistic about AI the direction that's going to show up hands"
+        },
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:34:15",
+          "kind": "speech",
+          "quote": "how many of you here feel like even before you got here that AI is a bad idea and that it's going to lead us to bad places"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#films-as-ai-reference-points",
+      "type": "resource",
+      "title": "Films referenced as popular AI reference points: The Terminator, The Matrix and 2001: A Space Odyssey (HAL)",
+      "statement": "Matthew Allen joked about watching The Terminator and The Matrix differently after the panel, and Allison Sherrick contrasted active definition and education with passively ending up with HAL from 2001: A Space Odyssey.",
+      "details": "Mixed sources: first quote Allen (moderator), second Sherrick. 'how' is HAL. Mentioned as cultural reference points, not discussed in depth.",
+      "concepts": [
+        "ai-in-popular-culture"
+      ],
+      "tags": [
+        "film"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "high",
+      "speaker": "Matthew Allen (BRIC Arts)",
+      "maturity": "not_applicable",
+      "evidence_type": "not_applicable",
+      "model_specificity": "not_applicable",
+      "url_source": "not_captured",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:34:15",
+          "kind": "speech",
+          "quote": "how many of you are going to watch the Terminator in the matrix much differently?"
+        },
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:36:24",
+          "kind": "speech",
+          "quote": "we're going to end up with like, how from 2001 Space Odyssey"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#reframing-ai-away-from-technocratic-orthodoxy",
+      "type": "concept",
+      "title": "Detaching AI framing from technocratic orthodoxy, e.g. AI as 'applied practice' rather than model, 'contextual privacy' rather than privacy",
+      "statement": "An audience member observed that the panel was detaching the framing of AI from a technocratic orthodoxy, citing reframings such as AI as applied practice instead of a model, and contextual privacy instead of just privacy, and argued that non-technical, especially creative, communities have more capacity to introduce a diverse terminology; they asked how to leverage a diverse lexicon in public education and in pushing back on AI risks.",
+      "concepts": [
+        "ai-framing",
+        "contextual-privacy",
+        "ai-as-practice",
+        "terminology"
+      ],
+      "tags": [
+        "ai-discourse",
+        "public-education"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "audience",
+      "confidence": "high",
+      "speaker": "Audience member",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:35:23",
+          "kind": "speech",
+          "quote": "this kind of like a pursuit of detaching the framing of AI from a more technocratic orthodoxy"
+        },
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:35:23",
+          "kind": "speech",
+          "quote": "reframing AI as instead of a model as applied practice, or instead of just privacy, contextual privacy"
+        },
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:35:23",
+          "kind": "speech",
+          "quote": "non technical communities, particularly creative ones, have more capacity by the nature of their work to introduce a more diverse terminology"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#ai-terminology-is-shifting-ground",
+      "type": "claim",
+      "title": "AI terminology is not settled; it is shifting ground that everyone is still trying to describe",
+      "statement": "Answering the lexicon question, Sherrick said there is much to be said for framing AI in a non-technocratic way, because the terminology in use does not feel settled: it is shifting ground, and everyone is still trying to describe what it really means.",
+      "concepts": [
+        "terminology",
+        "ai-framing",
+        "ai-discourse"
+      ],
+      "tags": [
+        "ai-discourse"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Allison Sherrick (METRO)",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#reframing-ai-away-from-technocratic-orthodoxy"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:36:24",
+          "kind": "speech",
+          "quote": "even like just the terminology that we're all using, it feels like it's not settled. It's like shifting ground. And we're all trying to describe it"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#glam-define-ai-terms-on-own-terms",
+      "type": "practice",
+      "title": "Libraries, archives and museums should define AI terms on their own terms, respecting represented communities",
+      "statement": "Sherrick said there is a lot of room in the cultural heritage space (libraries, archives, museums) to define AI-related things on their own terms, in ways that respect the communities they are supposed to represent.",
+      "concepts": [
+        "terminology",
+        "ai-framing",
+        "community-representation"
+      ],
+      "tags": [
+        "glam",
+        "ai-discourse"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Allison Sherrick (METRO)",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#ai-terminology-is-shifting-ground"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:36:24",
+          "kind": "speech",
+          "quote": "there's a lot of room in the cultural heritage space in the library archives, museum space to define define things on our terms, in, in, in ways that are respective of the communities that we're supposed to be representing"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#educate-staff-and-patrons-manage-expectations",
+      "type": "practice",
+      "title": "Educate staff, patrons and researchers about AI and manage understanding and expectations as tools develop",
+      "statement": "Sherrick said cultural heritage institutions should do AI education for themselves, their patrons or users and researchers, managing understanding and expectations as tools develop, rather than sitting back and passively accepting whatever AI becomes.",
+      "concepts": [
+        "ai-literacy",
+        "expectation-management",
+        "public-education"
+      ],
+      "tags": [
+        "glam",
+        "education"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Allison Sherrick (METRO)",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#glam-define-ai-terms-on-own-terms"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:36:24",
+          "kind": "speech",
+          "quote": "go doing education for ourselves, for our patrons, or users, researchers, and then kind of managing understanding and expectation as tools are developed and go along, rather than just sitting back"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#myth-of-the-american-smile-article",
+      "type": "resource",
+      "title": "'The myth of the American smile' (Medium article): AI group photos give every culture the same American smile",
+      "statement": "An audience member cited a Medium article, 'The myth of the American smile', showing that if you ask an AI for photos of groups of people from different cultures who historically might not have smiled in photos, you get the same American smile across all of them; they used it to illustrate that language models are built through a Western lens.",
+      "concepts": [
+        "cultural-homogenisation",
+        "image-generation",
+        "representation",
+        "western-lens"
+      ],
+      "tags": [
+        "ai-ethics",
+        "image-generation",
+        "diversity-and-inclusion"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "audience",
+      "confidence": "high",
+      "speaker": "Audience member",
+      "maturity": "not_applicable",
+      "evidence_type": "cited_research",
+      "model_specificity": "not_applicable",
+      "url_source": "not_captured",
+      "links": [
+        {
+          "rel": "example_of",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#ai-plays-to-the-average"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:37:43",
+          "kind": "speech",
+          "quote": "It was a medium article called The myth of the American smile"
+        },
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:37:43",
+          "kind": "speech",
+          "quote": "a photo of a group of people across different cultures who may be historically wouldn't have, you know, smiled in photos, you get the same American smile across everything"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#audience-question-ensuring-cultural-nuance",
+      "type": "open_question",
+      "title": "What question, practice or change would ensure genuine cultural nuance and expression in AI?",
+      "statement": "An audience member, noting that many large language models were trained and built through a Western lens, asked the panel what question they ask themselves, what practice they follow, or what they would like done differently to ensure genuine cultural nuance and expression with AI.",
+      "concepts": [
+        "cultural-nuance",
+        "western-lens",
+        "representation"
+      ],
+      "tags": [
+        "ai-ethics",
+        "diversity-and-inclusion"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "audience",
+      "confidence": "high",
+      "speaker": "Audience member",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_stated",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:37:43",
+          "kind": "speech",
+          "quote": "a lot of large language models have been trained and built through a Western lens"
+        },
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:37:43",
+          "kind": "speech",
+          "quote": "What's going to be a question you ask yourself or practice you do or something you'd like to see done differently in the future to ensure I think genuine, cultural nuance and expression with AI?"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#diverse-hiring-in-ai-model-teams",
+      "type": "practice",
+      "title": "Diverse hiring in organisations that build AI models, so creators bring diverse perspectives",
+      "statement": "Miyara said it is really important that organisations and companies creating AI models hire diversely, so the people creating the models come from diverse perspectives, and that tech companies focus on getting diverse perspectives into their coding rooms.",
+      "concepts": [
+        "diverse-teams",
+        "inclusive-hiring",
+        "representation"
+      ],
+      "tags": [
+        "diversity-and-inclusion",
+        "ai-development"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Jocelyn Miyara (Creative Commons)",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "links": [
+        {
+          "rel": "addresses",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#audience-question-ensuring-cultural-nuance"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:38:35",
+          "kind": "speech",
+          "quote": "in organizations or companies that are creating AI models, that there is a diversity in hiring, and that the people that are creating these models come from diverse perspectives"
+        },
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:38:35",
+          "kind": "speech",
+          "quote": "it's really important that tech companies really focus on getting that diverse perspective in their coding rooms"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#boys-girls-online-sharing-example",
+      "type": "example",
+      "title": "Boys shared everything openly online while girls were more hesitant, linked to early experience of the male gaze",
+      "statement": "Miyara relayed an earlier speaker's example from teaching students about the internet: the boys were perfectly comfortable sharing everything openly while the girls were more hesitant, which she attributed to girls experiencing the male gaze from an early age and being protective. She used it to show why diverse perspectives matter in building AI.",
+      "details": "Relayed from an earlier speaker at the symposium (another session); the male-gaze explanation is Miyara's own.",
+      "concepts": [
+        "gender-differences",
+        "online-privacy",
+        "diverse-perspectives"
+      ],
+      "tags": [
+        "education",
+        "diversity-and-inclusion"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "medium",
+      "speaker": "Jocelyn Miyara (Creative Commons)",
+      "maturity": "not_applicable",
+      "evidence_type": "not_stated",
+      "model_specificity": "not_applicable",
+      "links": [
+        {
+          "rel": "example_of",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#diverse-hiring-in-ai-model-teams"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:38:35",
+          "kind": "speech",
+          "quote": "teaching these students about things on the internet and talking about how the boys were perfectly comfortable with sharing everything openly. And the girls were a little bit more hesitant"
+        },
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:38:35",
+          "kind": "speech",
+          "quote": "girls from an early age have an experience of the male gaze and being protective of that"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#listen-to-ai-oversight-groups-founded-by-whistleblowers",
+      "type": "practice",
+      "title": "Listen to AI oversight and ethics groups, often founded by diverse people fired from big tech for asking hard questions",
+      "statement": "Sherrick said many AI oversight or ethical-analysis groups, such as the Algorithmic Justice League, were founded by diverse people who were fired from big tech companies for asking hard questions or whistleblowing; since the problem is known, the field should listen to what they flag as problematic.",
+      "concepts": [
+        "ai-oversight",
+        "whistleblowing",
+        "diverse-perspectives",
+        "ai-accountability"
+      ],
+      "tags": [
+        "ai-ethics",
+        "big-tech"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Allison Sherrick (METRO)",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "links": [
+        {
+          "rel": "uses",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#algorithmic-justice-league"
+        },
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#diverse-hiring-in-ai-model-teams"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:39:26",
+          "kind": "speech",
+          "quote": "A lot of these companies that are like aI oversight or ethical analysis groups, working groups are usually founded by diverse persons who were fired from the big tech companies for asking hard questions and being whistleblower"
+        },
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:39:26",
+          "kind": "speech",
+          "quote": "So maybe listening to their perspective, what they're flagging as, like problematic and what they're seeing"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#algorithmic-justice-league",
+      "type": "resource",
+      "title": "Algorithmic Justice League: an example of an AI oversight and ethical-analysis group",
+      "statement": "Sherrick named the Algorithmic Justice League as an example of the AI oversight or ethical-analysis groups whose perspectives on what is problematic should be listened to.",
+      "concepts": [
+        "ai-oversight",
+        "ai-accountability"
+      ],
+      "tags": [
+        "ai-ethics",
+        "civil-society"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Allison Sherrick (METRO)",
+      "maturity": "not_applicable",
+      "evidence_type": "not_applicable",
+      "model_specificity": "not_applicable",
+      "url_source": "not_captured",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:39:26",
+          "kind": "speech",
+          "quote": "something like the algorithmic Justice League"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#convenience-reigns-supreme",
+      "type": "claim",
+      "title": "In entertainment and culture, convenience almost always wins, which makes AI worrying",
+      "statement": "Matthew Allen said AI scares him because, in his experience documenting the entertainment, art and culture business over his lifetime, convenience reigned supreme almost all the time, which makes AI very worrisome to him.",
+      "concepts": [
+        "convenience",
+        "technology-adoption",
+        "ai-risk"
+      ],
+      "tags": [
+        "ai-ethics",
+        "culture"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "high",
+      "speaker": "Matthew Allen (BRIC Arts)",
+      "maturity": "not_applicable",
+      "evidence_type": "anecdote",
+      "model_specificity": "not_applicable",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:40:11",
+          "kind": "speech",
+          "quote": "AI does sort of scare me, just because of the way the trajectory of progress has happened in my lifetime"
+        },
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:40:11",
+          "kind": "speech",
+          "quote": "convenience reigned supreme, almost all the time, which is makes AI very worrisome for me"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#one-person-could-build-self-initiating-ai",
+      "type": "prediction",
+      "title": "It may take only one person to create generative AI that no longer needs a human to initiate it",
+      "statement": "Responding to a point from the previous panel that a human is still needed to initiate AI, Allen worried that it will take only one person to create generative AI that does not need a person to initiate it, and since progress and convenience always win, that would put us 'in real trouble'.",
+      "details": "The 'human must initiate' point is relayed from a speaker in the previous panel (not_stated source for that part); the prediction is Allen's.",
+      "concepts": [
+        "autonomous-ai",
+        "ai-risk",
+        "human-in-the-loop"
+      ],
+      "tags": [
+        "ai-safety",
+        "future-of-ai"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "high",
+      "speaker": "Matthew Allen (BRIC Arts)",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#convenience-reigns-supreme"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:40:11",
+          "kind": "speech",
+          "quote": "you still need a human being to initiate the AI to do its thing"
+        },
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:40:11",
+          "kind": "speech",
+          "quote": "it's only going to take one person to create generative AI that doesn't need a person to initiate it"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#ai-as-auxiliary-not-replacement",
+      "type": "concept",
+      "title": "AI should be an auxiliary, an assist, rather than something that takes over and makes people lazy",
+      "statement": "Allen said conferences and conversations like this help people understand that AI should ultimately be used as an auxiliary, an assist, rather than something that takes over and makes everyone lazy (a term he noted he had learned the day before is a misnomer).",
+      "concepts": [
+        "augmentation-vs-replacement",
+        "ai-as-tool",
+        "human-ai-interaction"
+      ],
+      "tags": [
+        "ai-strategy"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "high",
+      "speaker": "Matthew Allen (BRIC Arts)",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "links": [
+        {
+          "rel": "agrees_with",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#ai-as-tool-not-solution"
+        },
+        {
+          "rel": "agrees_with",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#interdependent-human-machine-collaboration"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:40:11",
+          "kind": "speech",
+          "quote": "AI is ultimately should be used as an auxiliary, in my opinion, you know, an assist, rather than something that's going to take over"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#education-levels-the-playing-field",
+      "type": "practice",
+      "title": "Get AI education and pass it on: education levels the playing field for all communities",
+      "statement": "Allen closed by urging attendees to take what they learned from the panels, get as much education as they can and pass it on to those who most need it, because educating people is what levels the playing field, which he called a huge part of cultural identity: an even playing field for education for all communities.",
+      "concepts": [
+        "ai-literacy",
+        "public-education",
+        "equity",
+        "knowledge-sharing"
+      ],
+      "tags": [
+        "education",
+        "diversity-and-inclusion"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "high",
+      "speaker": "Matthew Allen (BRIC Arts)",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:40:11",
+          "kind": "speech",
+          "quote": "get as much education as you can, and then pass it on to the people who you feel would best need it"
+        },
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:40:11",
+          "kind": "speech",
+          "quote": "the leveling the playing field is is educating people, which is a huge important part when it comes to cultural identity"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#sentiment-and-entity-extraction-on-transcripts",
+      "type": "practice",
+      "title": "Apply NLP to audiovisual transcripts (VTT files), not just OCR text, to extract entities from oral and recorded material",
+      "statement": "METRO's NLP post-processing covers transcript files from audiovisual material (VTT) as well as OCR-extracted text and other text files, so entities and sentiment are extracted from recorded material too.",
+      "details": "'VGTs' read as VTT transcript files; the emphasis on audiovisual transcripts is the extractor's.",
+      "concepts": [
+        "natural-language-processing",
+        "audiovisual-archives",
+        "transcripts",
+        "metadata-enrichment"
+      ],
+      "tags": [
+        "archives",
+        "glam",
+        "metadata"
+      ],
+      "framing": "generalised",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "medium",
+      "speaker": "Allison Sherrick (METRO)",
+      "maturity": "production",
+      "evidence_type": "production_experience",
+      "model_specificity": "not_applicable",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#nlp-post-processing-of-repository-text"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:04:45",
+          "kind": "speech",
+          "quote": "we do post processing on the each OCR extracted text VGTs other kinds of text files"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#ai-hoped-to-recover-lost-cultural-knowledge",
+      "type": "claim",
+      "title": "Artists hoped AI could help recover endangered cultural knowledge, but this depends on data that does not exist",
+      "statement": "Kengchakaj said that when his collective started relearning a Southeast Asian tuning system, they thought AI might help them find the narrative or recover lost voices; in practice, AI could not be used because no dataset existed.",
+      "concepts": [
+        "cultural-revitalisation",
+        "data-scarcity",
+        "ai-for-heritage"
+      ],
+      "tags": [
+        "music",
+        "cultural-heritage"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "speaker": "Kengchakaj (elekhlekha artist collective)",
+      "maturity": "not_applicable",
+      "evidence_type": "anecdote",
+      "model_specificity": "not_applicable",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#southeast-asian-tuning-system-project"
+        },
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#no-dataset-for-southeast-asian-tuning-system"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:13:37",
+          "kind": "speech",
+          "quote": "one of the things that we think about is maybe we can use AI to help us find that narrative or find that last voices. But also what we find is, first, there's no this kind of data set existed at all"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#indigenous-traditions-enhanced-not-replaced",
+      "type": "practice",
+      "title": "Present AI to the public as able to enhance indigenous traditions rather than replace them",
+      "statement": "Allen framed the goal as normalising AI in a positive way and reassuring the public that indigenous traditions and arts can be enhanced or moved forward using AI rather than being outright replaced.",
+      "details": "Moderator's framing of a question to the panel.",
+      "concepts": [
+        "augmentation-vs-replacement",
+        "indigenous-art",
+        "public-trust"
+      ],
+      "tags": [
+        "arts",
+        "cultural-heritage"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "high",
+      "speaker": "Matthew Allen (BRIC Arts)",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "links": [
+        {
+          "rel": "addresses",
+          "to": "2023-09-13_07_diversity-and-cultural-identity#fear-ai-replaces-indigenous-creative-processes"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:24:53",
+          "kind": "speech",
+          "quote": "to reassure the public, that these indigenous traditions and indigenous arts can be enhanced, or moved forward using AI rather than being outright outrightly replaced"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#metro-organisation",
+      "type": "resource",
+      "title": "METRO (Metropolitan New York Library Council): repository hosting, metadata and digital collection services",
+      "statement": "The Metropolitan New York Library Council (METRO) has digital services teams that provide repository hosting, metadata and support services for digital collections and custom digital projects development; Allison Sherrick is its digital projects and services manager.",
+      "details": "From the moderator's introduction.",
+      "concepts": [
+        "digital-collections",
+        "library-consortium"
+      ],
+      "tags": [
+        "libraries",
+        "glam"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "high",
+      "speaker": "Matthew Allen (BRIC Arts)",
+      "maturity": "not_applicable",
+      "evidence_type": "not_applicable",
+      "model_specificity": "not_applicable",
+      "url_source": "not_captured",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:01:10",
+          "kind": "speech",
+          "quote": "she is the digital projects and services manager at the metropolitan New York Library Council where she works with metros digital service teams to extend metros repository hosting metadata, and support services for digital collections and custom digital projects development"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_07_diversity-and-cultural-identity#elekhlekha-collective",
+      "type": "resource",
+      "title": "elekhlekha: two-person artistic collective of pianist and electronics experimentalist Kengchakaj",
+      "statement": "Kengchakaj is an award-winning pianist, improviser, composer and electronics experimentalist and one half of the artistic collective elekhlekha (transcribed as 'electronica'), which works on relearning Southeast Asian tuning and gong-ensemble practices.",
+      "details": "Name corrected from 'electronica' via corpus.json; introduction by the moderator.",
+      "concepts": [
+        "artist-collective",
+        "experimental-music"
+      ],
+      "tags": [
+        "music",
+        "arts"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "high",
+      "speaker": "Matthew Allen (BRIC Arts)",
+      "maturity": "not_applicable",
+      "evidence_type": "not_applicable",
+      "model_specificity": "not_applicable",
+      "url_source": "not_captured",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+          "ts": "00:01:10",
+          "kind": "speech",
+          "quote": "he is an award winning pianist, improviser and composer, electronics experimentalist and one half of the artistic collective electronica"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3464 @@
+{
+  "schema_version": 1,
+  "conference": "genai-creativity-cycle-2023",
+  "session": "2023-09-13_05_creativity-and-collaboration",
+  "extracted_at": "2026-12-17T15:00:00+11:00",
+  "extracted_by": "claude-opus-5-5",
+  "sources": [
+    {
+      "path": "summaries/2023-09-13_05_creativity-and-collaboration.md",
+      "sha256": "4d01ba1f6144ff4c"
+    },
+    {
+      "path": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+      "sha256": "1766f766ae8d22c9"
+    }
+  ],
+  "coverage_notes": "Full ~42-minute panel transcript (publisher machine transcript, no slides, empty abstract), including two audience questions. Speaker labels: the first audience question (00:33:11) sits under the moderator's label; the turn labelled Sarvesh Mahajan from 00:33:48 also holds an audience follow-up (00:35:25, 'we're all archivists'), a reply attributed to Mahajan by content (00:36:27, attribution inferred) and a second audience question (00:37:13); items follow content, with audience items using speaker 'Audience member'. Announcer items use speaker 'Announcer (Engelberg Center Live!)' and attribution mc. Names corrected in statements: 'Mac sales' -> Max Sills, 'us sandwich Mahajan' -> Sarvesh Mahajan, 'electric' -> elekhlekha, 'mid journey'/'Midrand'/'MIT journey'/'MIT Germany' -> Midjourney, 'chat GBT'/'cash EBT' -> ChatGPT, 'bina 48' -> BINA48, 'MLMs' -> LLMs, 'meadows' -> Meta (last two by context). Not resolved: Stiles' mother's tribe ('the comics'), the word after 'conceptual' ('cone OMA'), 'MX' in Stiles' list of writers, 'Michelle' (probably the moderator), Sills' former role ('Google Open Source LEGO Group', not extracted), Stiles' poetry collection title (not extracted). The moderator's introduction (00:00:53) is heavily garbled; only clear facts were used, with confidence medium. Max Sills' idea/expression passage (00:08:32) is partly incoherent. The moderator calls this 'the sixth panel'. No measured results; numbers are recollections and informal estimates. Moderator items use attribution mc.",
+  "source_attribution": {
+    "citation": "Engelberg Center Live!, *GenAI & the Creativity Cycle: Creativity, machines, and the heritage commons — What collaboration opportunities are there?* (Oct. 2, 2023), https://eclive.engelberg.center/episodes/genai-the-creativity-cycle-creativity-machines-and-the-heritage-commons-what-collaboration-opportunities-are-there-91LsyNOe",
+    "source_url": "https://eclive.engelberg.center/episodes/genai-the-creativity-cycle-creativity-machines-and-the-heritage-commons-what-collaboration-opportunities-are-there-91LsyNOe",
+    "licence": "CC BY 4.0 International",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Knowledge items extracted from the transcript by claude-opus-5-5 on 2026-12-17: statements paraphrase, evidence quotes are verbatim. Not endorsed by the speakers or the publisher."
+  },
+  "items": [
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#cc-consultation-on-sharing-in-genai-age",
+      "type": "example",
+      "title": "Creative Commons symposium as part of a consultation on sharing culture in the public interest in the age of generative AI",
+      "statement": "The 'Generative AI and the Creativity Cycle' symposium, hosted by Creative Commons at the Engelberg Center on Innovation Law and Policy at NYU Law and recorded on 13 September 2023, was described as part of Creative Commons' broader consultation with cultural heritage, creative and tech communities on supporting the sharing of knowledge and culture thoughtfully and in the public interest in the age of generative AI.",
+      "details": "Said by the podcast announcer in the episode introduction, not by a panellist.",
+      "concepts": [
+        "stakeholder-consultation",
+        "open-sharing",
+        "public-interest"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "cultural-heritage",
+        "commons",
+        "creative-commons"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "high",
+      "numbers": [
+        {
+          "value": "13 September 2023",
+          "measures": "recording date of the panel",
+          "metric_type": "claimed"
+        }
+      ],
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Announcer (Engelberg Center Live!)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:00:03",
+          "kind": "speech",
+          "quote": "This symposium is part of Creative Commons broader consultation with the cultural heritage creative and tech communities to support sharing knowledge and culture thoughtfully and in the public interest in the age of generative AI"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#cc-youtube-recordings",
+      "type": "resource",
+      "title": "Video recordings of all symposium panels on the Creative Commons YouTube channel, licensed CC BY",
+      "statement": "The announcer said video recordings of all panels of the Generative AI and the Creativity Cycle symposium are on the Creative Commons YouTube channel, openly licensed under CC BY.",
+      "concepts": [
+        "open-licensing",
+        "conference-recordings"
+      ],
+      "tags": [
+        "creative-commons",
+        "resource"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Announcer (Engelberg Center Live!)",
+      "url_source": "not_captured",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:00:03",
+          "kind": "speech",
+          "quote": "You can find that video recordings for all panels on Creative Commons YouTube channel licensed openly via CC BY"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#ai-feedback-loop-what-is-missing",
+      "type": "open_question",
+      "title": "How does working with AI in a feedback loop shift a creator's thinking, and what is missing from that process?",
+      "statement": "Moderator Nitcha Tothong asked the panel how AI informs creative practice and thinking, how that feedback-loop process enhances or shifts the way creators think, and what is missing from it.",
+      "concepts": [
+        "human-ai-collaboration",
+        "creative-process",
+        "feedback-loop"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Nitcha Tothong (elekhlekha artist collective)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:15:36",
+          "kind": "speech",
+          "quote": "how that process of like feedback loops like that, enhance or shift the way you're thinking, and what is missing from that process?"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#machine-learning-vs-artificial-intelligence-terms",
+      "type": "concept",
+      "title": "'Machine learning' describes a collaborative process better than the 'alien' term 'artificial intelligence'",
+      "statement": "Nitcha Tothong said 'artificial intelligence' feels tense and alien to her, while 'machine learning' is straightforward about what the algorithm does: you make a model and train it, and it learns from you, which gives it a collaborative aspect.",
+      "concepts": [
+        "ai-terminology",
+        "human-ai-collaboration",
+        "framing-of-ai"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "medium",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Nitcha Tothong (elekhlekha artist collective)",
+      "links": [
+        {
+          "rel": "agrees_with",
+          "to": "2023-09-13_05_creativity-and-collaboration#augmented-imagination-term"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:20:47",
+          "kind": "speech",
+          "quote": "artificial intelligence is kind of like this tense, and make it intelligent is kind of like Alien in a way. But machine learning is really straightforward."
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:20:47",
+          "kind": "speech",
+          "quote": "your training you making model and then training like it learning from from you. So it has like that collaborative aspect."
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#existing-power-structures-carry-into-ai-tools",
+      "type": "claim",
+      "title": "Existing boundaries of language and power structures carry over into AI tools",
+      "statement": "Nitcha Tothong said that systems we already have, such as the boundaries of languages and existing power structures, carry over into (adapt onto) AI tools.",
+      "concepts": [
+        "power-structures",
+        "bias-in-ai",
+        "language-dominance"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "ai-ethics"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "medium",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Nitcha Tothong (elekhlekha artist collective)",
+      "links": [
+        {
+          "rel": "agrees_with",
+          "to": "2023-09-13_05_creativity-and-collaboration#same-old-human-evils"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:20:47",
+          "kind": "speech",
+          "quote": "the boundary of like, the languages, or like the boundary of like, the power structure that we already have that definitely like adapt on these like AI tools"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#shift-ai-to-collaborative-better-world",
+      "type": "open_question",
+      "title": "How can AI use be shifted into a collaborative effort for a better creative world?",
+      "statement": "Given that existing language boundaries and power structures carry over into AI tools, Nitcha Tothong asked how to do better and shift AI use into a collaborative effort to make a better creative world.",
+      "concepts": [
+        "human-ai-collaboration",
+        "power-structures"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "ai-ethics"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "medium",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Nitcha Tothong (elekhlekha artist collective)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_05_creativity-and-collaboration#existing-power-structures-carry-into-ai-tools"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:20:47",
+          "kind": "speech",
+          "quote": "how we do better in terms of like, she, like made the shift in a way that is like, it's a collaborative effort to make a better, better create the world or like better world?"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#translation-shifts-meaning-non-english-creators",
+      "type": "problem",
+      "title": "Creators working in non-English languages lose or shift meaning because models and terminology are mostly English",
+      "statement": "Nitcha Tothong said she works in Thai while many models and much of the terminology are in English, so translation shifts the meaning and what the content contains. She asked what is left out when creators work through such tools.",
+      "details": "The transcript reads 'there's less shift in the meaning'; from context she means translation causes a shift in meaning.",
+      "concepts": [
+        "language-dominance",
+        "translation",
+        "multilingual-ai",
+        "english-centric-models"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "localisation"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "medium",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Nitcha Tothong (elekhlekha artist collective)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:28:27",
+          "kind": "speech",
+          "quote": "I'm speaking in also Thai. And many of the modal and many terminology is like in English. With the translation, there's less shift in the meaning and shift in what it contain actually."
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:28:27",
+          "kind": "speech",
+          "quote": "Is there anything that you feel like if cannot be contained in those"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#first-ai-literature-at-auction-house",
+      "type": "example",
+      "title": "Sasha Stiles described as the first writer of AI-powered literature at a major auction house",
+      "statement": "In her introduction, the moderator described Sasha Stiles (poet, language artist and AI researcher) as the first writer of AI-powered literature at a major auction house, and as named one of the top artists shaping the digital art scene.",
+      "details": "Moderator's introduction; the auction house is not named. The intro passage is heavily garbled in the machine transcript.",
+      "concepts": [
+        "ai-literature",
+        "ai-art-market"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "poetry",
+        "digital-art"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "medium",
+      "maturity": "not_applicable",
+      "evidence_type": "anecdote",
+      "model_specificity": "not_applicable",
+      "speaker": "Nitcha Tothong (elekhlekha artist collective)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:00:53",
+          "kind": "speech",
+          "quote": "She became the first writer of AI power and literature of major auction house and has been named one of the top artists shaping the digital art scene"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#llm-as-co-author",
+      "type": "practice",
+      "title": "Use large language models as a co-author and collaborator to expand a writing practice",
+      "statement": "Writer and language artist Sasha Stiles said she mostly uses generative text tools and large language models, and mainly as a co-author and collaborator. She has written many poems with AI, and her main interest is writing with these tools as a way to think about how to expand her own practice as a writer.",
+      "concepts": [
+        "human-ai-collaboration",
+        "co-authorship",
+        "creative-writing",
+        "large-language-models"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "poetry",
+        "writing"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "production",
+      "evidence_type": "production_experience",
+      "model_specificity": "not_applicable",
+      "speaker": "Sasha Stiles (Artist)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:05:07",
+          "kind": "speech",
+          "quote": "I am look mostly using generative text tools using large language models. And for the most part, I'm using them as a co author, I'm using them as a collaborator."
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:05:07",
+          "kind": "speech",
+          "quote": "using these tools in that fashion to kind of write with as a way of sort of thinking about how to expand my own practice as a writer"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#off-the-shelf-gpt2-wrong-voice",
+      "type": "problem",
+      "title": "An off-the-shelf language model did not produce the writer's desired output or voice",
+      "statement": "When Sasha Stiles started writing with GPT-2 in about 2018, the off-the-shelf version quickly turned out not to give the output or voice she wanted.",
+      "concepts": [
+        "base-model-limitations",
+        "voice-and-style",
+        "creative-writing"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "poetry"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "numbers": [
+        {
+          "value": "about 2018",
+          "measures": "when Stiles started writing with GPT-2",
+          "metric_type": "claimed"
+        }
+      ],
+      "maturity": "not_applicable",
+      "evidence_type": "anecdote",
+      "model_specificity": "model_family_specific",
+      "models": [
+        "GPT-2"
+      ],
+      "speaker": "Sasha Stiles (Artist)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:05:07",
+          "kind": "speech",
+          "quote": "I've started in about 2018. Writing with GPT, two, which now feels kind of ancient"
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:05:07",
+          "kind": "speech",
+          "quote": "I started using sort of an off the shelf version of GPT. Two, I quickly realized that it wasn't quite what I wanted, in terms of its output its voice."
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#fine-tune-on-own-corpus",
+      "type": "pattern",
+      "title": "Fine-tune a base language model on your own body of work to give it your voice and concerns",
+      "statement": "To get a model that writes in your own voice, turn your own body of work and related material into a training data set and fine-tune a base model on it. Sasha Stiles took years of her poetry (written for a conventional book), her associated research notes and the material that inspired her, made it into a training set, and created a bespoke GPT-2 reflecting her poetic style and concerns.",
+      "secondary_types": [
+        "solution"
+      ],
+      "details": "No data sizes, tooling or parameters were given. Later in the panel (00:25:35) she says she works by 'fine tuning and creating bespoke and custom generators'.",
+      "concepts": [
+        "fine-tuning",
+        "personal-data-set",
+        "custom-model",
+        "voice-and-style",
+        "training-data"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "poetry",
+        "writing"
+      ],
+      "stance": "recommended",
+      "framing": "generalised",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "numbers": [
+        {
+          "value": "years and years",
+          "measures": "span of her own poetry used as training data",
+          "metric_type": "claimed"
+        }
+      ],
+      "maturity": "production",
+      "evidence_type": "production_experience",
+      "model_specificity": "model_family_specific",
+      "models": [
+        "GPT-2"
+      ],
+      "speaker": "Sasha Stiles (Artist)",
+      "links": [
+        {
+          "rel": "addresses",
+          "to": "2023-09-13_05_creativity-and-collaboration#off-the-shelf-gpt2-wrong-voice"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:05:07",
+          "kind": "speech",
+          "quote": "started to take all of the poetry that I've been writing, you know, for years and years, with the intent of publishing a more conventional book"
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:05:07",
+          "kind": "speech",
+          "quote": "used all my associated research notes, and all the things that had been sorted, inspiring me"
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:05:07",
+          "kind": "speech",
+          "quote": "I turned that all into a training data set, and use that to basically create a bespoke version of GPT. Two, that really reflected my poetic style and my poetic concerns"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#bespoke-gpt2-better-than-stock",
+      "type": "result",
+      "title": "A model fine-tuned on the writer's own poems wrote what she valued much better than the stock model",
+      "statement": "Sasha Stiles said her bespoke, fine-tuned GPT-2 was much better than the off-the-shelf model at writing the kinds of things she felt were valuable.",
+      "details": "Her own judgement; no evaluation method described.",
+      "concepts": [
+        "fine-tuning",
+        "custom-model",
+        "voice-and-style"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "poetry"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "production",
+      "evidence_type": "anecdote",
+      "model_specificity": "model_family_specific",
+      "models": [
+        "GPT-2"
+      ],
+      "speaker": "Sasha Stiles (Artist)",
+      "links": [
+        {
+          "rel": "measures",
+          "to": "2023-09-13_05_creativity-and-collaboration#fine-tune-on-own-corpus"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:05:07",
+          "kind": "speech",
+          "quote": "was much better than the off the shelf model at writing the kinds of things that I felt were valuable"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#non-technical-creator-learns-fine-tuning",
+      "type": "example",
+      "title": "A writer from a linguistics background taught herself enough to fine-tune models",
+      "statement": "Sasha Stiles, who comes from a language and linguistics background rather than a technical one, said she got over her intimidation and taught herself the basics she needed to start fine-tuning the underlying models.",
+      "details": "'MLMs' in the transcript is read as LLMs.",
+      "concepts": [
+        "fine-tuning",
+        "upskilling",
+        "artists-and-technology"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "poetry"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "anecdote",
+      "model_specificity": "model_family_specific",
+      "models": [
+        "GPT-2"
+      ],
+      "speaker": "Sasha Stiles (Artist)",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_05_creativity-and-collaboration#fine-tune-on-own-corpus"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:05:07",
+          "kind": "speech",
+          "quote": "I quickly, you know, got over my intimidation as someone who comes from more of a language, and linguistics background, and I kind of taught myself the basics of what I needed to know to start fine tuning those underlying MLMs."
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#ai-literature-arc-oral-to-generative",
+      "type": "concept",
+      "title": "AI-powered literature as the next step after oral tradition, written language and movable type",
+      "statement": "Sasha Stiles places AI-powered literature on a long arc of language technologies: the oral tradition, the advent of written language, movable type, and now generative text tools alongside other technologies changing how people communicate.",
+      "concepts": [
+        "history-of-writing",
+        "ai-literature",
+        "language-technology"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "poetry",
+        "literature"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Sasha Stiles (Artist)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:05:07",
+          "kind": "speech",
+          "quote": "what AI powered literature means on the grand spectrum from, you know, the oral tradition through the advent of written language and movable type."
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#what-generative-text-means-for-literature",
+      "type": "open_question",
+      "title": "What will generative text tools mean for how literature looks, what it does to us and how it shapes narratives?",
+      "statement": "Sasha Stiles asked what generative text tools mean for how literature will look going forward, what it will do to people, how it will create narratives, and how that will shape the way humans move through the world.",
+      "concepts": [
+        "ai-literature",
+        "narratives",
+        "future-of-writing"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "literature"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Sasha Stiles (Artist)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_05_creativity-and-collaboration#ai-literature-arc-oral-to-generative"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:05:07",
+          "kind": "speech",
+          "quote": "what does this really mean for how literature will look going forward, what it will do to us going forward, how it will kind of create narratives, and how that will shape the way that we as humans move through the world"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#ai-as-conceptual-device",
+      "type": "concept",
+      "title": "AI as a conceptual device for thinking about language and technology, beyond its mechanical use",
+      "statement": "Sasha Stiles said that for her AI is a tool and a collaborator, and also a conceptual device for thinking about larger questions about the relationship between language and technology, much more broadly than the mechanical level.",
+      "details": "The word after 'conceptual' is garbled in the transcript ('cone OMA'); 'device' in the title is the extractor's neutral placeholder.",
+      "concepts": [
+        "language-technology",
+        "ai-as-thinking-tool",
+        "framing-of-ai"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "poetry"
+      ],
+      "stance": "neutral",
+      "framing": "generalised",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "medium",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Sasha Stiles (Artist)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:05:07",
+          "kind": "speech",
+          "quote": "So AI, for me is a tool and a collaborator. It's also kind of a conceptual cone OMA almost, you know, to think about a lot of these larger questions"
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:05:07",
+          "kind": "speech",
+          "quote": "thinking about the relationship between language and technology, much more broadly than, than the mechanical level"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#generative-tools-for-thinking-not-only-output",
+      "type": "concept",
+      "title": "Generative tools are for thinking and articulating, not only for producing outputs",
+      "statement": "Although they are called generative tools, Sasha Stiles said they are not just about generating an output: they help people think through, unlock or articulate something they could not otherwise say, see, draw or paint. She said they are about thinking as much as making, echoing Max Sills.",
+      "concepts": [
+        "ai-as-thinking-tool",
+        "ideation",
+        "human-ai-collaboration",
+        "creative-process"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Sasha Stiles (Artist)",
+      "links": [
+        {
+          "rel": "agrees_with",
+          "to": "2023-09-13_05_creativity-and-collaboration#midjourney-mission-new-ways-of-thinking"
+        },
+        {
+          "rel": "agrees_with",
+          "to": "2023-09-13_05_creativity-and-collaboration#image-generator-as-reflection-tool"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:16:16",
+          "kind": "speech",
+          "quote": "when we're using these tools, it's not just to create something specific, it's to actually think through and kind of unlock or articulate, articulate something that we might not otherwise be able to say or see, or to draw or to paint"
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:16:16",
+          "kind": "speech",
+          "quote": "even though these tools are called generative tools, it's not just about you know, generating an output"
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:16:16",
+          "kind": "speech",
+          "quote": "these tools are not just about making, they're also very well said, like they are about thinking"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#ai-to-probe-interrogate-research",
+      "type": "practice",
+      "title": "Use AI to probe, interrogate and speed-read sources and to make associations at speed and scale",
+      "statement": "Sasha Stiles uses AI tools to probe and interrogate, to turbocharge her own research, to speed-read through material and to make the links and associations poets and writers have always made, but at a speed and scale not possible for someone like T. S. Eliot. She noted the word 'interrogate' had come up a lot over the two days of the symposium.",
+      "concepts": [
+        "ai-assisted-research",
+        "ai-as-thinking-tool",
+        "associative-thinking",
+        "speed-and-scale"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "research",
+        "writing"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "production",
+      "evidence_type": "production_experience",
+      "model_specificity": "not_applicable",
+      "speaker": "Sasha Stiles (Artist)",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_05_creativity-and-collaboration#generative-tools-for-thinking-not-only-output"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:16:16",
+          "kind": "speech",
+          "quote": "I use these tools quite a lot to probe and to interrogate, and to sort of help kind of turbocharge my own research, or to sort of speed read through things and kind of make links and associations"
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:16:16",
+          "kind": "speech",
+          "quote": "It's speed and scale that, you know, wasn't possible for someone like TS Eliot, for example."
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:16:16",
+          "kind": "speech",
+          "quote": "over the past, you know, two days been hearing the word interrogate a lot"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#ai-connects-data-points-beyond-human-minds",
+      "type": "claim",
+      "title": "AI enables connections between data points that individual human minds cannot make",
+      "statement": "Sasha Stiles said AI tools enable people to make connections between data points in a way that individual humans, with analog minds, are simply not equipped to do.",
+      "concepts": [
+        "associative-thinking",
+        "ai-as-thinking-tool",
+        "cognitive-augmentation"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Sasha Stiles (Artist)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:16:16",
+          "kind": "speech",
+          "quote": "enabling us to make connections between data points, in a way that we as individual humans, with our analog, you know, minds are simply not equipped to do"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#augmented-imagination-term",
+      "type": "concept",
+      "title": "'Augmented imagination' or 'amalgamated imagination' as an alternative to 'artificial intelligence'",
+      "statement": "Sasha Stiles finds 'artificial intelligence' a strange and troubling term and prefers to think of AI as 'augmented imagination' or 'amalgamated imagination': combining the questions, curiosity, wonder and ideas she already has with what the tools provide.",
+      "concepts": [
+        "ai-terminology",
+        "framing-of-ai",
+        "augmented-imagination",
+        "human-ai-collaboration"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Sasha Stiles (Artist)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:16:16",
+          "kind": "speech",
+          "quote": "there's the term artificial intelligence, I know is kind of a strange and troubling term. And I tend to think about it as augmented imagination, or amalgamated imagination."
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:16:16",
+          "kind": "speech",
+          "quote": "combining the questions and the curiosity and the wonder the ideas that I already have"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#prosthetic-imagination",
+      "type": "concept",
+      "title": "AI as a 'prosthetic imagination' giving access to a history's worth of information",
+      "statement": "Sasha Stiles describes using AI as 'strapping on a prosthetic imagination': being able to rifle through a history's worth of information at her fingertips, dipping into 'the entire library of Alexandria' without having read any of the books.",
+      "concepts": [
+        "augmented-imagination",
+        "cognitive-augmentation",
+        "knowledge-access"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Sasha Stiles (Artist)",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_05_creativity-and-collaboration#augmented-imagination-term"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:16:16",
+          "kind": "speech",
+          "quote": "kind of strapping on a prosthetic imagination"
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:16:16",
+          "kind": "speech",
+          "quote": "being able to sort of rifle through, you know, a histories worth of information that's right at my fingertips, being able to dip into the entire library of Alexandria without having to have actually read any single one of those books"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#thinking-tool-framing-reduces-fear",
+      "type": "claim",
+      "title": "Approaching AI as a thinking tool reduces the fear factor",
+      "statement": "Sasha Stiles said approaching AI as a tool for thinking and making connections, rather than only for generating outputs, has been revelatory for her and dials down a lot of the fear factor.",
+      "concepts": [
+        "framing-of-ai",
+        "fear-of-ai",
+        "ai-as-thinking-tool"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "anecdote",
+      "model_specificity": "not_applicable",
+      "speaker": "Sasha Stiles (Artist)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_05_creativity-and-collaboration#generative-tools-for-thinking-not-only-output"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:16:16",
+          "kind": "speech",
+          "quote": "being able to approach AI that way, is really revelatory, and dials down a lot of the fear factor"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#conscious-vs-absorbed-influence-originality",
+      "type": "open_question",
+      "title": "Working with AI raises questions about conscious quoting versus absorbed influence, and what 'originating' language means",
+      "statement": "Sasha Stiles said working with AI has made her think about the ways she consciously quotes, refers or alludes to other creative sources, versus everything she has absorbed from the cultural canon just by being human, and about her role as a writer who is supposed to originate language.",
+      "concepts": [
+        "originality",
+        "influence-and-allusion",
+        "authorship",
+        "cultural-canon"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "poetry",
+        "writing"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Sasha Stiles (Artist)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:16:16",
+          "kind": "speech",
+          "quote": "all the ways in which I'm consciously quoting, or referring or alluding to other creative sources, and then all the things that are just kind of innately part of the cultural canon that I've absorbed"
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:16:16",
+          "kind": "speech",
+          "quote": "thinking a lot about, you know, my role as a writer, as someone who's supposed to be originating language"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#large-models-hard-to-retro-fix",
+      "type": "limitation",
+      "title": "Huge foundation models are almost impossible to make good and better retroactively",
+      "statement": "Sasha Stiles said the underlying models at the heart of current AI discussions are staggeringly large, and the idea of retroactively making them good and better is almost an insurmountable challenge. AI is currently thought of as a massive entity almost too big to understand.",
+      "concepts": [
+        "foundation-models",
+        "model-scale",
+        "ai-alignment",
+        "model-improvement"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "ai-ethics"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Sasha Stiles (Artist)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:25:35",
+          "kind": "speech",
+          "quote": "they are staggeringly large. And the idea of, of creating those and kind of retro actively making them good and better, is almost an insurmountable challenge in some way."
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:25:35",
+          "kind": "speech",
+          "quote": "the way that we're thinking about AI right now is as this massive, massive, almost like too big to understand entity"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#layered-personal-ai",
+      "type": "pattern",
+      "title": "Layer a personal model of your own style and history on top of a large general model",
+      "statement": "Let large general models be the background 'stuff that is everywhere out there', and add another level on top: your personal point of view, style, information, references, personal history and experiences. Sasha Stiles said this is what has made AI useful for her as a creative person, and suggested it could make it useful for anyone.",
+      "details": "She relates the idea to her own fine-tuning practice; as a general approach for 'anyone' it is a proposal.",
+      "concepts": [
+        "personal-ai",
+        "personalisation",
+        "fine-tuning",
+        "small-data",
+        "foundation-models"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "idea",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Sasha Stiles (Artist)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_05_creativity-and-collaboration#fine-tune-on-own-corpus"
+        },
+        {
+          "rel": "alternative_to",
+          "to": "2023-09-13_05_creativity-and-collaboration#large-models-hard-to-retro-fix",
+          "note": "personalise on top instead of fixing the large model"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:25:35",
+          "kind": "speech",
+          "quote": "letting those models in a way be the stuff that is everywhere out there, that like is just around us all the time"
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:25:35",
+          "kind": "speech",
+          "quote": "maybe there needs to be another level on top of that, which is, you know, your personal point of view, your style, your information, your references, your personal history, your experiences."
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:25:35",
+          "kind": "speech",
+          "quote": "I'm actually fine tuning and creating bespoke and custom generators"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#personal-layer-acknowledges-troubling-data",
+      "type": "claim",
+      "title": "Combining general and personal models accepts that the world's data is troubling while enabling intimate engagement",
+      "statement": "Sasha Stiles said putting the large general model and a personal layer together accepts that the information out in the world is full of very troubling things and always will be, while using technology to create a more individual and intimate version that lets people engage with the tools on a very different level.",
+      "concepts": [
+        "personal-ai",
+        "training-data-quality",
+        "personalisation"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "ai-ethics"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Sasha Stiles (Artist)",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_05_creativity-and-collaboration#layered-personal-ai"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:25:35",
+          "kind": "speech",
+          "quote": "all the information that's out there in the world is full of very troubling things. And that's always going to be the case."
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:25:35",
+          "kind": "speech",
+          "quote": "to create a version of that, that's more individual and intimate. And that enables you to kind of engage with these tools on a very different level."
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#personal-ai-like-personal-computing",
+      "type": "concept",
+      "title": "Personal AI by analogy with the move from room-sized institutional computers to personal computers",
+      "statement": "Sasha Stiles compared today's AI to early computers: massive room-sized hardware used at institutions, with no individual access, until personal computing gave everybody access and changed everything. She asks how to create a 'personal AI' with small data sets, using the best of the large models and applying it to what is meaningful to individuals.",
+      "concepts": [
+        "personal-ai",
+        "small-data",
+        "historical-analogy",
+        "democratisation"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Sasha Stiles (Artist)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_05_creativity-and-collaboration#layered-personal-ai"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:25:35",
+          "kind": "speech",
+          "quote": "the computers that existed were these massive room size pieces of hardware, that you had to go, you know, use at an institution or something"
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:25:35",
+          "kind": "speech",
+          "quote": "And then the rise of personal computing came and everybody had access to these tools."
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:25:35",
+          "kind": "speech",
+          "quote": "how do we create more of a personal AI? How do we create small data sets?"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#personal-ai-more-fruitful-direction",
+      "type": "claim",
+      "title": "Personal AI and small data sets are a more fruitful direction for the AI conversation",
+      "statement": "Sasha Stiles said that taking what is large, using the best of it and applying it to something more meaningful on an individual basis, that is personal AI, is a valuable way of moving the conversation in a more fruitful direction.",
+      "concepts": [
+        "personal-ai",
+        "small-data"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Sasha Stiles (Artist)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_05_creativity-and-collaboration#personal-ai-like-personal-computing"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:25:35",
+          "kind": "speech",
+          "quote": "taking what's large and using the best of it, but then applying it with something that is more meaningful to us on an individual basis"
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:25:35",
+          "kind": "speech",
+          "quote": "personal AI to me is like something that feels like it is a valuable way of potentially like moving the conversation in a slightly more fruitful direction"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#bina48-hanson-robotics",
+      "type": "tool",
+      "title": "BINA48: a humanoid AI-powered robot by Hanson Robotics used as a digital-immortality experiment",
+      "statement": "BINA48 is a humanoid AI-powered robot built by Hanson Robotics, which Sasha Stiles thinks was built around 2010; she called it a 'cousin' of the much more famous Sophia robot, also from Hanson. Stiles has worked with BINA48 for a while; the moderator's introduction says she has been its poetry mentor since 2018.",
+      "details": "'bina 48' read as BINA48. The second quote is the moderator's garbled introduction ('Dr. B now for the' is read as BINA48); 'since 2018' is from that line.",
+      "concepts": [
+        "humanoid-robots",
+        "digital-immortality",
+        "ai-companions"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "robotics"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "numbers": [
+        {
+          "value": "around 2010",
+          "measures": "when BINA48 was built (Stiles' recollection)",
+          "metric_type": "estimate"
+        },
+        {
+          "value": "since 2018",
+          "measures": "Stiles' work with BINA48 as poetry mentor (moderator intro)",
+          "metric_type": "claimed"
+        }
+      ],
+      "maturity": "not_applicable",
+      "evidence_type": "anecdote",
+      "model_specificity": "not_applicable",
+      "speaker": "Sasha Stiles (Artist)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:29:20",
+          "kind": "speech",
+          "quote": "bina 48 Is this this human humanoid AI powered robot built by Hanson robotics was built I think around 2010 and is a cousin of Sophia robot who's like the much more famous one to come out of Hanson"
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:00:53",
+          "kind": "speech",
+          "quote": "She served as poetry mentor, mentor and humanoid and Dr. B now for the since 2018"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#digital-immortality-mind-file",
+      "type": "concept",
+      "title": "Digital immortality: a 'mind file' of personal data that others can later interact with as if it were you",
+      "statement": "Sasha Stiles described the BINA48 project as an experiment in digital immortality: using information about yourself to create a repository of data, a 'mind file', that will let someone in the future interact with it as though it were you and learn something about you.",
+      "concepts": [
+        "digital-immortality",
+        "mind-file",
+        "personal-data",
+        "personal-ai"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "robotics"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "experiment",
+      "evidence_type": "anecdote",
+      "model_specificity": "not_applicable",
+      "speaker": "Sasha Stiles (Artist)",
+      "links": [
+        {
+          "rel": "example_of",
+          "to": "2023-09-13_05_creativity-and-collaboration#bina48-hanson-robotics"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:29:20",
+          "kind": "speech",
+          "quote": "this whole project is basically an experiment in digital immortality"
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:29:20",
+          "kind": "speech",
+          "quote": "create a repository have data that will enable someone in the future, say, to interact with this mind file as though it was you and learn something about you"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#how-much-of-yourself-to-download",
+      "type": "open_question",
+      "title": "How much of a person must be captured, in what format, and how should it be trained into a useful representation?",
+      "statement": "Sasha Stiles said the digital-immortality work raises the questions of how much about yourself you need to 'download', in what format, how to train it, and how to shape it so that it becomes a useful representation of you.",
+      "concepts": [
+        "digital-immortality",
+        "personal-data",
+        "data-representation",
+        "personal-ai"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Sasha Stiles (Artist)",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_05_creativity-and-collaboration#digital-immortality-mind-file"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:29:20",
+          "kind": "speech",
+          "quote": "how much about yourself? Do you need to sort of download? And in what format? Do you do that? And then how do you train it?"
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:29:20",
+          "kind": "speech",
+          "quote": "how do you sort of shape it so that it becomes sort of a useful representation of you"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#embodied-knowledge-not-in-data",
+      "type": "limitation",
+      "title": "Much of a person's history and embodied, haptic knowledge never becomes data, so models don't capture it",
+      "statement": "Working on BINA48 showed Sasha Stiles the gap between what is readily available online (social media posts and the like) and a person's own history. Many things are taken for granted or embedded in our physicality and don't translate to data, such as haptic information that is not captured in LLMs or other underlying technologies.",
+      "details": "'MLMs' in the transcript is read as LLMs.",
+      "concepts": [
+        "embodied-knowledge",
+        "haptic-information",
+        "data-gaps",
+        "training-data-coverage"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "cultural-heritage",
+        "commons"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "anecdote",
+      "model_specificity": "not_applicable",
+      "speaker": "Sasha Stiles (Artist)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_05_creativity-and-collaboration#digital-immortality-mind-file"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:29:20",
+          "kind": "speech",
+          "quote": "the gap between what's readily available, of course, out there, on the internet, and all that, and then your own personal history"
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:29:20",
+          "kind": "speech",
+          "quote": "they're embedded in our physicality, and they don't actually translate to data in some way"
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:29:20",
+          "kind": "speech",
+          "quote": "all the sort of haptic information that doesn't get captured in, for example, in MLMs"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#poetry-beyond-text",
+      "type": "limitation",
+      "title": "The experience of poetry is not only its text but also spoken word and visual layout on the page",
+      "statement": "Sasha Stiles said that, as a poet, she is keen to think about how much of what shapes the experience of something like poetry is not the text itself but spoken word, or the aesthetics of seeing it on a page in a certain way, which text-only data may miss.",
+      "details": "'which text-only data may miss' joins this to her preceding point about what models do not capture.",
+      "concepts": [
+        "multimodality",
+        "data-gaps",
+        "spoken-word",
+        "visual-poetry"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "poetry"
+      ],
+      "stance": "neutral",
+      "framing": "generalised",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Sasha Stiles (Artist)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_05_creativity-and-collaboration#embodied-knowledge-not-in-data"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:29:20",
+          "kind": "speech",
+          "quote": "what shapes the experience is something like poetry, for example, is not just the text itself, but how much of it is also, you know, spoken word, or how much of it is aesthetic and seeing something on a page in a certain way?"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#language-less-information-face-to-image",
+      "type": "concept",
+      "title": "'Language-less' information: models that read faces to capture unrecognised emotions as images",
+      "statement": "Sasha Stiles speculated that text-to-image and facial-recognition-to-image models, where a model scans your face, catches an emotion you may not even know is there and turns it into an image, point to a 'language-less' kind of information that might reach some of the areas text data misses.",
+      "details": "'language lists' in the transcript is read as 'language-less'.",
+      "concepts": [
+        "multimodality",
+        "facial-recognition",
+        "text-to-image",
+        "emotion-recognition",
+        "data-gaps"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "medium",
+      "maturity": "idea",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Sasha Stiles (Artist)",
+      "links": [
+        {
+          "rel": "addresses",
+          "to": "2023-09-13_05_creativity-and-collaboration#embodied-knowledge-not-in-data"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:29:20",
+          "kind": "speech",
+          "quote": "looking at things like facial recognition to image and like looking at how a model may be able to scan your face and catch an emotion that you don't even maybe know is there and turn that into an image"
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:29:20",
+          "kind": "speech",
+          "quote": "the language lists part of information that might be useful to get at some of some of these areas that are missing"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#mother-tribe-dying-oral-language",
+      "type": "example",
+      "title": "A small Mongolian tribe's dying, largely oral language that is barely represented online or in archives",
+      "statement": "Sasha Stiles said her mother is from a very small tribe of Mongolians, with only about 3,000 members in the US. Its language is dying, is not really represented online or in archival repositories, and much of it is oral tradition that has never been written down.",
+      "details": "The tribe's name is transcribed as 'the comics'; the actual name is not confirmed in the material.",
+      "concepts": [
+        "endangered-languages",
+        "oral-tradition",
+        "data-gaps",
+        "underrepresented-communities"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "cultural-heritage",
+        "commons",
+        "language-preservation"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "numbers": [
+        {
+          "value": "about 3,000",
+          "measures": "members of her mother's tribe in the US",
+          "metric_type": "estimate"
+        }
+      ],
+      "maturity": "not_applicable",
+      "evidence_type": "anecdote",
+      "model_specificity": "not_applicable",
+      "speaker": "Sasha Stiles (Artist)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:29:20",
+          "kind": "speech",
+          "quote": "My mother is from a tribe of Mongolians called the comics. And it's a very small tribe, there's only like 3000 Comics in the US."
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:29:20",
+          "kind": "speech",
+          "quote": "it's a dying language that is not really represented very much online, or in any, you know, archival repositories, there's a lot that's oral tradition"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#small-data-for-undocumented-heritage",
+      "type": "practice",
+      "title": "Build your own small data sets for history that isn't available anywhere else",
+      "statement": "Build your own data sets when the history you care about is not readily available in existing sources. Sasha Stiles said one reason she is interested in small data and building her own data sets is that parts of her own family history are not really available anywhere.",
+      "concepts": [
+        "small-data",
+        "personal-data-set",
+        "data-gaps",
+        "heritage-preservation"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "cultural-heritage",
+        "commons"
+      ],
+      "stance": "recommended",
+      "framing": "generalised",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "idea",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Sasha Stiles (Artist)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_05_creativity-and-collaboration#mother-tribe-dying-oral-language"
+        },
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_05_creativity-and-collaboration#personal-ai-like-personal-computing"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:29:20",
+          "kind": "speech",
+          "quote": "one of the reasons I'm very interested in, in small data and in building my own data sets is because there's certain parts of my own family history that I know are just not really readily available anywhere"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#preserve-orality-physicality-of-traditions",
+      "type": "open_question",
+      "title": "How can oral traditions be digitised so that they keep their orality and physicality?",
+      "statement": "Sasha Stiles asked how histories like her mother's tribe's can be 'downloaded' and preserved, and what the right way to do that is, so that they accurately represent the orality and physicality of the tradition.",
+      "concepts": [
+        "heritage-preservation",
+        "oral-tradition",
+        "digitisation",
+        "embodied-knowledge"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "cultural-heritage",
+        "commons",
+        "language-preservation"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Sasha Stiles (Artist)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_05_creativity-and-collaboration#mother-tribe-dying-oral-language"
+        },
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_05_creativity-and-collaboration#embodied-knowledge-not-in-data"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:29:20",
+          "kind": "speech",
+          "quote": "how history is like that can be downloaded and preserved and the right way to do that, so that they're accurately representing the orality or the physicality of the tradition"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#new-data-created-for-ai-not-only-scraped",
+      "type": "claim",
+      "title": "Much training data is newly created for AI systems, not only scraped, and this gets too little attention",
+      "statement": "Sasha Stiles said the conversation focuses on scraped data and how companies manage it, but a lot of new data is being created specifically to go into these systems, which does not get the attention it should.",
+      "concepts": [
+        "training-data",
+        "data-creation",
+        "web-scraping",
+        "data-sourcing"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "anecdote",
+      "model_specificity": "not_applicable",
+      "speaker": "Sasha Stiles (Artist)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:39:19",
+          "kind": "speech",
+          "quote": "people kind of think about, you know, scraping data, and then like, everything is about that data"
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:39:19",
+          "kind": "speech",
+          "quote": "there's actually a lot of creation of new data that's happening, like specifically to go into these systems"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#ai-companies-hire-writers-for-training-samples",
+      "type": "example",
+      "title": "AI companies hire poets and fiction writers to write original creative samples for training",
+      "statement": "Sasha Stiles said many AI companies are starting to hire poets, short-story writers and other writers, who normally have few ways to make a living from writing, to write creative samples and other original texts that the companies can use without many of the legal concerns discussed at the symposium. She suggested these new roles may be an opportunity.",
+      "details": "The transcript's list of writers includes 'MX' (unclear).",
+      "concepts": [
+        "data-creation",
+        "commissioned-training-data",
+        "creative-labour",
+        "licensing-risk"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "writing",
+        "ai-industry"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "production",
+      "evidence_type": "anecdote",
+      "model_specificity": "not_applicable",
+      "speaker": "Sasha Stiles (Artist)",
+      "links": [
+        {
+          "rel": "example_of",
+          "to": "2023-09-13_05_creativity-and-collaboration#new-data-created-for-ai-not-only-scraped"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:39:19",
+          "kind": "speech",
+          "quote": "usually there's not very many ways to make a living as a poet that actually a lot of these companies are starting to hire poets and short story writers"
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:39:19",
+          "kind": "speech",
+          "quote": "they're hiring these people to come in and like write, you know, write creative samples"
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:39:19",
+          "kind": "speech",
+          "quote": "that they can then bring in without a lot of the legal, the legalities and the, you know, the concerns we've been talking about today"
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:39:19",
+          "kind": "speech",
+          "quote": "maybe there's opportunities in thinking about those kinds of new roles that are being created for these kinds of transmissions to happen"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#realistic-optimism-we-create-what-we-envision",
+      "type": "claim",
+      "title": "Be realistic but optimistic about AI companies, because we create what we envision",
+      "statement": "Sasha Stiles said she tries to be realistic and not 'pollyannish' about these technologies, but optimistic, because 'we kind of create what we envision'. She believes many tech companies realise the scrutiny they are under and employ good people. She agreed with Max Sills that communities and governments should take charge of heritage preservation, while adding this more optimistic note.",
+      "concepts": [
+        "ai-industry-accountability",
+        "optimism",
+        "public-scrutiny"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "ai-ethics"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Sasha Stiles (Artist)",
+      "links": [
+        {
+          "rel": "agrees_with",
+          "to": "2023-09-13_05_creativity-and-collaboration#communities-and-government-should-take-charge"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:39:19",
+          "kind": "speech",
+          "quote": "I'm very realistic about these technologies in general, I don't, I try not to be like pollyannish about them."
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:39:19",
+          "kind": "speech",
+          "quote": "But I also realize that we kind of create what we envision and what we think about."
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:39:19",
+          "kind": "speech",
+          "quote": "a lot of the tech companies kind of like, realize all the scrutiny that they're under"
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:39:19",
+          "kind": "speech",
+          "quote": "I mean, I agree with that. I would, I would say also and and add to that"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#hire-artists-to-give-tool-feedback",
+      "type": "practice",
+      "title": "Bring artists and writers into AI companies to use tools and give feedback, adding outside perspectives",
+      "statement": "Sasha Stiles said tech companies hiring artists like her to use the tools, respond and give feedback brings perspectives that would not normally be at those tables. She sees her own experience as an 'interloper' in the tech world as an example of how such conversations can start.",
+      "concepts": [
+        "user-feedback",
+        "diverse-perspectives",
+        "artists-in-tech",
+        "participatory-design"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "ai-industry"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "production",
+      "evidence_type": "anecdote",
+      "model_specificity": "not_applicable",
+      "speaker": "Sasha Stiles (Artist)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:39:19",
+          "kind": "speech",
+          "quote": "hiring artists like me to come in and sort of use the tools and like respond and give feedback and all that"
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:39:19",
+          "kind": "speech",
+          "quote": "bringing perspectives that wouldn't normally be at those tables"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#writers-should-engage-with-language-tools",
+      "type": "claim",
+      "title": "People who work with language should engage with language AI tools and help make them better",
+      "statement": "Sasha Stiles said that because these tools involve language at such a deeply embedded level, it is important for people who use language, all sorts of writers, to engage with them, give feedback and imagine ways for them to become better and more useful. That is why she, as a poet, sits on panels with lawyers and tech companies.",
+      "concepts": [
+        "user-feedback",
+        "artists-in-tech",
+        "language-technology",
+        "stakeholder-engagement"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "writing"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Sasha Stiles (Artist)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_05_creativity-and-collaboration#hire-artists-to-give-tool-feedback"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:39:19",
+          "kind": "speech",
+          "quote": "especially for tools that involve language at such a deeply embedded level. It's important for people that use language like all sorts of writers to engage with them and give feedback"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#idea-expression-ideas-not-copyrightable",
+      "type": "claim",
+      "title": "Copyright should not cover someone's ideas (idea/expression dichotomy)",
+      "statement": "Referring to earlier symposium discussion of the idea/expression dichotomy in copyright, Max Sills argued that copyright protection should not extend to someone's ideas.",
+      "details": "The passage is garbled in the machine transcript; the statement follows the clearest reading.",
+      "concepts": [
+        "idea-expression-distinction",
+        "copyright-scope"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "copyright",
+        "law"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "medium",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Max Sills (Midjourney)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:08:32",
+          "kind": "speech",
+          "quote": "Specifically, the idea expression dichotomy. I don't think anyone brought up to get copyright protected fast, shouldn't also be able to cover it someone's ideas"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#midjourney-mission-new-ways-of-thinking",
+      "type": "claim",
+      "title": "Midjourney's stated mission: enable people to think in new ways and communicate those thoughts",
+      "statement": "Max Sills said Midjourney's goal and mission is to enable people to think, and think in new ways, and then communicate those thoughts to each other.",
+      "concepts": [
+        "ai-as-thinking-tool",
+        "image-generation",
+        "communication"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "ai-industry"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "production",
+      "evidence_type": "vendor_claim",
+      "model_specificity": "model_family_specific",
+      "models": [
+        "Midjourney"
+      ],
+      "speaker": "Max Sills (Midjourney)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:08:32",
+          "kind": "speech",
+          "quote": "our goal, our mission, and the thing we were still trying to do is enable people to think and think in new ways and then communicate those thoughts to each other"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#misplaced-focus-on-selling-and-deception",
+      "type": "claim",
+      "title": "Public focus on selling AI images or deceiving people misses how image generators are mostly used",
+      "statement": "Max Sills said it is surreal how much people focus on selling AI-generated images or tricking each other with them. Negative uses get a lot of press, but what he sees every day is people exchanging images and creating new aesthetics and new ways of expression, 'like 100 times a week'; he thinks the public discussion is way behind.",
+      "concepts": [
+        "image-generation",
+        "public-discourse",
+        "new-aesthetics",
+        "media-coverage"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "ai-industry"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "numbers": [
+        {
+          "value": "like 100 times a week",
+          "measures": "how often Sills sees new aesthetics and ways of expression emerging on Midjourney",
+          "metric_type": "claimed"
+        }
+      ],
+      "maturity": "production",
+      "evidence_type": "vendor_claim",
+      "model_specificity": "model_family_specific",
+      "models": [
+        "Midjourney"
+      ],
+      "speaker": "Max Sills (Midjourney)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:08:32",
+          "kind": "speech",
+          "quote": "it is still very surreal for me to see like how much people are focused on selling the images or tricking each other with the images"
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:08:32",
+          "kind": "speech",
+          "quote": "I think the the negative uses of the technology get a lot of press."
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:08:32",
+          "kind": "speech",
+          "quote": "which which I see every day is the way people are exchanging images and creating new aesthetics and new ways of expression like 100 times a week"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#archive-midjourney-aesthetic-movements",
+      "type": "practice",
+      "title": "Archive the new aesthetic movements emerging inside AI image communities",
+      "statement": "Max Sills said there have been many new aesthetic movements within Midjourney and that someone needs to go in and archive all that creative output.",
+      "details": "'Midrand' in the transcript is read as Midjourney.",
+      "concepts": [
+        "digital-archiving",
+        "new-aesthetics",
+        "born-digital-heritage",
+        "online-communities"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "cultural-heritage",
+        "commons",
+        "archives"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "idea",
+      "evidence_type": "vendor_claim",
+      "model_specificity": "model_family_specific",
+      "models": [
+        "Midjourney"
+      ],
+      "speaker": "Max Sills (Midjourney)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:08:32",
+          "kind": "speech",
+          "quote": "There have been so many like new aesthetic movements within Midrand someone needs to go in and archive all that incredible creative product. So I think the discussion is Wait is way behind."
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#image-generator-as-reflection-tool",
+      "type": "practice",
+      "title": "Use an image generator as a personal reflection tool to interrogate your own thoughts and feelings",
+      "statement": "Max Sills uses Midjourney not to sell images but to help him think: he is not very good at drawing, so he puts in prompts, plays with it and uses it as a reflection tool to interrogate his own thoughts and feelings.",
+      "concepts": [
+        "ai-as-thinking-tool",
+        "reflection",
+        "image-generation",
+        "self-expression"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "production",
+      "evidence_type": "anecdote",
+      "model_specificity": "model_family_specific",
+      "models": [
+        "Midjourney"
+      ],
+      "speaker": "Max Sills (Midjourney)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:08:32",
+          "kind": "speech",
+          "quote": "one way I use it is it helps me think I Don't want to sell my images that helps me interrogate my own thoughts and feelings, I'm not very good at drawing. So I put in some prompts and I play with it. And I use it as a reflection tool."
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#language-is-a-technology-ideation",
+      "type": "concept",
+      "title": "Language is a technology: writing in a notebook reveals and organises thoughts, giving extra power of ideation",
+      "statement": "Max Sills echoed a remark from the previous day that language is a tool and a technology: when his thoughts feel scattered, opening a notebook and writing reveals feelings he did not know he had and shows his thoughts organised, an 'extra power of ideation'. He drew this parallel to using generative tools for thinking.",
+      "details": "'like you said yesterday' refers to an unnamed person, probably a fellow panellist or symposium speaker.",
+      "concepts": [
+        "language-technology",
+        "ideation",
+        "writing-as-thinking",
+        "ai-as-thinking-tool"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "anecdote",
+      "model_specificity": "not_applicable",
+      "speaker": "Max Sills (Midjourney)",
+      "links": [
+        {
+          "rel": "agrees_with",
+          "to": "2023-09-13_05_creativity-and-collaboration#generative-tools-for-thinking-not-only-output"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:19:09",
+          "kind": "speech",
+          "quote": "like you said yesterday, language is a tool. Language is a technology."
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:19:09",
+          "kind": "speech",
+          "quote": "Sometimes I just feel like my thoughts are everywhere. I can't focus. When you open a notebook and you start writing. And then all of a sudden, I didn't know I felt like that."
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:19:09",
+          "kind": "speech",
+          "quote": "There's that extra power of ideation that you can do."
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#users-not-mainly-copying",
+      "type": "claim",
+      "title": "Image-generator users are mostly making new things, not appropriating and duplicating existing work",
+      "statement": "Max Sills said he sees artists on Midjourney making new things, and that the caricature of users appropriating existing work and trying to duplicate it is not what people are actually doing; he thinks people are projecting their fears onto the technology.",
+      "details": "'MIT journey' in the transcript is read as Midjourney. No usage data was given.",
+      "concepts": [
+        "image-generation",
+        "appropriation",
+        "fear-of-ai",
+        "user-behaviour"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "copyright"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "production",
+      "evidence_type": "vendor_claim",
+      "model_specificity": "model_family_specific",
+      "models": [
+        "Midjourney"
+      ],
+      "speaker": "Max Sills (Midjourney)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:19:09",
+          "kind": "speech",
+          "quote": "I see all these artists on MIT journey, making new things."
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:19:09",
+          "kind": "speech",
+          "quote": "caricature of appropriating existing work and then just trying to duplicate it, which I don't know where this idea comes from, because it's not It's not what people are actually doing. I think we're probably projecting our fears on it."
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#same-old-human-evils",
+      "type": "claim",
+      "title": "AI harms are the same old human evils, perhaps happening faster",
+      "statement": "Max Sills said a positive side is that 'the same old human evils' are at work: expropriating other people's cultural heritage and using bargaining power unethically are human behaviours. People should be afraid of those human behaviours rather than of AI itself; AI may just make them happen a little faster.",
+      "concepts": [
+        "ai-harms",
+        "cultural-appropriation",
+        "bargaining-power",
+        "human-behaviour"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "cultural-heritage",
+        "commons",
+        "ai-ethics"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Max Sills (Midjourney)",
+      "links": [
+        {
+          "rel": "agrees_with",
+          "to": "2023-09-13_05_creativity-and-collaboration#bargaining-power-will-dictate-genai"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:19:09",
+          "kind": "speech",
+          "quote": "the same old human evils are at work here. So you don't have to be afraid of AI just be afraid of human being like expropriating other people's cultural heritage"
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:19:09",
+          "kind": "speech",
+          "quote": "this free bargaining power and using that unethical weight that's human. This is it's all just human behavior, maybe it can happen a little faster."
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#ai-as-blanket-cover",
+      "type": "claim",
+      "title": "AI is a blanket people use to cover themselves; it won't materially change whether people act ethically",
+      "statement": "Max Sills said AI is more like a blanket people use to cover themselves, and that it is not going to materially change whether people act ethically.",
+      "concepts": [
+        "ai-harms",
+        "accountability",
+        "human-behaviour"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "ai-ethics"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Max Sills (Midjourney)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_05_creativity-and-collaboration#same-old-human-evils"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:19:09",
+          "kind": "speech",
+          "quote": "AI is more of like, a blanket that people used to cover themselves. Like, it's not going to materially change people acting ethically."
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#contract-is-not-the-relationship",
+      "type": "problem",
+      "title": "Clients ask for a contract when what they really want is a relationship that is okay",
+      "statement": "Max Sills said clients come to his legal practice asking for a contract, but what they actually want is for their whole relationship with the other party to be okay. He repeatedly sees the misunderstanding that a piece of paper will make everything okay, but it won't if they don't trust the other party or are afraid.",
+      "concepts": [
+        "contracts",
+        "trust",
+        "client-needs",
+        "requirements-vs-wants"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "law",
+        "legal-practice"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "production_experience",
+      "model_specificity": "not_applicable",
+      "speaker": "Max Sills (Midjourney)",
+      "context": "Sills' legal practice; the moderator's (garbled) introduction describes him as Midjourney's general counsel who also runs a boutique law firm serving AI companies and artists.",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:08:32",
+          "kind": "speech",
+          "quote": "people people come in, like they asked for, they want a contract. But they don't ever actually want that. What they want is like, their entire relationship with the other person to be okay."
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:08:32",
+          "kind": "speech",
+          "quote": "But it won't be okay. If they don't trust the person they're doing business with won't be okay, if they're afraid."
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#llm-contract-scenario-simulation",
+      "type": "practice",
+      "title": "Use an LLM to simulate a contract's best- and worst-case scenarios for clients",
+      "statement": "Max Sills has started 'simulating contracts' with LLMs in his legal practice: instead of only drafting the document, he and his clients print out worst-case and best-case scenarios of the business relationship.",
+      "details": "No tool, model or method details were given. The LLM is not named.",
+      "concepts": [
+        "scenario-simulation",
+        "contracts",
+        "llm-applications",
+        "risk-analysis"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "law",
+        "legal-practice"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "prototype",
+      "evidence_type": "production_experience",
+      "model_specificity": "not_stated",
+      "speaker": "Max Sills (Midjourney)",
+      "links": [
+        {
+          "rel": "addresses",
+          "to": "2023-09-13_05_creativity-and-collaboration#contract-is-not-the-relationship"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:08:32",
+          "kind": "speech",
+          "quote": "So for our, for my legal practice, I've started simulating contracts."
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:08:32",
+          "kind": "speech",
+          "quote": "I simulate for them, we kind of do print out stuff like the worst case scenarios, the best case scenarios."
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#llm-simulation-will-change-business",
+      "type": "prediction",
+      "title": "LLM simulation of business relationships will become common and change how business is done",
+      "statement": "Max Sills predicted that simulating contracts with LLMs will happen a lot more frequently and that the entire way people do business is going to change.",
+      "concepts": [
+        "scenario-simulation",
+        "contracts",
+        "future-of-business"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "law",
+        "legal-practice"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Max Sills (Midjourney)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_05_creativity-and-collaboration#llm-contract-scenario-simulation"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:08:32",
+          "kind": "speech",
+          "quote": "And I think that's going to happen a lot more frequently Thank you entire way people do business is going to change."
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#ip-law-rationale-incentive-not-desert",
+      "type": "concept",
+      "title": "US IP law exists to incentivise creativity, not because effort inherently entitles people to ownership",
+      "statement": "Max Sills said that under the US Constitution the reason for IP laws is to advance science and creativity. The government lets people enclose their own work for a limited period not because their effort inherently entitles them to it, but to incentivise them to do great work.",
+      "concepts": [
+        "ip-law-rationale",
+        "incentive-theory",
+        "enclosure",
+        "us-copyright-law"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "copyright",
+        "law"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Max Sills (Midjourney)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:24:19",
+          "kind": "speech",
+          "quote": "if you look at our Constitution, that's the whole reason we have all these IP laws, supposed to advance science, it's supposed to advance creativity."
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:24:19",
+          "kind": "speech",
+          "quote": "That's why the government lets people enclose their own work, not because it's theirs. They did it. And their effort like inherently entitles them to that."
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:24:19",
+          "kind": "speech",
+          "quote": "if you let someone say that something's theirs for a limited period of time, theoretically, that's close to incentivize them to be really great"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#what-system-maximises-creativity",
+      "type": "open_question",
+      "title": "What system of laws and incentives maximises creativity, and what does the commons look like then?",
+      "statement": "Max Sills said he does not know what kind of society we want in terms of what system of laws or incentives maximises creativity. If everyone agreed they want a society where the maximum number of people are creating, what would the commons look like in that world? He left it as a question for the audience.",
+      "concepts": [
+        "commons",
+        "incentive-theory",
+        "creativity-policy",
+        "ip-law-rationale"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "cultural-heritage",
+        "commons",
+        "law"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Max Sills (Midjourney)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_05_creativity-and-collaboration#ip-law-rationale-incentive-not-desert"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:24:19",
+          "kind": "speech",
+          "quote": "I still don't know what kind of society we want to see, in terms of what system of laws or incentives maximizes creativity."
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:24:19",
+          "kind": "speech",
+          "quote": "if we all agreed that we want to see a society where the maximum amount of people are being created."
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:24:19",
+          "kind": "speech",
+          "quote": "Like, what what does the commons look like in that? In that world?"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#genai-economics-just-about-chips",
+      "type": "claim",
+      "title": "Generative AI has simplified the economics: it comes down to chips and GPUs",
+      "statement": "Max Sills said one interesting thing about generative AI is that business and economics have become dramatically simplified: it is just about chips now, and whether there are enough GPUs to do the work.",
+      "concepts": [
+        "compute",
+        "gpus",
+        "ai-economics"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "ai-industry",
+        "infrastructure"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Max Sills (Midjourney)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:38:19",
+          "kind": "speech",
+          "quote": "business and economics have become dramatically simplified. So it's just about chips now. Are there enough GPUs to do all this stuff."
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#public-gpu-allocation-for-commons",
+      "type": "solution",
+      "title": "Governments or non-profits secure GPU allocations for inference to do community-beneficial AI work",
+      "statement": "Asked who should preserve heritage such as languages, Max Sills suggested it could be as simple as governments or non-profits getting or securing an allocation of chips to do inference, rather than relying on big companies.",
+      "concepts": [
+        "compute",
+        "gpus",
+        "public-ai-infrastructure",
+        "heritage-preservation",
+        "commons"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "cultural-heritage",
+        "commons",
+        "ai-policy",
+        "infrastructure"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "idea",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Max Sills (Midjourney)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_05_creativity-and-collaboration#genai-economics-just-about-chips"
+        },
+        {
+          "rel": "addresses",
+          "to": "2023-09-13_05_creativity-and-collaboration#who-should-preserve-heritage-in-ai-race"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:38:19",
+          "kind": "speech",
+          "quote": "it could be as simple as the government, or nonprofits just get an allocation or somehow secure an allocation of chips to do inference?"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#communities-and-government-should-take-charge",
+      "type": "anti_pattern",
+      "title": "Don't depend on big AI companies to do community-beneficial work: ethics washing is a risk",
+      "statement": "Max Sills said it is important not to depend on big companies to do beneficial things for the community; it is great when they do, but ethics washing is a huge concern. He thinks it is the responsibility of the communities themselves and the government to take charge.",
+      "concepts": [
+        "ethics-washing",
+        "corporate-dependence",
+        "community-governance",
+        "public-interest"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "cultural-heritage",
+        "commons",
+        "ai-ethics",
+        "ai-policy"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Max Sills (Midjourney)",
+      "links": [
+        {
+          "rel": "addresses",
+          "to": "2023-09-13_05_creativity-and-collaboration#who-should-preserve-heritage-in-ai-race"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:38:19",
+          "kind": "speech",
+          "quote": "I really think it's important to not depend on big companies to do beneficial things for the community. It's, it's great when they do. But I think ethics washing is a it's a huge concern."
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:38:19",
+          "kind": "speech",
+          "quote": "I think it's probably the responsibility of those communities in the government to take charge"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#early-stage-revolutionary-technology",
+      "type": "claim",
+      "title": "Generative AI is at the beginning of something revolutionary, with broad societal impacts",
+      "statement": "Sarvesh Mahajan framed the lawyer's customary disclaimer as an acknowledgement that society is at the beginning stages of something most people would call revolutionary, with many societal impacts, from intellectual property to worries about jobs; he said he was on the panel as much as a student.",
+      "concepts": [
+        "societal-impact",
+        "future-of-work",
+        "technology-transition"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "ai-policy"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Sarvesh Mahajan (Crowell & Moring)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:11:30",
+          "kind": "speech",
+          "quote": "also an acknowledgment that we are at the beginning stages of something, which I think most people will say is quite revolutionary"
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:11:30",
+          "kind": "speech",
+          "quote": "I think it's going to have a lot of societal impacts, whether you look at it from intellectual property perspective, from you know, there's obviously a lot of worry about jobs"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#lawyer-not-using-ai-confidentiality",
+      "type": "practice",
+      "title": "A law firm keeps AI tools out of daily practice because inputs would reveal client-confidential information",
+      "statement": "Sarvesh Mahajan said that as a professional he does not use AI. His firm's general counsel advises against it because much of the input would reveal client-confidential information. He is curious about what the tools do.",
+      "secondary_types": [
+        "problem"
+      ],
+      "concepts": [
+        "client-confidentiality",
+        "data-privacy",
+        "ai-governance",
+        "ai-adoption-barriers"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "law",
+        "legal-practice",
+        "professional-services"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "production",
+      "evidence_type": "production_experience",
+      "model_specificity": "not_applicable",
+      "speaker": "Sarvesh Mahajan (Crowell & Moring)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:11:30",
+          "kind": "speech",
+          "quote": "And the answer is at least as a professional, I don't."
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:11:30",
+          "kind": "speech",
+          "quote": "One is that's the guidance from our general counsel. And and the reason is because a lot of the input information would actually reveal client confidential information."
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:11:30",
+          "kind": "speech",
+          "quote": "So do I actually implement an AI tool in my day to day practice? No, but I'm curious to know what it does."
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#using-chatgpt-is-a-contract-with-openai",
+      "type": "concept",
+      "title": "Using an AI service means agreeing to a binding contract that governs your inputs and use of outputs",
+      "statement": "Sarvesh Mahajan pointed out that anyone who has used ChatGPT has a contract with OpenAI: they agreed to terms OpenAI considers a binding agreement, and which most courts would likely agree are binding, governing what information users reveal and how they may use the outputs. He also looked at Midjourney's terms of service.",
+      "details": "Audience poll: Mahajan asked how many had used ChatGPT and assumed 'pretty much everyone'. 'chat GBT' = ChatGPT, 'MIT Germany' = Midjourney.",
+      "concepts": [
+        "terms-of-service",
+        "contracts",
+        "ai-outputs",
+        "user-data"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "law",
+        "legal-practice"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "model_family_specific",
+      "models": [
+        "ChatGPT",
+        "Midjourney"
+      ],
+      "speaker": "Sarvesh Mahajan (Crowell & Moring)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:11:30",
+          "kind": "speech",
+          "quote": "How many of you have used chat GBT? I imagine pretty much everyone, right? So do you all know that you actually have a contract with open AI?"
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:11:30",
+          "kind": "speech",
+          "quote": "You've agreed to set of terms which they consider an a binding agreement, and likely most courts would agree with them as well"
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:11:30",
+          "kind": "speech",
+          "quote": "I looked at MIT Germany's Terms of Service, and I said, I'm not going there."
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#contract-underpins-copyright-debate",
+      "type": "claim",
+      "title": "Contract law is an under-considered layer beneath the AI copyright debate",
+      "statement": "Sarvesh Mahajan said the panels he heard were very focused on copyright and other legal aspects, but contract is an underpinning that is also worth considering.",
+      "concepts": [
+        "contracts",
+        "terms-of-service",
+        "copyright"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "law",
+        "legal-practice",
+        "ai-policy"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Sarvesh Mahajan (Crowell & Moring)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_05_creativity-and-collaboration#using-chatgpt-is-a-contract-with-openai"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:11:30",
+          "kind": "speech",
+          "quote": "the panels that I had an opportunity to hear are very much focused on copyright aspects and other legal aspects. There is an underpinning which have contract and that also is something that is worth considering."
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#contracts-reflect-bargaining-power",
+      "type": "concept",
+      "title": "Contracts reflect bargaining power, not fairness: users can't negotiate an AI service's terms",
+      "statement": "Sarvesh Mahajan, who writes and negotiates contracts (including 'some pretty mean' terms of service), said contracts are really based on bargaining power, which doesn't mean they are right. A user who wanted to negotiate Midjourney's terms would be told to use the service as defined or leave; in other cases parties may have more power.",
+      "concepts": [
+        "bargaining-power",
+        "contracts",
+        "terms-of-service",
+        "take-it-or-leave-it"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "law",
+        "legal-practice"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "production_experience",
+      "model_specificity": "not_applicable",
+      "speaker": "Sarvesh Mahajan (Crowell & Moring)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:11:30",
+          "kind": "speech",
+          "quote": "Sometimes I write some pretty mean Terms of Service to and contracts are really based on bargaining power. It doesn't mean that they're right."
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:11:30",
+          "kind": "speech",
+          "quote": "he would just say, Look, you either want to use mid journey service as it's defined and as the terms are, or you can leave."
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:11:30",
+          "kind": "speech",
+          "quote": "So I know that I don't really have a lot of bargaining power there. In other cases, you may."
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#bargaining-power-will-dictate-genai",
+      "type": "prediction",
+      "title": "Much of how generative AI develops will be dictated by who has the bargaining power",
+      "statement": "Sarvesh Mahajan said that as generative AI and the technologies leading up to it develop, a lot will be dictated by who has the bargaining power, and that this should be part of the conversations about AI.",
+      "concepts": [
+        "bargaining-power",
+        "power-structures",
+        "ai-governance"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "law",
+        "legal-practice",
+        "ai-policy"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Sarvesh Mahajan (Crowell & Moring)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_05_creativity-and-collaboration#contracts-reflect-bargaining-power"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:11:30",
+          "kind": "speech",
+          "quote": "a lot of it is going to be dictated based on who has the bargaining power. And I think that's something that we should, we should be thinking about in these conversations as well."
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#balance-bargaining-power-reduce-exploitation",
+      "type": "claim",
+      "title": "Doing better with AI means using laws, contracts and norms to balance bargaining power and reduce exploitation",
+      "statement": "Asked how to do better, Sarvesh Mahajan said the idea would be to address evils that have seeped into society: if AI becomes prevalent, look for mechanisms through laws, contracts, norms or other means to balance bargaining power and reduce exploitation. He said this as a personal view, not as a lawyer.",
+      "concepts": [
+        "bargaining-power",
+        "exploitation",
+        "ai-governance",
+        "norms"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "ai-policy",
+        "ai-ethics"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Sarvesh Mahajan (Crowell & Moring)",
+      "links": [
+        {
+          "rel": "addresses",
+          "to": "2023-09-13_05_creativity-and-collaboration#bargaining-power-will-dictate-genai"
+        },
+        {
+          "rel": "addresses",
+          "to": "2023-09-13_05_creativity-and-collaboration#shift-ai-to-collaborative-better-world"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:22:32",
+          "kind": "speech",
+          "quote": "the idea would be to address some of the evils that have seeped into society"
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:22:32",
+          "kind": "speech",
+          "quote": "are there ways mechanisms through laws, contracts through other through norms, other ways of maybe balancing the bargaining power to use that example, reduce, maybe reduce exploitation"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#augment-not-replace-human-labour",
+      "type": "claim",
+      "title": "AI should augment and enhance human labour, effort and income, not replace them",
+      "statement": "Sarvesh Mahajan said the aim should be not to have AI as a replacement for human labour, effort and income, but to augment and enhance them. He joked about lying awake wondering whether a generator will write all his contracts for him.",
+      "concepts": [
+        "augmentation-vs-automation",
+        "future-of-work",
+        "job-displacement"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "ai-ethics",
+        "labour"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Sarvesh Mahajan (Crowell & Moring)",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_05_creativity-and-collaboration#balance-bargaining-power-reduce-exploitation"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:22:32",
+          "kind": "speech",
+          "quote": "not to have aI sort of as a replacement for human human labor and effort and income, but to, to augment it and enhance it"
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:22:32",
+          "kind": "speech",
+          "quote": "wondering if there's gonna be a generator that can, you know, write all my contracts for me"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#cost-of-not-using-genai-question",
+      "type": "open_question",
+      "title": "Will the competitive cost of not using generative AI outweigh legal or moral precedent?",
+      "statement": "An audience member asked whether there will be a point where the cost of not using generative AI outweighs legal or moral precedent, for example if one law firm allows ChatGPT, gains efficiency, and so sets a precedent the rest of the firms must follow to keep up.",
+      "details": "The question sits under the moderator's speaker label in the transcript; by content it is an audience member. 'cash EBT' = ChatGPT.",
+      "concepts": [
+        "ai-adoption-pressure",
+        "competitive-pressure",
+        "professional-ethics"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "law",
+        "legal-practice",
+        "professional-services"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "audience",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Audience member",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:33:11",
+          "kind": "speech",
+          "quote": "do you think there's a point in which the cost of not using generative AI will outweigh the legal or moral precedent?"
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:33:11",
+          "kind": "speech",
+          "quote": "say a law firm decides to allow the use of cash EBT in their line of work, and as a result, benefits from that expediency and efficiency"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#tipping-point-already-reached-law",
+      "type": "claim",
+      "title": "Law firms have probably already reached the tipping point where pressure to use AI is real",
+      "statement": "Sarvesh Mahajan said law firms are probably already at the point where the cost of not using generative AI matters: the demand on lawyers to be more efficient has always existed, and in the private sector everyone is trying to work out how to use these tools quickly. He repeated that the tipping point has been reached.",
+      "details": "The 00:36:27 line sits in the same labelled turn as an audience follow-up; by content it is Mahajan's reply.",
+      "concepts": [
+        "ai-adoption-pressure",
+        "competitive-pressure",
+        "efficiency"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "law",
+        "legal-practice",
+        "professional-services"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Sarvesh Mahajan (Crowell & Moring)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_05_creativity-and-collaboration#cost-of-not-using-genai-question"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:33:48",
+          "kind": "speech",
+          "quote": "I think we're probably already at that point, the demand, at least as a lawyer to be more efficient has always been there"
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:36:27",
+          "kind": "speech",
+          "quote": "The original question was, have we reached a tipping point, and I think we have"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#time-based-billing-shrinks-with-ai",
+      "type": "problem",
+      "title": "AI shrinks the time behind time-based pricing of professional advice",
+      "statement": "Sarvesh Mahajan said law firms have traditionally valued their advice by the amount of time required to produce it, and AI technologies are really shrinking that time.",
+      "concepts": [
+        "billable-hours",
+        "pricing-models",
+        "efficiency",
+        "business-model-disruption"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "law",
+        "legal-practice",
+        "professional-services"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Sarvesh Mahajan (Crowell & Moring)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:33:48",
+          "kind": "speech",
+          "quote": "law firms traditionally have valued their advice based on the amount of time required to produce it. And now, all these technologies are really shrinking that amount of time."
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#efficiency-vs-client-confidentiality",
+      "type": "trade_off",
+      "title": "Speed from AI versus ethical obligations of client confidentiality",
+      "statement": "Sarvesh Mahajan said firms are trying to work out how to use AI as quickly as possible while maintaining the integrity of their ethical obligations to protect client confidentiality. Unless the bar drops attorney-client privilege, which he does not expect, firms will not put themselves at risk.",
+      "concepts": [
+        "client-confidentiality",
+        "attorney-client-privilege",
+        "efficiency",
+        "professional-ethics"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "law",
+        "legal-practice",
+        "professional-services"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "production_experience",
+      "model_specificity": "not_applicable",
+      "speaker": "Sarvesh Mahajan (Crowell & Moring)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_05_creativity-and-collaboration#lawyer-not-using-ai-confidentiality"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:33:48",
+          "kind": "speech",
+          "quote": "how do we do it as quickly as possible, while maintaining the integrity of our ethical obligations to protect client confidentiality"
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:33:48",
+          "kind": "speech",
+          "quote": "unless bar comes out and says that you know what, forget this attorney client privilege stuff. But no, we're we're not going to, you know, put ourselves at risk for that."
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#written-content-professions-under-pressure",
+      "type": "claim",
+      "title": "Every profession producing written content faces pressure to adopt AI for efficiency",
+      "statement": "Sarvesh Mahajan said any profession that produces written content is always under pressure to work more efficiently, so other professional services such as accounting and consulting face a lot of pressure to figure out how to use AI, and how to use it correctly.",
+      "concepts": [
+        "ai-adoption-pressure",
+        "knowledge-work",
+        "efficiency"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "professional-services"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Sarvesh Mahajan (Crowell & Moring)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:33:48",
+          "kind": "speech",
+          "quote": "any profession that needs to produce sort of written content or you know is always under pressure to do it in a more efficient way. So other types of professional services accounting work, consulting work"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#confidentiality-as-excuse-to-stall",
+      "type": "claim",
+      "title": "Firms may be using confidentiality as an excuse to stall AI adoption",
+      "statement": "Sarvesh Mahajan suggested firms may even be stalling in meeting the demand for efficiency by using the excuse that they cannot share client information with the tool.",
+      "details": "The transcript reads 'I can share'; from context he means 'I can't share'.",
+      "concepts": [
+        "ai-adoption-barriers",
+        "client-confidentiality",
+        "organisational-resistance"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "law",
+        "legal-practice",
+        "professional-services"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "medium",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Sarvesh Mahajan (Crowell & Moring)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_05_creativity-and-collaboration#efficiency-vs-client-confidentiality"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:33:48",
+          "kind": "speech",
+          "quote": "we're maybe even stalling to meet that demand by using the the excuse of, well, I can share my clients information with this tool"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#own-data-in-house-ai-firms",
+      "type": "pattern",
+      "title": "Build AI on your own data sets (e.g. a firm's past contracts) to avoid consent and confidentiality concerns",
+      "statement": "An audience member suggested firms could borrow artists' practice of building their own AI on their own data sets, for example a company using its own past contracts on its own hard drive to draft contracts more efficiently. Because the data set is your own and consent is known, the ethical and contractual concerns of using large companies' tools would not arise. 'We're all archivists', with massive data sets and stories on our phones and digital archives.",
+      "details": "This sits under Sarvesh Mahajan's speaker label in the transcript, but by content it is an audience follow-up responding to his answer. 'solvent' is probably 'solved'.",
+      "concepts": [
+        "personal-data-set",
+        "in-house-ai",
+        "data-consent",
+        "client-confidentiality",
+        "small-data"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "law",
+        "legal-practice",
+        "professional-services"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "audience",
+      "confidence": "medium",
+      "maturity": "idea",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Audience member",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_05_creativity-and-collaboration#fine-tune-on-own-corpus"
+        },
+        {
+          "rel": "addresses",
+          "to": "2023-09-13_05_creativity-and-collaboration#efficiency-vs-client-confidentiality"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:35:25",
+          "kind": "speech",
+          "quote": "Would that not be solvent by borrowing the practice that artists are using with their own data sets?"
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:35:25",
+          "kind": "speech",
+          "quote": "if you're using their own companies hard drive to, you know, make more efficient, the contractual agreements based on their own past contractual agreements"
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:35:25",
+          "kind": "speech",
+          "quote": "Because you're, you're using your own data set. And we know exactly what that consent are."
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:35:25",
+          "kind": "speech",
+          "quote": "we all have massive data sets, right? We all have massive stories on our phones and digital archives. We're all archivists."
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#gpt-for-business-different-terms",
+      "type": "tool",
+      "title": "Business versions of AI services under different terms as a route around confidentiality concerns",
+      "statement": "Replying to the audience suggestion, Sarvesh Mahajan said OpenAI had just released a version of GPT for business governed by different terms about how it is used, that other companies may be doing the same, and that there are multiple ways of dealing with the confidentiality issue.",
+      "details": "Under Mahajan's speaker label, after an audience follow-up; attributed to him by content. Product named as transcribed ('a version of GPT for business').",
+      "concepts": [
+        "enterprise-ai",
+        "terms-of-service",
+        "client-confidentiality"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "law",
+        "legal-practice",
+        "ai-industry"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "inferred",
+      "confidence": "medium",
+      "maturity": "production",
+      "evidence_type": "cited_research",
+      "model_specificity": "model_family_specific",
+      "models": [
+        "GPT"
+      ],
+      "speaker": "Sarvesh Mahajan (Crowell & Moring)",
+      "links": [
+        {
+          "rel": "alternative_to",
+          "to": "2023-09-13_05_creativity-and-collaboration#own-data-in-house-ai-firms"
+        },
+        {
+          "rel": "addresses",
+          "to": "2023-09-13_05_creativity-and-collaboration#efficiency-vs-client-confidentiality"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:36:27",
+          "kind": "speech",
+          "quote": "open AI just released a version of GPT for business where the, you know, there's going to be different terms that they're going to govern, you know, how that's used differently"
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:36:27",
+          "kind": "speech",
+          "quote": "Maybe other companies are thinking of the same thing. So there's multiple ways of dealing with that."
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#ai-to-preserve-language",
+      "type": "concept",
+      "title": "AI can be used not only to create language but to preserve it",
+      "statement": "An audience member, building on Sasha Stiles' heritage example, said AI can be used not only to create language but also to preserve it.",
+      "details": "Under Sarvesh Mahajan's speaker label in the transcript; by content it is an audience question.",
+      "concepts": [
+        "language-preservation",
+        "heritage-preservation",
+        "endangered-languages"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "cultural-heritage",
+        "commons"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "audience",
+      "confidence": "medium",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Audience member",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_05_creativity-and-collaboration#preserve-orality-physicality-of-traditions"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:37:13",
+          "kind": "speech",
+          "quote": "thinking about how AI not only can be used to create language, but also think about how AI can be used to preserve language, right"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_05_creativity-and-collaboration#who-should-preserve-heritage-in-ai-race",
+      "type": "open_question",
+      "title": "Who should be in charge of preserving the heritage commons when a few companies race for AI dominance?",
+      "statement": "An audience member noted the power dynamics of the race for the best algorithm, with Microsoft investing in OpenAI and Google, Meta and Midjourney building their own, so that it comes down to who has the most money and resources. They asked how to approach preserving heritage, with language as one example, what the right methods are, and who will be in charge: people at Meta, people at Midjourney, or people they hire.",
+      "details": "Under Sarvesh Mahajan's speaker label in the transcript; by content an audience question. 'meadows' is read as Meta.",
+      "concepts": [
+        "heritage-preservation",
+        "ai-race",
+        "market-concentration",
+        "power-structures",
+        "commons"
+      ],
+      "tags": [
+        "generative-ai",
+        "creativity",
+        "cultural-heritage",
+        "commons",
+        "ai-policy"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "audience",
+      "confidence": "medium",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Audience member",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:37:13",
+          "kind": "speech",
+          "quote": "we're seeing, you know, Microsoft entering the fray with their investment of open AI, right, we're seeing Google create one, meadows creating one mid journey"
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:37:13",
+          "kind": "speech",
+          "quote": "how do we worry or think about preservation? Of like, the common the heritage is right, with like language as one example?"
+        },
+        {
+          "source": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+          "ts": "00:37:13",
+          "kind": "speech",
+          "quote": "Like, who's gonna be in charge of it? Is it people at meadows that people at mid journey, or are they like hiring people like"
+        }
+      ]
+    }
+  ]
+}

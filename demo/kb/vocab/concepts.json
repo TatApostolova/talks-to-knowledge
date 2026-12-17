@@ -1,0 +1,997 @@
+{
+  "note": "Canonical concepts for the demo (Pass 2). Raw tags in kb/extracted/ are unchanged; build maps aliases to ids. Merges are the reviewer's judgement.",
+  "concepts": [
+    {
+      "id": "training-data",
+      "name": "Training data",
+      "definition": "Material used to train AI models: what goes in, how it is sourced and curated.",
+      "aliases": [
+        "training-data-coverage",
+        "training-data-quality",
+        "training-data-mismatch",
+        "training-data-search",
+        "datasets",
+        "dataset-creation",
+        "dataset-curation",
+        "data-sourcing",
+        "data-creation",
+        "commissioned-training-data",
+        "shared-training-data",
+        "data-availability",
+        "data-scarcity"
+      ]
+    },
+    {
+      "id": "bias",
+      "name": "Bias",
+      "definition": "Systematic skew in AI systems or data, including cultural, colonial and perceptual bias.",
+      "aliases": [
+        "ai-bias",
+        "algorithmic-bias",
+        "bias-in-ai",
+        "training-data-bias",
+        "bias-amplification",
+        "cultural-bias",
+        "perceptual-bias",
+        "colonial-bias",
+        "eurocentrism",
+        "western-lens",
+        "racial-stereotyping",
+        "bias-detection",
+        "discrimination",
+        "cultural-discrimination"
+      ]
+    },
+    {
+      "id": "provenance",
+      "name": "Provenance",
+      "definition": "Knowing where data, models, metadata or outputs came from, and documenting it.",
+      "aliases": [
+        "data-provenance",
+        "training-data-provenance",
+        "ai-output-provenance",
+        "provenance-of-metadata",
+        "lineage",
+        "dataset-documentation",
+        "model-documentation",
+        "documentation"
+      ]
+    },
+    {
+      "id": "consent",
+      "name": "Consent",
+      "definition": "Permission from creators or data subjects for their work or data to be used.",
+      "aliases": [
+        "data-consent",
+        "consent-culture",
+        "data-subjects"
+      ]
+    },
+    {
+      "id": "opt-out",
+      "name": "Opt out",
+      "definition": "Mechanisms for creators to signal they do not want their work used, such as robots.txt.",
+      "aliases": [
+        "robots-txt",
+        "preference-signalling"
+      ]
+    },
+    {
+      "id": "creator-compensation",
+      "name": "Creator compensation",
+      "definition": "Paying creators whose work feeds or competes with AI, and the mechanisms for it.",
+      "aliases": [
+        "remuneration",
+        "creator-income",
+        "residuals",
+        "statutory-royalties",
+        "data-dividend",
+        "micropayments",
+        "web-monetization",
+        "compulsory-licensing",
+        "monetisation",
+        "pricing-models"
+      ]
+    },
+    {
+      "id": "creator-livelihoods",
+      "name": "Creator livelihoods",
+      "definition": "Whether creators can keep earning a living alongside AI.",
+      "aliases": [
+        "artist-livelihoods",
+        "precarity",
+        "creator-economy"
+      ]
+    },
+    {
+      "id": "creator-control",
+      "name": "Creator control",
+      "definition": "Creators' agency and choice over how their work is used.",
+      "aliases": [
+        "creator-agency",
+        "creator-choice",
+        "creator-rights",
+        "creator-protection",
+        "artist-empowerment",
+        "data-rights"
+      ]
+    },
+    {
+      "id": "attribution",
+      "name": "Attribution",
+      "definition": "Credit for creators, sources and tools.",
+      "aliases": [
+        "tool-credit",
+        "credit-formats"
+      ]
+    },
+    {
+      "id": "authorship",
+      "name": "Authorship",
+      "definition": "Who counts as the author of a work, human, collective or machine.",
+      "aliases": [
+        "human-authorship",
+        "co-authorship",
+        "collaborative-authorship",
+        "collective-authorship",
+        "systemic-authorship",
+        "non-human-authorship",
+        "human-contribution",
+        "genius-myth",
+        "delegated-creation"
+      ]
+    },
+    {
+      "id": "copyrightability",
+      "name": "Copyrightability",
+      "definition": "Whether AI-generated or AI-assisted works can be protected by copyright.",
+      "aliases": [
+        "ai-generated-works",
+        "computer-generated-works",
+        "copyright-registration",
+        "copyright-status"
+      ]
+    },
+    {
+      "id": "fair-use",
+      "name": "Fair use",
+      "definition": "The US doctrine allowing some unlicensed uses, including text and data mining.",
+      "aliases": [
+        "text-and-data-mining",
+        "research-use",
+        "de-minimis"
+      ]
+    },
+    {
+      "id": "copyright-infringement",
+      "name": "Copyright infringement",
+      "definition": "Liability when AI training or outputs copy protected works.",
+      "aliases": [
+        "copyright-liability",
+        "statutory-damages",
+        "substantial-similarity",
+        "litigation-risk"
+      ]
+    },
+    {
+      "id": "copyright-scope",
+      "name": "Copyright scope",
+      "definition": "What copyright protects and does not: ideas vs expression, facts, compilations.",
+      "aliases": [
+        "idea-expression-distinction",
+        "sweat-of-the-brow",
+        "selection-and-arrangement",
+        "compilation",
+        "short-phrases",
+        "copyright-expansion"
+      ]
+    },
+    {
+      "id": "legal-precedent",
+      "name": "Legal precedent",
+      "definition": "Earlier court decisions used to reason about AI.",
+      "aliases": [
+        "case-law"
+      ]
+    },
+    {
+      "id": "commons",
+      "name": "Commons",
+      "definition": "Shared cultural and knowledge resources, and the risk of their enclosure.",
+      "aliases": [
+        "enclosure",
+        "enclosure-of-the-commons",
+        "commons-governance"
+      ]
+    },
+    {
+      "id": "open-licensing",
+      "name": "Open licensing",
+      "definition": "Creative Commons and similar licences, including CC0 and non-commercial terms.",
+      "aliases": [
+        "creative-commons-licences",
+        "creative-commons",
+        "cc0",
+        "permissive-licences",
+        "non-commercial-licence",
+        "licence-selection",
+        "public-domain-dedication"
+      ]
+    },
+    {
+      "id": "open-access",
+      "name": "Open access",
+      "definition": "Making collections and knowledge openly available for reuse.",
+      "aliases": [
+        "open-culture",
+        "openness",
+        "open-sharing",
+        "permissionless-reuse",
+        "radical-openness",
+        "open-access-limits"
+      ]
+    },
+    {
+      "id": "ai-governance",
+      "name": "Ai governance",
+      "definition": "Laws, regulation, policy and other governance of AI.",
+      "aliases": [
+        "ai-regulation",
+        "regulation",
+        "technology-governance",
+        "technology-regulation",
+        "legislation",
+        "ai-oversight",
+        "governance-models",
+        "iterative-governance",
+        "iterative-policy",
+        "policy-making",
+        "policy-design",
+        "soft-law",
+        "regulatory-guidance",
+        "regulatory-interpretation",
+        "public-interest-regulation",
+        "regulatory-analogy"
+      ]
+    },
+    {
+      "id": "regulatory-lag",
+      "name": "Regulatory lag",
+      "definition": "Institutions and law moving slower than the technology.",
+      "aliases": [
+        "institutional-lag",
+        "pace-of-change",
+        "regulatory-timing"
+      ]
+    },
+    {
+      "id": "ai-literacy",
+      "name": "Ai literacy",
+      "definition": "Understanding what AI is and how to use and question it.",
+      "aliases": [
+        "media-literacy",
+        "digital-literacy",
+        "information-literacy",
+        "ai-education",
+        "public-education",
+        "stakeholder-education"
+      ]
+    },
+    {
+      "id": "ai-discourse",
+      "name": "Ai discourse",
+      "definition": "How AI is framed, named and talked about in public.",
+      "aliases": [
+        "ai-framing",
+        "framing-of-ai",
+        "ai-narratives",
+        "ai-hype",
+        "ai-terminology",
+        "terminology",
+        "evolving-terminology",
+        "buzzwords",
+        "ai-definition",
+        "public-discourse",
+        "framing"
+      ]
+    },
+    {
+      "id": "human-ai-collaboration",
+      "name": "Human ai collaboration",
+      "definition": "People and AI working together; augmentation rather than replacement.",
+      "aliases": [
+        "human-ai-co-creation",
+        "human-machine-collaboration",
+        "human-ai-interaction",
+        "human-ai-relationship",
+        "augmentation-not-replacement",
+        "augmentation-vs-replacement",
+        "augmentation-vs-automation",
+        "augmented-imagination",
+        "cognitive-augmentation",
+        "ai-as-tool",
+        "hybrid-workflows"
+      ]
+    },
+    {
+      "id": "human-in-the-loop",
+      "name": "Human in the loop",
+      "definition": "Human review built into AI-assisted work.",
+      "aliases": [
+        "expert-review"
+      ]
+    },
+    {
+      "id": "job-displacement",
+      "name": "Job displacement",
+      "definition": "AI replacing or reshaping jobs and skills.",
+      "aliases": [
+        "labour-impact",
+        "labour-market",
+        "future-of-work",
+        "work-shifting",
+        "deskilling"
+      ]
+    },
+    {
+      "id": "creative-labour",
+      "name": "Creative labour",
+      "definition": "The work of creators and of hidden workers such as data labellers.",
+      "aliases": [
+        "labour-rights",
+        "labour-exploitation",
+        "ghost-work",
+        "microwork",
+        "data-labelling-labour",
+        "labour-visibility",
+        "human-labour",
+        "data-labelling"
+      ]
+    },
+    {
+      "id": "universal-basic-income",
+      "name": "Universal basic income",
+      "definition": "Income support and social safety nets as a response to AI.",
+      "aliases": [
+        "social-safety-net",
+        "minimum-wage"
+      ]
+    },
+    {
+      "id": "power-imbalance",
+      "name": "Power imbalance",
+      "definition": "Unequal power between creators, platforms and AI companies.",
+      "aliases": [
+        "power-dynamics",
+        "power-structures",
+        "market-power",
+        "platform-power",
+        "bargaining-power",
+        "collective-bargaining",
+        "take-it-or-leave-it",
+        "information-asymmetry"
+      ]
+    },
+    {
+      "id": "market-concentration",
+      "name": "Market concentration",
+      "definition": "Control of AI by a few large companies.",
+      "aliases": [
+        "platform-centralisation",
+        "competition-policy",
+        "competition"
+      ]
+    },
+    {
+      "id": "indigenous-data-sovereignty",
+      "name": "Indigenous data sovereignty",
+      "definition": "Indigenous communities' authority over their data, knowledge and cultural protocols.",
+      "aliases": [
+        "indigenous-data",
+        "data-sovereignty",
+        "traditional-knowledge",
+        "traditional-knowledge-labels",
+        "cultural-protocols",
+        "indigenous-knowledge"
+      ]
+    },
+    {
+      "id": "cultural-appropriation",
+      "name": "Cultural appropriation",
+      "definition": "Taking a culture's expression without permission or context.",
+      "aliases": [
+        "appropriation"
+      ]
+    },
+    {
+      "id": "representation",
+      "name": "Representation",
+      "definition": "Who is present or missing in data, collections and AI teams.",
+      "aliases": [
+        "community-representation",
+        "underrepresented-communities",
+        "underrepresented-cultures",
+        "marginalised-communities",
+        "inclusive-data",
+        "data-gaps",
+        "collection-gaps",
+        "archival-silences"
+      ]
+    },
+    {
+      "id": "cultural-homogenisation",
+      "name": "Cultural homogenisation",
+      "definition": "AI pulling outputs and cultures toward a dominant norm.",
+      "aliases": [
+        "normativity",
+        "regression-to-the-mean",
+        "cultural-assimilation",
+        "language-dominance",
+        "english-centric-models"
+      ]
+    },
+    {
+      "id": "multilingual-ai",
+      "name": "Multilingual ai",
+      "definition": "AI that works across many languages, including low-resource ones.",
+      "aliases": [
+        "multilingual-models",
+        "multilingual-support",
+        "multilinguality",
+        "low-resource-languages",
+        "language-coverage",
+        "machine-translation"
+      ]
+    },
+    {
+      "id": "language-preservation",
+      "name": "Language preservation",
+      "definition": "Using technology to keep endangered languages and knowledge alive.",
+      "aliases": [
+        "endangered-languages",
+        "indigenous-languages",
+        "endangered-cultural-knowledge",
+        "cultural-revitalisation",
+        "oral-tradition"
+      ]
+    },
+    {
+      "id": "metadata-enrichment",
+      "name": "Metadata enrichment",
+      "definition": "Using AI to create, fix or extend catalogue and collection metadata.",
+      "aliases": [
+        "metadata-generation",
+        "automated-cataloguing",
+        "metadata-remediation",
+        "metadata-backlog",
+        "subject-indexing",
+        "cataloguing",
+        "metadata-normalisation",
+        "metadata-linking",
+        "entity-extraction",
+        "cultural-heritage-metadata",
+        "metadata-quality",
+        "field-level-accuracy",
+        "metadata"
+      ]
+    },
+    {
+      "id": "reparative-description",
+      "name": "Reparative description",
+      "definition": "Revising harmful or outdated descriptions in collections.",
+      "aliases": [
+        "inclusive-language",
+        "decolonial-practice",
+        "decolonisation",
+        "colonial-collections"
+      ]
+    },
+    {
+      "id": "digital-preservation",
+      "name": "Digital preservation",
+      "definition": "Keeping digital and born-digital heritage accessible over time.",
+      "aliases": [
+        "heritage-preservation",
+        "digital-archiving",
+        "digital-stewardship",
+        "web-archives",
+        "born-digital",
+        "born-digital-heritage"
+      ]
+    },
+    {
+      "id": "digitisation",
+      "name": "Digitisation",
+      "definition": "Turning physical collections into digital ones, including OCR and transcription.",
+      "aliases": [
+        "mass-digitisation",
+        "digitisation-standards",
+        "ocr",
+        "htr",
+        "handwriting-recognition",
+        "transcription"
+      ]
+    },
+    {
+      "id": "findability",
+      "name": "Findability",
+      "definition": "Search and discovery of collections and works.",
+      "aliases": [
+        "discovery",
+        "natural-language-search",
+        "semantic-search",
+        "search-aggregation",
+        "art-search",
+        "keyword-search",
+        "boolean-search"
+      ]
+    },
+    {
+      "id": "procurement",
+      "name": "Procurement",
+      "definition": "Buying AI systems: vendor assessment and contract terms.",
+      "aliases": [
+        "vendor-assessment",
+        "vendor-management",
+        "responsible-ai-procurement",
+        "procurement-risk"
+      ]
+    },
+    {
+      "id": "contracts",
+      "name": "Contracts",
+      "definition": "Contract terms and contract law governing creative work and AI use.",
+      "aliases": [
+        "contract-law",
+        "contract-design",
+        "contract-terms"
+      ]
+    },
+    {
+      "id": "vendor-lock-in",
+      "name": "Vendor lock in",
+      "definition": "Depending on a single AI vendor or proprietary tool.",
+      "aliases": [
+        "vendor-dependence",
+        "corporate-dependence",
+        "proprietary-tools"
+      ]
+    },
+    {
+      "id": "indemnification",
+      "name": "Indemnification",
+      "definition": "Vendors promising to cover customers' copyright risk.",
+      "aliases": [
+        "liability-cap",
+        "liability"
+      ]
+    },
+    {
+      "id": "privacy",
+      "name": "Privacy",
+      "definition": "Personal data and privacy in AI systems.",
+      "aliases": [
+        "pii",
+        "personal-data",
+        "data-privacy",
+        "online-privacy",
+        "contextual-privacy"
+      ]
+    },
+    {
+      "id": "client-confidentiality",
+      "name": "Client confidentiality",
+      "definition": "Keeping client information confidential when using AI tools.",
+      "aliases": [
+        "attorney-client-privilege"
+      ]
+    },
+    {
+      "id": "transparency",
+      "name": "Transparency",
+      "definition": "Openness about how AI systems work and when AI was used.",
+      "aliases": [
+        "ai-transparency",
+        "process-transparency",
+        "explainability",
+        "interpretability",
+        "black-box-models",
+        "disclosure",
+        "disclosure-requirements",
+        "ai-generated-content-labelling",
+        "auditability"
+      ]
+    },
+    {
+      "id": "ai-content-detection",
+      "name": "Ai content detection",
+      "definition": "Detecting or marking AI-generated content: watermarks, detectors.",
+      "aliases": [
+        "deepfake-detection",
+        "ai-text-detection",
+        "watermarking",
+        "plagiarism-detection"
+      ]
+    },
+    {
+      "id": "disinformation",
+      "name": "Disinformation",
+      "definition": "False or synthetic content and its harms.",
+      "aliases": [
+        "misinformation",
+        "deepfakes",
+        "synthetic-media",
+        "elections",
+        "scams",
+        "fraud"
+      ]
+    },
+    {
+      "id": "responsible-ai",
+      "name": "Responsible ai",
+      "definition": "Ethical development and use of AI.",
+      "aliases": [
+        "responsible-technology",
+        "responsible-innovation",
+        "ai-ethics",
+        "ethics",
+        "digital-ethics",
+        "data-ethics",
+        "responsible-data-practices",
+        "ethical-data-sourcing",
+        "ethical-sharing",
+        "values-led-design",
+        "value-alignment",
+        "professional-ethics"
+      ]
+    },
+    {
+      "id": "ethics-washing",
+      "name": "Ethics washing",
+      "definition": "Using ethics or diversity language without substance.",
+      "aliases": [
+        "diversity-washing"
+      ]
+    },
+    {
+      "id": "web-scraping",
+      "name": "Web scraping",
+      "definition": "Collecting material from the web at scale for AI.",
+      "aliases": [
+        "data-extraction",
+        "data-mining"
+      ]
+    },
+    {
+      "id": "image-generation",
+      "name": "Image generation",
+      "definition": "Text-to-image and other image-generating AI tools.",
+      "aliases": [
+        "image-generation-tools",
+        "generative-image-tools",
+        "text-to-image",
+        "gans"
+      ]
+    },
+    {
+      "id": "large-language-models",
+      "name": "Large language models",
+      "definition": "Large language models and chatbots built on them.",
+      "aliases": [
+        "language-models",
+        "llm-text-generation",
+        "llm-applications",
+        "gpt-3",
+        "foundation-models",
+        "general-purpose-models",
+        "chatbots"
+      ]
+    },
+    {
+      "id": "small-models",
+      "name": "Small models",
+      "definition": "Smaller, task- or domain-specific models.",
+      "aliases": [
+        "task-specific-models",
+        "domain-specific-models",
+        "custom-model",
+        "custom-models"
+      ]
+    },
+    {
+      "id": "public-ai",
+      "name": "Public ai",
+      "definition": "Publicly funded or shared AI infrastructure.",
+      "aliases": [
+        "public-ai-infrastructure",
+        "public-compute",
+        "nairr",
+        "digital-public-infrastructure",
+        "shared-infrastructure",
+        "open-infrastructure"
+      ]
+    },
+    {
+      "id": "ai-adoption",
+      "name": "Ai adoption",
+      "definition": "How organisations take up AI, and the pressure and barriers involved.",
+      "aliases": [
+        "genai-adoption",
+        "technology-adoption",
+        "enterprise-adoption",
+        "ai-adoption-barriers",
+        "ai-adoption-pressure",
+        "phased-rollout",
+        "internal-pilot",
+        "change-management"
+      ]
+    },
+    {
+      "id": "digital-divide",
+      "name": "Digital divide",
+      "definition": "Unequal access to AI and digital technology.",
+      "aliases": [
+        "access-to-ai",
+        "digital-access",
+        "global-inequity",
+        "equity",
+        "affordability",
+        "digital-redlining",
+        "knowledge-parity"
+      ]
+    },
+    {
+      "id": "access-to-culture",
+      "name": "Access to culture",
+      "definition": "People's access to culture and knowledge.",
+      "aliases": [
+        "right-to-culture",
+        "access",
+        "access-to-information",
+        "knowledge-access"
+      ]
+    },
+    {
+      "id": "remix-culture",
+      "name": "Remix culture",
+      "definition": "Building on others' work: fan works, remix and influence.",
+      "aliases": [
+        "fan-works",
+        "fan-fiction",
+        "influence",
+        "influence-and-allusion"
+      ]
+    },
+    {
+      "id": "stakeholder-engagement",
+      "name": "Stakeholder engagement",
+      "definition": "Involving affected people and communities in decisions.",
+      "aliases": [
+        "stakeholder-analysis",
+        "stakeholder-consultation",
+        "stakeholder-inclusion",
+        "stakeholder-participation",
+        "stakeholder-perspective",
+        "community-engagement",
+        "community-consultation",
+        "community-participation",
+        "participatory-design",
+        "co-design",
+        "public-comment",
+        "public-deliberation",
+        "multi-stakeholder-dialogue"
+      ]
+    },
+    {
+      "id": "digital-immortality",
+      "name": "Digital immortality",
+      "definition": "AI replicas of people: avatars, digital twins and mind files.",
+      "aliases": [
+        "mind-file",
+        "digital-twin",
+        "avatars",
+        "avatar-licensing",
+        "persona"
+      ]
+    },
+    {
+      "id": "voice-rights",
+      "name": "Voice rights",
+      "definition": "Rights over a person's voice and likeness.",
+      "aliases": [
+        "voice-cloning",
+        "rights-of-publicity"
+      ]
+    },
+    {
+      "id": "ai-art",
+      "name": "Ai art",
+      "definition": "Art made with AI, its legitimacy, market and backlash.",
+      "aliases": [
+        "ai-art-legitimacy",
+        "ai-art-market",
+        "ai-art-backlash",
+        "artist-backlash",
+        "ai-generated-artists"
+      ]
+    },
+    {
+      "id": "creative-process",
+      "name": "Creative process",
+      "definition": "How creative work gets made, including ideation.",
+      "aliases": [
+        "creative-workflow",
+        "ideation",
+        "brainstorming",
+        "creative-problem-solving"
+      ]
+    },
+    {
+      "id": "prompting",
+      "name": "Prompting",
+      "definition": "Writing and refining prompts for generative tools.",
+      "aliases": [
+        "iterative-prompting",
+        "prompt-rewriting",
+        "image-to-prompt"
+      ]
+    },
+    {
+      "id": "evaluation",
+      "name": "Evaluation",
+      "definition": "Judging whether AI output is good enough for a task.",
+      "aliases": [
+        "evaluation-framework",
+        "evaluation-metrics",
+        "evaluation-rubric",
+        "task-specific-evaluation",
+        "human-baseline-comparison",
+        "success-metrics",
+        "quality-standards"
+      ]
+    },
+    {
+      "id": "problem-framing",
+      "name": "Problem framing",
+      "definition": "Defining the problem before choosing an AI tool.",
+      "aliases": [
+        "problem-definition",
+        "requirements-analysis",
+        "requirements-vs-wants",
+        "problem-fit",
+        "client-needs"
+      ]
+    },
+    {
+      "id": "historical-analogy",
+      "name": "Historical analogy",
+      "definition": "Earlier technologies used to reason about AI.",
+      "aliases": [
+        "technological-continuity",
+        "technology-waves"
+      ]
+    },
+    {
+      "id": "technology-solutionism",
+      "name": "Technology solutionism",
+      "definition": "Believing technology alone will solve social problems.",
+      "aliases": [
+        "technosolutionism",
+        "technology-promises",
+        "technological-determinism"
+      ]
+    },
+    {
+      "id": "sociotechnical-systems",
+      "name": "Sociotechnical systems",
+      "definition": "AI as part of social as well as technical systems.",
+      "aliases": [
+        "socio-technical-systems"
+      ]
+    },
+    {
+      "id": "cultural-differences",
+      "name": "Cultural differences",
+      "definition": "Differences between cultures in values and norms.",
+      "aliases": [
+        "cultural-difference",
+        "cultural-nuance"
+      ]
+    },
+    {
+      "id": "interdisciplinarity",
+      "name": "Interdisciplinarity",
+      "definition": "Bringing artists, technologists and others together.",
+      "aliases": [
+        "multidisciplinary-approach",
+        "multidisciplinary-practice",
+        "diverse-perspectives",
+        "artists-in-tech",
+        "artists-and-technology",
+        "collaboration",
+        "diverse-teams"
+      ]
+    },
+    {
+      "id": "open-internet",
+      "name": "Open internet",
+      "definition": "A web open to all, and threats to it such as walled gardens.",
+      "aliases": [
+        "net-neutrality",
+        "zero-rating",
+        "telecom-regulation",
+        "walled-gardens"
+      ]
+    },
+    {
+      "id": "terms-of-service",
+      "name": "Terms of service",
+      "definition": "Platform terms that govern use of users' content.",
+      "aliases": [
+        "platform-terms",
+        "platform-policy"
+      ]
+    },
+    {
+      "id": "incentives",
+      "name": "Incentives",
+      "definition": "What motivates creators, companies and institutions.",
+      "aliases": [
+        "work-incentives",
+        "incentive-theory",
+        "profit-incentives"
+      ]
+    },
+    {
+      "id": "public-funding",
+      "name": "Public funding",
+      "definition": "Public and philanthropic funding for culture and AI.",
+      "aliases": [
+        "funding",
+        "research-funding",
+        "funding-criteria"
+      ]
+    },
+    {
+      "id": "small-institutions",
+      "name": "Small institutions",
+      "definition": "Under-resourced cultural institutions and their constraints.",
+      "aliases": [
+        "resource-constraints",
+        "capacity-constraints",
+        "staff-capacity"
+      ]
+    },
+    {
+      "id": "ai-cost",
+      "name": "Ai cost",
+      "definition": "The cost of building, running and maintaining AI.",
+      "aliases": [
+        "total-cost-of-ownership",
+        "maintenance-cost",
+        "compute",
+        "gpus",
+        "ai-economics"
+      ]
+    },
+    {
+      "id": "mission-alignment",
+      "name": "Mission alignment",
+      "definition": "Whether AI use fits an organisation's mission.",
+      "aliases": [
+        "institutional-mission"
+      ]
+    },
+    {
+      "id": "nft",
+      "name": "Nft",
+      "definition": "NFTs, blockchain and smart contracts in the art market.",
+      "aliases": [
+        "blockchain",
+        "smart-contracts",
+        "digital-assets",
+        "digital-art-market"
+      ]
+    }
+  ]
+}

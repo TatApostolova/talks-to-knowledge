@@ -1,0 +1,89 @@
+{
+  "note": "Known-answer questions written from the summaries' TL;DR and 'Emerging ideas' sections (not from the extracts), paraphrased. Run: python scripts/kb.py retrieval.",
+  "questions": [
+    {
+      "q": "how accurate were machine-generated catalogue records for ebooks",
+      "expect": "2023-09-13_01_digital-transformation"
+    },
+    {
+      "q": "shared quality standards institutions can hand to AI vendors",
+      "expect": "2023-09-13_01_digital-transformation"
+    },
+    {
+      "q": "stop vendors reusing training data an institution created",
+      "expect": "2023-09-13_01_digital-transformation"
+    },
+    {
+      "q": "should training data only include a language if its speakers help curate it",
+      "expect": "2023-09-13_02_culture-as-public-good"
+    },
+    {
+      "q": "search engines promised access to all information but locked it up",
+      "expect": "2023-09-13_02_culture-as-public-good"
+    },
+    {
+      "q": "public compute infrastructure for AI research",
+      "expect": "2023-09-13_02_culture-as-public-good"
+    },
+    {
+      "q": "artists care more about where their images go than about getting paid",
+      "expect": "2023-09-13_03_fair-remuneration"
+    },
+    {
+      "q": "Microsoft copyright indemnity for commercial customers",
+      "expect": "2023-09-13_03_fair-remuneration"
+    },
+    {
+      "q": "compulsory licences like in music for AI training",
+      "expect": "2023-09-13_03_fair-remuneration"
+    },
+    {
+      "q": "is memorization of training data common in models",
+      "expect": "2023-09-13_04_copyright-and-open-data"
+    },
+    {
+      "q": "judge AI by its outputs using substantial similarity",
+      "expect": "2023-09-13_04_copyright-and-open-data"
+    },
+    {
+      "q": "credits like film credits for AI outputs",
+      "expect": "2023-09-13_04_copyright-and-open-data"
+    },
+    {
+      "q": "fine-tuning a model on a poet's own writing",
+      "expect": "2023-09-13_05_creativity-and-collaboration"
+    },
+    {
+      "q": "client confidentiality stops lawyers using AI tools",
+      "expect": "2023-09-13_05_creativity-and-collaboration"
+    },
+    {
+      "q": "governments or non-profits securing GPUs for heritage work",
+      "expect": "2023-09-13_05_creativity-and-collaboration"
+    },
+    {
+      "q": "can a comic book made with AI images be registered for copyright",
+      "expect": "2023-09-13_06_users-as-creators"
+    },
+    {
+      "q": "harassment and threats against artists who use AI",
+      "expect": "2023-09-13_06_users-as-creators"
+    },
+    {
+      "q": "universal basic income as a response to generative AI",
+      "expect": "2023-09-13_06_users-as-creators"
+    },
+    {
+      "q": "traditional knowledge labels applied when AI ingests works",
+      "expect": "2023-09-13_07_diversity-and-cultural-identity"
+    },
+    {
+      "q": "no dataset exists for a Southeast Asian tuning system",
+      "expect": "2023-09-13_07_diversity-and-cultural-identity"
+    },
+    {
+      "q": "keep machine-extracted metadata separate from human descriptions",
+      "expect": "2023-09-13_07_diversity-and-cultural-identity"
+    }
+  ]
+}

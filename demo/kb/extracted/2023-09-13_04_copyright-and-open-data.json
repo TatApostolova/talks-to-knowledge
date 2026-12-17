@@ -1,0 +1,3471 @@
+{
+  "schema_version": 1,
+  "conference": "genai-creativity-cycle-2023",
+  "session": "2023-09-13_04_copyright-and-open-data",
+  "extracted_at": "2026-12-17T12:00:00+11:00",
+  "extracted_by": "claude-opus-5-5",
+  "sources": [
+    {
+      "path": "summaries/2023-09-13_04_copyright-and-open-data.md",
+      "sha256": "ff3bdff64fa3a64c"
+    },
+    {
+      "path": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+      "sha256": "debaece5e093fe21"
+    }
+  ],
+  "coverage_notes": "Full ~43-minute panel transcript (publisher machine transcript, no slides, no audience Q&A, empty abstract). Speaker labels match content except at 00:37:10, where Belcher and Salvaggio share one line via inline labels (no substance). Names corrected from corpus.json in statements: 'Dave Hanson' -> Dave Hansen, 'Eric selvaggio' -> Eryk Salvaggio, 'a via'/'Vienna' -> Aviya Skowron, 'Rebecca' -> Rebekah Tweed, 'Alltech is human' -> All Tech Is Human. Organisations for Belcher, Skowron and Salvaggio come from corpus.json, not the transcript. Uncorrected likely mishearings are left as transcribed and flagged in details: 'hiding trust', 'Thaler versus promoter', 'safe Innovation Act', 'US AI Act', 'CO pilots', 'best lawyer', 'growth places', 'Matthew'. Skowron's turns at 00:10:03 and 00:28:51 are partly garbled ('labor shortage' contradicts context); affected items have confidence medium. Memorization figures were stated without named studies. Moderator items use attribution 'mc'.",
+  "source_attribution": {
+    "citation": "Engelberg Center Live!, *GenAI & the Creativity Cycle: Copyright and open sharing of heritage collections and data: bounty or bane for creativity in the age of AI?* (Sept. 28, 2023), https://eclive.engelberg.center/episodes/genai-the-creativity-cycle-copyright-and-open-sharing-of-heritage-collections-and-data-bounty-or-bane-for-creativity-in-the-age-of-ai-IX7F5DpJ",
+    "source_url": "https://eclive.engelberg.center/episodes/genai-the-creativity-cycle-copyright-and-open-sharing-of-heritage-collections-and-data-bounty-or-bane-for-creativity-in-the-age-of-ai-IX7F5DpJ",
+    "licence": "CC BY 4.0 International",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Knowledge items extracted from the transcript by claude-opus-5-5 on 2026-12-17: statements paraphrase, evidence quotes are verbatim. Not endorsed by the speakers or the publisher."
+  },
+  "items": [
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#three-buckets-inputs-outputs-copyrightability",
+      "type": "concept",
+      "title": "AI and copyright split into three buckets: inputs, outputs and copyrightability",
+      "statement": "The moderator framed AI-and-copyright issues as three distinct areas: inputs (the copyright implications of material used to train models), outputs (what happens when outputs look a lot like other works, or are used for harm), and copyrightability (whether AI-authored works can be protected and whose copyright it would be). She said inputs are where most of the action is at the moment.",
+      "concepts": [
+        "training-data",
+        "ai-outputs",
+        "copyrightability",
+        "problem-framing"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Marta Belcher (Filecoin Foundation)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:01:02",
+          "kind": "speech",
+          "quote": "we really have three distinct areas. So the first area is inputs"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:01:02",
+          "kind": "speech",
+          "quote": "The second is outputs, when the outputs look a lot like other works, what are the copyright implications there. And then the third is really copyrightability"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:33:17",
+          "kind": "speech",
+          "quote": "we have spent most of the time on inputs, because that is in fact, where all the action is at the moment"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#mass-use-of-works-not-new",
+      "type": "claim",
+      "title": "Large-scale copying of copyrighted works to build tools is not new; it dates back to the early 2000s",
+      "statement": "Dave Hansen said the use of large amounts of copyrighted works to build AI models is often presented as a totally new phenomenon, but there is a long history of this kind of work going back to the early 2000s.",
+      "concepts": [
+        "training-data",
+        "text-and-data-mining",
+        "legal-precedent"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy",
+        "legal-history"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "numbers": [
+        {
+          "value": "early 2000s",
+          "measures": "when large-scale use of copyrighted works to build tools began",
+          "metric_type": "claimed"
+        }
+      ],
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Dave Hansen (Authors Alliance)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:02:19",
+          "kind": "speech",
+          "quote": "presented as if it's this, like totally new phenomenon"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:02:19",
+          "kind": "speech",
+          "quote": "there's actually a pretty long history of this kind of work, going back, really to the early 2000s"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#facts-and-ideas-not-protected",
+      "type": "concept",
+      "title": "Copyright never protects facts or ideas, preserving a commons of ideas",
+      "statement": "Under US copyright law, whatever else copyright does, it never protects facts or ideas. Dave Hansen described this as protecting a free space, a commons of ideas, and said the principle has been very important for the development of the internet and online communication.",
+      "details": "The transcript reads 'I will never protect facts or ideas'; from context Hansen means copyright will never protect them.",
+      "concepts": [
+        "idea-expression-distinction",
+        "commons",
+        "us-copyright-law"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy",
+        "law"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Dave Hansen (Authors Alliance)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:02:19",
+          "kind": "speech",
+          "quote": "it's very important to protect the sort of free space, the commons of ideas"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:02:19",
+          "kind": "speech",
+          "quote": "I will never protect facts or ideas. And so that's kind of principle number one that's been really important, just for the development of the Internet"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#fair-use-allows-extraction-copying",
+      "type": "concept",
+      "title": "Fair use has allowed copying creative works to extract facts or ideas from them",
+      "statement": "Dave Hansen said US precedents have strongly valued the idea that it is acceptable to copy works for the purpose of pulling facts and ideas out of them, through the doctrine of fair use. Technologies that extract facts or ideas from creative works are very valuable for many applications.",
+      "concepts": [
+        "fair-use",
+        "text-and-data-mining",
+        "information-extraction",
+        "us-copyright-law"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy",
+        "law"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Dave Hansen (Authors Alliance)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_04_copyright-and-open-data#facts-and-ideas-not-protected"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:02:19",
+          "kind": "speech",
+          "quote": "technologies that work to basically extract or develop tools to take facts or ideas out of creative works. Those are very, very valuable"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:02:19",
+          "kind": "speech",
+          "quote": "the way that we get to that is through the doctrine of fair use"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:02:19",
+          "kind": "speech",
+          "quote": "it is okay to copy works for the purpose of pulling that kind of information out"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#plagiarism-detection-precedent",
+      "type": "example",
+      "title": "Plagiarism detection software: a lawsuit over 10 years earlier held the copying lawful",
+      "statement": "Dave Hansen cited plagiarism detection software as an application of copying works to extract information, noting a big lawsuit more than 10 years earlier that established a precedent that it is legal. The case was not named.",
+      "details": "Public legal precedent relayed by the speaker, labelled cited_research per the schema's 'public sources relayed' rule.",
+      "concepts": [
+        "fair-use",
+        "plagiarism-detection",
+        "legal-precedent"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy",
+        "case-law"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "numbers": [
+        {
+          "value": "over 10 years ago",
+          "measures": "age of the plagiarism-detection precedent (as of Sept 2023)",
+          "metric_type": "claimed"
+        }
+      ],
+      "maturity": "not_applicable",
+      "evidence_type": "cited_research",
+      "model_specificity": "not_applicable",
+      "speaker": "Dave Hansen (Authors Alliance)",
+      "links": [
+        {
+          "rel": "example_of",
+          "to": "2023-09-13_04_copyright-and-open-data#fair-use-allows-extraction-copying"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:02:19",
+          "kind": "speech",
+          "quote": "you see that in applications all the way from plagiarism detection software. There was a pretty big lawsuit over 10 years ago now, establishing a precedent saying that's legal"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#google-books-and-hiding-trust-precedents",
+      "type": "resource",
+      "title": "Google Books and 'hiding trust' lawsuits: precedents often raised for AI training data",
+      "statement": "Dave Hansen named the Google Books lawsuit and a second lawsuit transcribed as 'hiding trust' as two cases often raised in the generative AI discussion about training data, and called them critical precedents.",
+      "details": "'hiding trust' is the transcript's spelling; the case name could not be confirmed from the material (the summary suggests it may be HathiTrust).",
+      "concepts": [
+        "fair-use",
+        "legal-precedent",
+        "training-data"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy",
+        "case-law"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "cited_research",
+      "model_specificity": "not_applicable",
+      "speaker": "Dave Hansen (Authors Alliance)",
+      "url_source": "not_captured",
+      "links": [
+        {
+          "rel": "example_of",
+          "to": "2023-09-13_04_copyright-and-open-data#fair-use-allows-extraction-copying"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:02:19",
+          "kind": "speech",
+          "quote": "Google Books and hiding trust, those two lawsuits are often raised in the generative AI discussion for training data. Those are really critical precedents"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#web-search-built-on-same-principle",
+      "type": "claim",
+      "title": "Web search and web scraping rest on the principle that data can be copied to extract information",
+      "statement": "Dave Hansen said the idea that lots of data can be taken and used to do interesting things is the foundation of web search and web scraping, so the principle reaches much further than AI. The moderator added that the same precedents enable things like Google search and indexing.",
+      "details": "Second quote is the moderator (Marta Belcher) restating the point.",
+      "concepts": [
+        "web-search",
+        "web-scraping",
+        "fair-use",
+        "machine-learning"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Dave Hansen (Authors Alliance)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:02:19",
+          "kind": "speech",
+          "quote": "it's kind of the foundation of like, web, web search and Web Scraping is this idea that we can take lots of data and do interesting things with it"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:05:08",
+          "kind": "speech",
+          "quote": "the things that enable things like Google search, you know, being able to actually index and use data"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#judge-ai-by-outputs-not-process",
+      "type": "practice",
+      "title": "Judge a new technology by its outputs, not by the technical process used to extract data",
+      "statement": "Dave Hansen said the existing fair-use precedents are probably right, and that a new technology like generative AI is most appropriately judged not by the technical process used to pull data apart and extract facts or ideas, but by what its outputs look like in relation to existing creative inputs and whether there is a copyright issue there.",
+      "concepts": [
+        "ai-outputs",
+        "fair-use",
+        "technology-regulation",
+        "training-data"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Dave Hansen (Authors Alliance)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_04_copyright-and-open-data#fair-use-allows-extraction-copying"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:02:19",
+          "kind": "speech",
+          "quote": "my perspective on it is, you know, I think that those precedents are probably right"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:02:19",
+          "kind": "speech",
+          "quote": "it's most appropriate to judge it by not kind of the technical process that we use to pull apart data and extract facts or ideas from but to look at what the outputs are"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#precedent-side-underrepresented",
+      "type": "claim",
+      "title": "The precedent that lets machines learn from available data is underrepresented against the 'not my data' gut reaction",
+      "statement": "The moderator said the perspective that important precedents allow machines to learn from data that is out there (as in Google search) is often underrepresented, while many people's gut reaction to AI is that they don't want their data to be part of the input.",
+      "concepts": [
+        "training-data",
+        "public-perception",
+        "legal-precedent"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Marta Belcher (Filecoin Foundation)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:05:08",
+          "kind": "speech",
+          "quote": "one that I think is, is I underrepresented a lot of times in these conversations"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:05:08",
+          "kind": "speech",
+          "quote": "the gut reaction of a lot of folks is something along the lines of, well, hey, I don't want my data to be part of that input"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#gan-era-scraped-datasets-research-justification",
+      "type": "example",
+      "title": "Artists have used scraped datasets since the GAN days, tolerated because it was called research",
+      "statement": "Eryk Salvaggio said that as an artist he has used datasets back to the GAN days; people rarely looked specifically for public-domain images and instead scraped the web, and this was open to everybody because it was described as research.",
+      "details": "'Gann' in the transcript is GANs (generative adversarial networks), the earlier generation of generative models.",
+      "concepts": [
+        "gans",
+        "web-scraping",
+        "training-data",
+        "ai-art"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy",
+        "art"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "anecdote",
+      "model_specificity": "not_applicable",
+      "speaker": "Eryk Salvaggio (Siegel Family Endowment)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:06:42",
+          "kind": "speech",
+          "quote": "As an artist, I've been able to use I've been able to use these models, I've been able to use datasets. Back to the Gann days, right?"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:06:42",
+          "kind": "speech",
+          "quote": "They're scraping things off the web. And this has been sort of open to everybody, because they've been saying, well, it's it's research, right."
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#everyday-posting-is-dataset-building",
+      "type": "concept",
+      "title": "Everyday creative posting is dataset-building: a person who posts 40 paintings has built a dataset",
+      "statement": "Eryk Salvaggio argued that 'dataset' sounds abstract but describes ordinary creative sharing: if his mother posts 40 oil paintings of the beach in Maine to a website, she has built a dataset. Behind the word 'data' is expression such as paintings and poetry.",
+      "concepts": [
+        "training-data",
+        "creative-expression",
+        "datasets"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy",
+        "art"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "numbers": [
+        {
+          "value": "40",
+          "measures": "oil paintings in the speaker's illustrative example of a personal 'dataset'",
+          "metric_type": "illustrative"
+        }
+      ],
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Eryk Salvaggio (Siegel Family Endowment)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:06:42",
+          "kind": "speech",
+          "quote": "if my mom puts up 40, paint oil paintings of the beach on May in Maine to a website, she has built a dataset"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:06:42",
+          "kind": "speech",
+          "quote": "Actually, it's my mom's paintings, right? It's poetry that people have written it is expression."
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#generative-use-competes-with-original-purpose",
+      "type": "concept",
+      "title": "Training a generator on creators' data creates a product that competes with the data's original purpose",
+      "statement": "Eryk Salvaggio argued that the conversation has changed: the use is no longer research distinct from the data's original purpose. A tool built on his mother's paintings that can create 1000 pictures of the beach in her style is an output system in competition with the original intention of that data, which he said calls for different priorities about protecting creators.",
+      "concepts": [
+        "training-data",
+        "market-substitution",
+        "generative-ai",
+        "creator-rights"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy",
+        "art"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "numbers": [
+        {
+          "value": "1000",
+          "measures": "pictures a generator could make in the creator's style (illustrative)",
+          "metric_type": "illustrative"
+        }
+      ],
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Eryk Salvaggio (Siegel Family Endowment)",
+      "links": [
+        {
+          "rel": "contradicts",
+          "to": "2023-09-13_04_copyright-and-open-data#judge-ai-by-outputs-not-process",
+          "note": "Hansen judges by outputs and accepts extraction precedent; Salvaggio objects to the competing use of inputs"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:06:42",
+          "kind": "speech",
+          "quote": "we're no longer talking about research that is distinct from the original purposes from which these datasets"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:06:42",
+          "kind": "speech",
+          "quote": "I'm going to create 1000 pictures of the beach in your style, you're creating an output system that is in competition with the original intention of that data"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:06:42",
+          "kind": "speech",
+          "quote": "it seems like something that calls for a very different set of priorities and thinking about what we can do to protect people"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#research-use-vs-generative-use",
+      "type": "concept",
+      "title": "Distinguish research use of data (studying it) from generative use (producing competing works)",
+      "statement": "Eryk Salvaggio contrasted research uses of scraped data, such as studying hate speech on Reddit or Twitter to gain novel insights, which he called solid and important work, with putting creative material into a dataset and using it to generate a competitive product, which he called a very different use.",
+      "concepts": [
+        "research-use",
+        "training-data",
+        "purpose-limitation",
+        "data-ethics"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Eryk Salvaggio (Siegel Family Endowment)",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_04_copyright-and-open-data#generative-use-competes-with-original-purpose"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:06:42",
+          "kind": "speech",
+          "quote": "you want to understand hate speech on Reddit or Twitter, you want that data, you want to be able to find things and create novel insights into it"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:06:42",
+          "kind": "speech",
+          "quote": "using that data set to generate it competitive product seems like a very different use to me"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#unprecedented-tech-rethink-precedent",
+      "type": "claim",
+      "title": "An unprecedented technology may be an opportunity to rethink precedent-based rules",
+      "statement": "Eryk Salvaggio said law is based on precedent, but asked what happens with an unprecedented technology, suggesting it is an opportunity to rethink some of those rules and approaches, starting from what the data actually is (people's expression). He prefaced this by saying he does not like to be an 'AI hype guy'.",
+      "concepts": [
+        "legal-precedent",
+        "technology-regulation",
+        "law-reform"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Eryk Salvaggio (Siegel Family Endowment)",
+      "links": [
+        {
+          "rel": "contradicts",
+          "to": "2023-09-13_04_copyright-and-open-data#judge-ai-by-outputs-not-process"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:06:42",
+          "kind": "speech",
+          "quote": "the law is based on precedent, right?"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:06:42",
+          "kind": "speech",
+          "quote": "what happens when you have an unprecedented technology? Is it an opportunity to rethink some of those rules and rethink our approaches?"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:06:42",
+          "kind": "speech",
+          "quote": "using that data to analyze a reproduce, that seems like it should shift to the conversation of it"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#text-and-image-problems-differ",
+      "type": "claim",
+      "title": "Copyright problems differ between text and image models",
+      "statement": "Aviya Skowron said her organisation does primary research into interpretability and memorization, mostly on language models, so she limited her remarks to text, because she thinks different problems arise with images.",
+      "details": "The opening of this turn is partly garbled in the transcript.",
+      "concepts": [
+        "language-models",
+        "interpretability",
+        "memorization",
+        "modality-differences"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy",
+        "ai-research"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "medium",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Aviya Skowron (EleutherAI)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:10:03",
+          "kind": "speech",
+          "quote": "what we do is as primary research into things like interpretability, and memorization, we do a lot of language models"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:10:03",
+          "kind": "speech",
+          "quote": "I'd better keep my remarks to just text that aside, because I do think that there are different problems that arise with images"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#training-inputs-unverifiable-without-documentation",
+      "type": "limitation",
+      "title": "Without dataset documentation there is no way to verify whether a model was trained on a given input",
+      "statement": "Aviya Skowron said there is currently no technical way to verify whether a model was trained on a given input unless the dataset is documented; without documentation nobody knows or can confirm what went in. She expects this to become a critical part of the debate, but said it is being pushed aside.",
+      "details": "Presented from her research background without a specific study; labelled opinion.",
+      "concepts": [
+        "dataset-documentation",
+        "training-data",
+        "transparency",
+        "provenance",
+        "auditability"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy",
+        "ai-research"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "model_agnostic",
+      "speaker": "Aviya Skowron (EleutherAI)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:10:03",
+          "kind": "speech",
+          "quote": "we actually don't currently have a way to verify whether a model was trained on a given input without data documentation"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:10:03",
+          "kind": "speech",
+          "quote": "unless a data set is documented, we actually don't know and have no way to confirm what went"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:10:03",
+          "kind": "speech",
+          "quote": "I think that'll become a critical piece of this conversation that is, unfortunately, getting shoved to the side"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#incentives-against-documenting-training-data",
+      "type": "problem",
+      "title": "Incentives push the largest AI developers not to document training data publicly",
+      "statement": "Aviya Skowron said that in the United States the incentives for the largest players currently align against documenting training data; they may have internal documentation, but they are not making it public.",
+      "details": "Part of the passage is garbled ('by district plate').",
+      "concepts": [
+        "dataset-documentation",
+        "transparency",
+        "incentives",
+        "training-data"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "medium",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Aviya Skowron (EleutherAI)",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_04_copyright-and-open-data#training-inputs-unverifiable-without-documentation"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:10:03",
+          "kind": "speech",
+          "quote": "the way incentives are aligning for the largest players in the field. Currently, it's to not document maybe they have internal documentation"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:10:03",
+          "kind": "speech",
+          "quote": "so they certainly aren't making it public"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#disclosure-invites-lawsuits",
+      "type": "problem",
+      "title": "Disclosing training sources invites lawsuits, so companies avoid transparency",
+      "statement": "The moderator said an AI company's incentive is not to track or be transparent about what goes into its models, and that companies can't really be blamed: as soon as a company says its inputs come from X, Y and Z, it faces three lawsuits, one from each.",
+      "details": "The moderator was building on Aviya Skowron's remark about incentives.",
+      "concepts": [
+        "transparency",
+        "litigation-risk",
+        "incentives",
+        "training-data"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Marta Belcher (Filecoin Foundation)",
+      "links": [
+        {
+          "rel": "agrees_with",
+          "to": "2023-09-13_04_copyright-and-open-data#incentives-against-documenting-training-data"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:12:45",
+          "kind": "speech",
+          "quote": "your incentive is to not track that because as soon as you and to not be transparent about that, and frankly, I don't think you can blame the companies"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:12:45",
+          "kind": "speech",
+          "quote": "as soon as you say that the inputs are, you know, from X, Y, and Z, suddenly, you're going to have three lawsuits"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#how-to-incentivise-transparency",
+      "type": "open_question",
+      "title": "How can incentives for training-data transparency be created under current law?",
+      "statement": "The moderator flagged as an open question how to create incentives for AI companies to be transparent about training inputs, given that under the current state of the law disclosure leads to lawsuits.",
+      "concepts": [
+        "transparency",
+        "incentives",
+        "dataset-documentation"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Marta Belcher (Filecoin Foundation)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_04_copyright-and-open-data#disclosure-invites-lawsuits"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:12:45",
+          "kind": "speech",
+          "quote": "just given the current state of law, it's really interesting. It's a really interesting point there about, you know, how do we how do we create those incentives?"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#true-attribution-technically-impossible",
+      "type": "limitation",
+      "title": "Tracing a model output back to the training inputs that produced it is technically impossible",
+      "statement": "Aviya Skowron said attribution is very important to people but cannot currently be provided technologically: there is no way to take an output and tie it back to the inputs that contributed to it, or to produce a thorough list of citations.",
+      "concepts": [
+        "attribution",
+        "provenance",
+        "explainability",
+        "training-data"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy",
+        "ai-research"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "model_agnostic",
+      "speaker": "Aviya Skowron (EleutherAI)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:10:03",
+          "kind": "speech",
+          "quote": "attribution is very important to people. And this is another thing that we like technologically cannot have"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:10:03",
+          "kind": "speech",
+          "quote": "there is no way for me to take an output, and then tie it back to when I put it in"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:10:03",
+          "kind": "speech",
+          "quote": "there's no way to sort of thoroughly make a list of citations"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#output-search-as-attribution-proxy",
+      "type": "pattern",
+      "title": "Searching the training data for an output is a proxy for attribution, not real attribution",
+      "statement": "Aviya Skowron described an 'attribution' implementation in Copilot (transcribed 'CO pilots') as she understood it: it takes the output and searches for it in the training data set, then reports that as the source. She called this a decent guess but different from traditional attribution.",
+      "secondary_types": [
+        "limitation"
+      ],
+      "details": "Her description of a third-party product, hedged 'as I know'; maturity production because she describes it as an existing product feature.",
+      "concepts": [
+        "attribution",
+        "training-data-search",
+        "provenance",
+        "code-generation"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "production",
+      "evidence_type": "opinion",
+      "model_specificity": "not_stated",
+      "speaker": "Aviya Skowron (EleutherAI)",
+      "links": [
+        {
+          "rel": "refines",
+          "to": "2023-09-13_04_copyright-and-open-data#true-attribution-technically-impossible"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:10:03",
+          "kind": "speech",
+          "quote": "that is an implementation of something like that, and CO pilots, as I know, but what they're doing actually is just taking the output and searching for it in a training data set"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:10:03",
+          "kind": "speech",
+          "quote": "Saying that that's where it came from, well, decent guests, but that's actually different than, like, what we mean by traditional attribution"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#copilot-tool",
+      "type": "tool",
+      "title": "Copilot (transcribed 'CO pilots'): cited as an example of search-based output attribution",
+      "statement": "Aviya Skowron cited Copilot as an implementation of something like attribution, which in her understanding searches the training data for the generated output.",
+      "details": "Name as transcribed; which Copilot product is meant is not stated.",
+      "concepts": [
+        "attribution",
+        "code-generation"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy",
+        "tools"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "medium",
+      "maturity": "production",
+      "evidence_type": "opinion",
+      "model_specificity": "not_stated",
+      "speaker": "Aviya Skowron (EleutherAI)",
+      "links": [
+        {
+          "rel": "uses",
+          "to": "2023-09-13_04_copyright-and-open-data#output-search-as-attribution-proxy"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:10:03",
+          "kind": "speech",
+          "quote": "that is an implementation of something like that, and CO pilots, as I know"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#attribution-interest-from-drawing",
+      "type": "example",
+      "title": "A researcher's interest in attribution comes from her own past as an artist",
+      "statement": "Aviya Skowron said her concern for attribution comes partly from the artist side, because she used to draw, and not only from her research.",
+      "concepts": [
+        "attribution",
+        "creator-perspective"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "medium",
+      "maturity": "not_applicable",
+      "evidence_type": "anecdote",
+      "model_specificity": "not_applicable",
+      "speaker": "Aviya Skowron (EleutherAI)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:10:03",
+          "kind": "speech",
+          "quote": "attribution is important that I used to draw is kind of where this is coming from, not not exactly from my research"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#all-tech-is-human-org",
+      "type": "resource",
+      "title": "All Tech Is Human: nonprofit building the responsible technology ecosystem",
+      "statement": "Rebekah Tweed described All Tech Is Human (transcribed 'Alltech is human' / 'all tickets human') as a Manhattan-based nonprofit with a global lens that tackles tech-and-society issues to co-create a tech future aligned with the public interest, building and strengthening the responsible technology ecosystem, including career development to diversify the tech pipeline.",
+      "details": "A non-profit describing itself; treated as vendor_claim per the schema's edge case.",
+      "concepts": [
+        "responsible-technology",
+        "civil-society"
+      ],
+      "tags": [
+        "ai-policy",
+        "organisations"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "vendor_claim",
+      "model_specificity": "not_applicable",
+      "speaker": "Rebekah Tweed (All Tech Is Human)",
+      "url_source": "not_captured",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:13:48",
+          "kind": "speech",
+          "quote": "We are nonprofit based right here in Manhattan, but we have a global lens and reach"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:13:48",
+          "kind": "speech",
+          "quote": "all tickets human is building and strengthening the responsible technology ecosystem"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:13:48",
+          "kind": "speech",
+          "quote": "career development efforts around diversifying that traditional tech pipeline"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#most-at-risk-deserve-seat-at-table",
+      "type": "claim",
+      "title": "Those most at risk from a technology's impacts deserve a prominent seat at the table",
+      "statement": "Rebekah Tweed said technologies impact society broadly but not equally, and those most at risk of negative impacts deserve a prominent seat at the table; the future of technology is intertwined with the future of democracy, work and the human condition, so everyone should have a voice.",
+      "concepts": [
+        "inclusive-governance",
+        "stakeholder-participation",
+        "responsible-technology"
+      ],
+      "tags": [
+        "ai-policy",
+        "ethics"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Rebekah Tweed (All Tech Is Human)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:13:48",
+          "kind": "speech",
+          "quote": "they don't impact all of us equally. And we believe that those who have who are the most at risk for potential impacts and negative impacts deserve a prominent seat at the table"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:13:48",
+          "kind": "speech",
+          "quote": "the future of technology is actually intertwined with the future of democracy, with the future of work"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#genai-visibility-as-policy-window",
+      "type": "concept",
+      "title": "Generative AI's public visibility opens a window to bring more stakeholders into AI governance",
+      "statement": "Rebekah Tweed said AI has been quietly impacting people for years, but because generative AI is a massive, popular phenomenon there is an opportunity to bring the conversation to many more stakeholders, including policymakers who now feel urgency to build guardrails.",
+      "concepts": [
+        "policy-window",
+        "stakeholder-participation",
+        "ai-governance"
+      ],
+      "tags": [
+        "ai-policy"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Rebekah Tweed (All Tech Is Human)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:13:48",
+          "kind": "speech",
+          "quote": "AI has been quietly impacting us for years. But because general AI is this massive, popular phenomenon, we actually have this opportunity to bring the conversation to a lot more stakeholders"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:13:48",
+          "kind": "speech",
+          "quote": "policymakers who are now feeling the pressure and understand that it is urgent"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#technologies-built-by-humans",
+      "type": "claim",
+      "title": "Technologies don't fall fully formed from the heavens: people build them and should have a say",
+      "statement": "Rebekah Tweed said technologies do not arrive fully formed; human beings build these tools and should have a say in what happens, and generative AI has given people that opportunity.",
+      "concepts": [
+        "technology-governance",
+        "human-agency"
+      ],
+      "tags": [
+        "ai-policy"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Rebekah Tweed (All Tech Is Human)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:13:48",
+          "kind": "speech",
+          "quote": "technologies does not fall fully formed from the heavens, we human beings are the ones who build these tools. And we should have a say in this"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#three-avenues-law-legislation-norms",
+      "type": "concept",
+      "title": "Three avenues for shaping AI: interpreting existing law, new legislation, and norms",
+      "statement": "Rebekah Tweed laid out three avenues for having a say in AI's future: interpreting existing laws (with agencies accepting comments), passing new guardrails and legislation, and shaping the norms around how the tools are used, which she said is faster than laws that take years.",
+      "details": "Tweed enumerated the first two explicitly; 'three avenues' is the extractor's grouping including her closing point on norms.",
+      "concepts": [
+        "ai-governance",
+        "legislation",
+        "norms",
+        "regulatory-interpretation"
+      ],
+      "tags": [
+        "ai-policy"
+      ],
+      "framing": "generalised",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Rebekah Tweed (All Tech Is Human)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:13:48",
+          "kind": "speech",
+          "quote": "We have existing laws on the books that we are trying to determine how to interpret now that we have these artificial intelligence tools"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:13:48",
+          "kind": "speech",
+          "quote": "And the second way is through new guardrails, new legislation."
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:13:48",
+          "kind": "speech",
+          "quote": "we are shaping the norms around the usage of these tools"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#ftc-consumer-protection-comments",
+      "type": "resource",
+      "title": "US Federal Trade Commission: examining how consumer protection law applies to AI, accepting comments",
+      "statement": "Rebekah Tweed said the US Federal Trade Commission is determining how consumer protection laws relate to AI and is accepting public comments, an opportunity for the responsible-tech and open-source communities to be heard.",
+      "details": "Public regulator activity relayed by the speaker (as of 13 Sept 2023).",
+      "concepts": [
+        "consumer-protection",
+        "public-comment",
+        "ai-governance"
+      ],
+      "tags": [
+        "ai-policy",
+        "us-policy"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "cited_research",
+      "model_specificity": "not_applicable",
+      "speaker": "Rebekah Tweed (All Tech Is Human)",
+      "url_source": "not_captured",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_04_copyright-and-open-data#three-avenues-law-legislation-norms"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:13:48",
+          "kind": "speech",
+          "quote": "the US Federal Trade Commission is determining how you know how consumer protection laws, how AI is impacting those"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:13:48",
+          "kind": "speech",
+          "quote": "the FTC is accepting comments"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#copyright-office-comments-mid-october",
+      "type": "resource",
+      "title": "US Copyright Office accepting public comments on AI through mid-October 2023",
+      "statement": "Rebekah Tweed said the US Copyright Office was accepting comments through mid October (as of 13 September 2023), giving the responsible-tech and open-source communities an opportunity to make their voices heard.",
+      "concepts": [
+        "public-comment",
+        "us-copyright-office",
+        "ai-governance"
+      ],
+      "tags": [
+        "ai-policy",
+        "us-policy",
+        "copyright"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "numbers": [
+        {
+          "value": "mid-October (2023)",
+          "measures": "deadline for US Copyright Office comments on AI",
+          "metric_type": "claimed"
+        }
+      ],
+      "maturity": "not_applicable",
+      "evidence_type": "cited_research",
+      "model_specificity": "not_applicable",
+      "speaker": "Rebekah Tweed (All Tech Is Human)",
+      "url_source": "not_captured",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_04_copyright-and-open-data#three-avenues-law-legislation-norms"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:13:48",
+          "kind": "speech",
+          "quote": "the US Copyright Office is now accepting comments through mid October. So we have an opportunity as the responsible tech community as the open source community to make our voices heard"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#eu-ai-act-expected-by-year-end",
+      "type": "prediction",
+      "title": "EU AI Act in its final stages and likely to pass by the end of 2023",
+      "statement": "Rebekah Tweed said the EU AI Act was in its final stages and should likely pass by the end of the year (speaking in September 2023), as part of a moment of momentum in which, if laws are going to be enacted, now is the time.",
+      "concepts": [
+        "eu-ai-act",
+        "legislation",
+        "ai-regulation"
+      ],
+      "tags": [
+        "ai-policy",
+        "eu-policy"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "numbers": [
+        {
+          "value": "end of 2023",
+          "measures": "expected passage of the EU AI Act",
+          "metric_type": "estimate"
+        }
+      ],
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Rebekah Tweed (All Tech Is Human)",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_04_copyright-and-open-data#three-avenues-law-legislation-norms"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:13:48",
+          "kind": "speech",
+          "quote": "if there are going to be laws enacted now is the time so you have the EU AI Act, which is in the final stages and should likely pass by the end of the year"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#schumer-safe-innovation-initiative",
+      "type": "resource",
+      "title": "Senator Schumer's 'safe Innovation' initiative on AI, meeting stakeholders including civil society",
+      "statement": "Rebekah Tweed named Senator Schumer's initiative, transcribed as the 'safe Innovation Act', as one US option, noting he was meeting various stakeholders, including some civil-society people, in DC that day.",
+      "details": "Name as transcribed; the exact title of the initiative is not confirmed by the material.",
+      "concepts": [
+        "legislation",
+        "ai-regulation",
+        "us-congress"
+      ],
+      "tags": [
+        "ai-policy",
+        "us-policy"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "cited_research",
+      "model_specificity": "not_applicable",
+      "speaker": "Rebekah Tweed (All Tech Is Human)",
+      "url_source": "not_captured",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_04_copyright-and-open-data#three-avenues-law-legislation-norms"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:13:48",
+          "kind": "speech",
+          "quote": "Senator Schumer has the safe Innovation Act that, you know, even today he has meeting with various stakeholders that include a few civil society folks in DC today"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#blumenthal-hawley-bipartisan-bill",
+      "type": "prediction",
+      "title": "Bipartisan Blumenthal-Hawley AI bill seen as comprehensive and possibly the one to pass",
+      "statement": "Rebekah Tweed said a bipartisan bill introduced the previous Friday by Senators Blumenthal and Hawley (transcribed 'US AI Act') had a lot of civil-society support, looked very comprehensive and might be the one that gets across the finish line.",
+      "secondary_types": [
+        "resource"
+      ],
+      "details": "Bill name as transcribed; may not be the exact title.",
+      "concepts": [
+        "legislation",
+        "ai-regulation",
+        "us-congress"
+      ],
+      "tags": [
+        "ai-policy",
+        "us-policy"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Rebekah Tweed (All Tech Is Human)",
+      "url_source": "not_captured",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_04_copyright-and-open-data#three-avenues-law-legislation-norms"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:13:48",
+          "kind": "speech",
+          "quote": "last Friday, the US AI Act, a bipartisan bill that was introduced by Senators Blumenthal, and Hawley that has a lot of support from civil society and looks very comprehensive, and might actually be the one that gets across the finish line"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#norms-faster-than-law",
+      "type": "claim",
+      "title": "Shaping usage norms is faster than legislation or legal interpretation, which take years",
+      "statement": "Rebekah Tweed said that beyond slow laws and legal interpretation that will take years, people get a say now in the norms around how AI tools are used, and that the symposium itself is part of shaping those norms.",
+      "concepts": [
+        "norms",
+        "ai-governance",
+        "soft-law"
+      ],
+      "tags": [
+        "ai-policy"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Rebekah Tweed (All Tech Is Human)",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_04_copyright-and-open-data#three-avenues-law-legislation-norms"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:13:48",
+          "kind": "speech",
+          "quote": "It's not just slow laws, or even interpreting laws that will still take years to determine, we get to have a say, in the norms around these tools and how we use them"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:13:48",
+          "kind": "speech",
+          "quote": "I think this symposium is a part of shaping those norms"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#tension-compensation-transparency-vs-learning-precedent",
+      "type": "trade_off",
+      "title": "Creators' wish for compensation and transparency versus precedent letting machines learn from public material",
+      "statement": "The moderator summed up the inputs debate as a tension: on one side, creators want to be compensated and want transparency about what goes into models; on the other, important precedent lets machines use and learn from what is publicly available, enabling useful things like search indexing. She asked whether copyright law, law in general, or norms is the right way to address it, and closed by calling this the beginning of the conversation.",
+      "details": "'forms' in the transcript is 'norms' from context.",
+      "concepts": [
+        "training-data",
+        "creator-compensation",
+        "transparency",
+        "fair-use",
+        "commons"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Marta Belcher (Filecoin Foundation)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:18:06",
+          "kind": "speech",
+          "quote": "on the one side, wanting creators to be compensated, wanting transparency into what's going into these models, and on the other side, is really important precedent around machines being able to actually use what's out there and learn from it"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:18:06",
+          "kind": "speech",
+          "quote": "is copyright law, is law in general, the right way of addressing that or is it forms right?"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:42:02",
+          "kind": "speech",
+          "quote": "this is really just the beginning of the conversation, not the end"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#other-legal-regimes-may-fit-ai-harms-better",
+      "type": "claim",
+      "title": "Legal regimes other than copyright may be a more appropriate route for generative AI harms",
+      "statement": "Dave Hansen said it is worth contrasting copyright with other legal regimes implicated by generative AI, which may be a more appropriate route for dealing with its harms or potential harms.",
+      "concepts": [
+        "ai-regulation",
+        "copyright-scope",
+        "legal-instruments"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Dave Hansen (Authors Alliance)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:20:20",
+          "kind": "speech",
+          "quote": "a variety of other legal regimes that I think, are implicated here. And that may be actually a little bit of more of a appropriate route for dealing with some of the harms"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#copyright-blunt-and-broad",
+      "type": "concept",
+      "title": "Copyright is a blunt, extremely broad instrument that attaches instantly to every creative work",
+      "statement": "Dave Hansen said copyright is a pretty blunt instrument and extremely broad: it is not limited to paintings, poetry or published works but attaches instantly to every creative work, so nearly everyone in the room had probably created a copyrighted work that morning.",
+      "concepts": [
+        "copyright-scope",
+        "legal-instruments"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy",
+        "law"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Dave Hansen (Authors Alliance)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:20:20",
+          "kind": "speech",
+          "quote": "Copyright is a pretty blunt instrument, and is extremely broad."
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:20:20",
+          "kind": "speech",
+          "quote": "copyright is this instantaneous thing that attaches to every creative work"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:20:20",
+          "kind": "speech",
+          "quote": "each one of you has created some sort of copyrighted work while you've been sitting in this room"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#statutory-damages-150k-per-work",
+      "type": "claim",
+      "title": "Without fair use, a quotation could expose someone to statutory damages of up to $150,000 per work",
+      "statement": "Dave Hansen said that if the full weight of copyright law applied without defences like fair use, someone quoting another person's work could face a lawsuit worth $150,000 per work infringed, which he called pretty extreme.",
+      "concepts": [
+        "statutory-damages",
+        "fair-use",
+        "copyright-scope"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy",
+        "law"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "numbers": [
+        {
+          "value": "$150,000",
+          "measures": "potential statutory damages per work infringed under US law",
+          "metric_type": "claimed"
+        }
+      ],
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Dave Hansen (Authors Alliance)",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_04_copyright-and-open-data#copyright-blunt-and-broad"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:20:20",
+          "kind": "speech",
+          "quote": "somebody quotes from you and under existing law, you know, that's potentially a lawsuit that's worth $150,000 per work infringed. And so that's, like, pretty extreme."
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#attribution-as-infringement-chilling-effects",
+      "type": "limitation",
+      "title": "Making lack of attribution into copyright infringement could chill research and creative uses",
+      "statement": "Dave Hansen warned that proposals such as making it copyright infringement not to attribute appropriately would take things to a level that could have real chilling effects on research that has used this technology for a long time and on new creative applications; at a workshop the day before, many people described using the tools in their work.",
+      "concepts": [
+        "chilling-effects",
+        "attribution",
+        "copyright-expansion",
+        "research-use"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Dave Hansen (Authors Alliance)",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_04_copyright-and-open-data#copyright-blunt-and-broad"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:20:20",
+          "kind": "speech",
+          "quote": "when we're saying things like, it should be copyright infringement, if you're not attributed, appropriately"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:20:20",
+          "kind": "speech",
+          "quote": "that takes things to a level that can have real chilling effects, on research that's been using this kind of technology for a long time"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:20:20",
+          "kind": "speech",
+          "quote": "workshop yesterday, we heard a lot about different people using this in their work"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#restricting-extraction-hits-text-and-data-mining",
+      "type": "claim",
+      "title": "Restricting extraction of facts from creative works would broadly harm text and data mining research",
+      "statement": "Dave Hansen said a change in law that eliminated or minimised the ability to extract facts and information from creative works, to detect patterns and themes and build tools, would have a dramatic impact across many areas beyond generative AI, including text and data mining research. He said those research uses are incredibly important to protect.",
+      "concepts": [
+        "text-and-data-mining",
+        "research-use",
+        "copyright-expansion",
+        "fair-use"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy",
+        "research"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Dave Hansen (Authors Alliance)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:20:20",
+          "kind": "speech",
+          "quote": "a change in the law that would sort of eliminate or minimize the ability of organizations or people to essentially, extract facts and information from creative works"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:20:20",
+          "kind": "speech",
+          "quote": "it would have a dramatic impact, I think across a lot of other areas"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:20:20",
+          "kind": "speech",
+          "quote": "I think those research uses are incredibly important to protect"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#medical-imaging-copyrighted-tdm-example",
+      "type": "example",
+      "title": "Medical imaging is often copyrighted, yet text and data mining uses it to detect disease",
+      "statement": "Dave Hansen said researchers he works with use medical imaging, which people don't think of as copyrighted but often is, to detect diseases, identify symptoms and come up with plans of action, as an example of research that restrictions on extraction could hit.",
+      "details": "From researchers Hansen works with; no project named.",
+      "concepts": [
+        "text-and-data-mining",
+        "medical-imaging",
+        "copyright-scope"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy",
+        "healthcare",
+        "research"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "anecdote",
+      "model_specificity": "not_applicable",
+      "speaker": "Dave Hansen (Authors Alliance)",
+      "links": [
+        {
+          "rel": "example_of",
+          "to": "2023-09-13_04_copyright-and-open-data#restricting-extraction-hits-text-and-data-mining"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:20:20",
+          "kind": "speech",
+          "quote": "take medical imaging, for example, which by the way we don't think of as a copyrighted work, but actually is in a lot of cases, and use it to detect diseases"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#stanford-bodycam-footage-study",
+      "type": "example",
+      "title": "Stanford project analysing police body-cam footage to study police interactions",
+      "statement": "Dave Hansen cited a Stanford project that analysed police body-cam footage to understand how police actually interact with the people they talk to, a sociological study he gave as a research use that would be affected if extraction from copyrighted works were restricted.",
+      "concepts": [
+        "text-and-data-mining",
+        "video-analysis",
+        "research-use"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy",
+        "research",
+        "social-science"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "cited_research",
+      "model_specificity": "not_applicable",
+      "speaker": "Dave Hansen (Authors Alliance)",
+      "links": [
+        {
+          "rel": "example_of",
+          "to": "2023-09-13_04_copyright-and-open-data#restricting-extraction-hits-text-and-data-mining"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:20:20",
+          "kind": "speech",
+          "quote": "There's an interesting project out at Stanford where they were taking police body cam footage, and then trying to understand like, how did the police actually interact with the people"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#protect-fair-use-not-overhaul-copyright",
+      "type": "claim",
+      "title": "The right response to AI concerns may be protecting fair use rather than overhauling copyright",
+      "statement": "The moderator, summarising Dave Hansen, said the right way to address people's response to AI may not be an overhaul of copyright law, but continuing to protect fair use and related doctrines.",
+      "details": "Moderator paraphrasing Dave Hansen.",
+      "concepts": [
+        "fair-use",
+        "copyright-reform"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Marta Belcher (Filecoin Foundation)",
+      "links": [
+        {
+          "rel": "agrees_with",
+          "to": "2023-09-13_04_copyright-and-open-data#restricting-extraction-hits-text-and-data-mining"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:23:41",
+          "kind": "speech",
+          "quote": "the right way to address it isn't necessarily an overhaul of copyright law, that what maybe what we need to do is continue to make sure that we protect fair use"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#robots-txt-norm",
+      "type": "tool",
+      "title": "robots.txt: a non-legal norm letting websites ask not to be scanned",
+      "statement": "The moderator cited robots.txt as an example of an instrument that is not in the law but is a norm, letting websites say 'don't scan this website' for web scraping, and asked whether norms like this are the right tool for AI concerns.",
+      "details": "'robots dot dot txt' is the transcript's rendering of robots.txt.",
+      "concepts": [
+        "robots-txt",
+        "norms",
+        "opt-out",
+        "web-scraping"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "high",
+      "maturity": "production",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Marta Belcher (Filecoin Foundation)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:23:41",
+          "kind": "speech",
+          "quote": "with web scraping, there is, you know, an ability that is not in not in the law, but really is just a norm for websites to say, you know, actually don't scan this website and robots dot dot txt"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#which-instrument-norms-tech-or-law",
+      "type": "open_question",
+      "title": "Which instrument should address creators' AI concerns: norms, technology, or law (and which law)?",
+      "statement": "The moderator asked the panel whether norms, technology or changes in law, and if law then copyright or some other law, are the right instruments to address creators' concerns about AI while preserving existing precedents.",
+      "concepts": [
+        "legal-instruments",
+        "norms",
+        "ai-governance"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Marta Belcher (Filecoin Foundation)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:23:41",
+          "kind": "speech",
+          "quote": "Is norms the right tool for addressing these concerns? Is it technology"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:23:41",
+          "kind": "speech",
+          "quote": "How do we address those concerns while at the same time preserving these precedents?"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#data-rights-posting-online-without-losing-control",
+      "type": "concept",
+      "title": "Data rights: putting something online should not mean losing control over it",
+      "statement": "Eryk Salvaggio said generative AI is an opportunity to think about what data rights mean, and whether putting something online means losing control over it; he said that fundamentally doesn't seem right and that some mechanism is needed.",
+      "concepts": [
+        "data-rights",
+        "creator-control",
+        "online-sharing"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy",
+        "data-governance"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Eryk Salvaggio (Siegel Family Endowment)",
+      "links": [
+        {
+          "rel": "contradicts",
+          "to": "2023-09-13_04_copyright-and-open-data#society-benefits-from-unconsented-use"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:25:19",
+          "kind": "speech",
+          "quote": "thinking about what data rights mean to us. And whether or not we actually think that putting something online means that we lose control over it. Fundamentally, that doesn't seem right"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:25:19",
+          "kind": "speech",
+          "quote": "And so there needs to be some kind of mechanism."
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#loss-of-control-discourages-sharing",
+      "type": "claim",
+      "title": "If shared work can be used against its creator by for-profit models, people will share less",
+      "statement": "Eryk Salvaggio said that if his fear is that sharing a drawing means it will be used against him by a company's for-profit model, that discourages exactly the free sharing Creative Commons was created to advocate for; requiring creators to give up control because they posted on Twitter does not support a healthy ecosystem.",
+      "concepts": [
+        "data-rights",
+        "open-sharing",
+        "commons",
+        "creator-control"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Eryk Salvaggio (Siegel Family Endowment)",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_04_copyright-and-open-data#data-rights-posting-online-without-losing-control"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:25:19",
+          "kind": "speech",
+          "quote": "it doesn't seem like that is all going to encourage the type of free sharing that Creative Commons was created right to to advocate for, if my fear is that if I share this drawing, it's going to be used against me by a model by a company for profit"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:25:19",
+          "kind": "speech",
+          "quote": "I don't think that supports a healthy ecosystem. I don't think that is encouraging people to share."
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#platforms-terms-as-lever",
+      "type": "claim",
+      "title": "Platforms' claimed rights over user uploads are a lever for creators to resist",
+      "statement": "Eryk Salvaggio said that when people share images it is usually with social media companies and platforms that claim the right to sell what is shared, and that this is one lever where creators could ask whether platforms should have that right and how to gain greater agency.",
+      "concepts": [
+        "data-rights",
+        "platform-terms",
+        "creator-agency"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy",
+        "platforms"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Eryk Salvaggio (Siegel Family Endowment)",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_04_copyright-and-open-data#data-rights-posting-online-without-losing-control"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:25:19",
+          "kind": "speech",
+          "quote": "Usually, it's social media companies, its platforms that are taking that and they're saying, Oh, we have the right to sell this. And I think that is one lever"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:25:19",
+          "kind": "speech",
+          "quote": "what's organizations, online archive social media websites can do with the information we share"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#data-rights-undervalued-in-us",
+      "type": "open_question",
+      "title": "Data rights are an undervalued conversation in the US",
+      "statement": "Eryk Salvaggio said data rights are a really undervalued conversation in the US, with little of it happening, and hoped generative AI would spark a flourishing of data-rights positions, policies and debates.",
+      "concepts": [
+        "data-rights",
+        "data-governance"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy",
+        "us-policy"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Eryk Salvaggio (Siegel Family Endowment)",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_04_copyright-and-open-data#data-rights-posting-online-without-losing-control"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:25:19",
+          "kind": "speech",
+          "quote": "In the US. I think data rights is a really undervalued conversation, we don't have a lot of it."
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:25:19",
+          "kind": "speech",
+          "quote": "maybe it starts a flourishing of data rights positions and policies and debates"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#cc-licences-communicate-permitted-uses",
+      "type": "tool",
+      "title": "Creative Commons licences let creators clearly communicate how others may use their works, to share more",
+      "statement": "The moderator said Creative Commons created CC licences specifically to enable creators to clearly communicate how others can use their works, which enables people to share more rather than take things out of the commons, and asked how creators could similarly communicate how their works may be used by AI.",
+      "details": "'comments' in the transcript is 'commons' from context.",
+      "concepts": [
+        "creative-commons-licences",
+        "open-licensing",
+        "commons",
+        "creator-control"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy",
+        "open-licensing"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "high",
+      "maturity": "production",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Marta Belcher (Filecoin Foundation)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:27:40",
+          "kind": "speech",
+          "quote": "Creative Commons created credit CC licenses, specifically, to enable creators to clearly communicate to others, how others can use their works, which really enables people to share things more"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:27:40",
+          "kind": "speech",
+          "quote": "How do we both clearly communicate, and enable creators to clearly communicate in order to share more rather than taking things out of the comments?"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#understand-creators-differing-concerns",
+      "type": "practice",
+      "title": "Separate creators' different concerns: misuse, compensation, attribution, acknowledgement",
+      "statement": "Aviya Skowron said an important part of the debate is understanding the use cases: people aren't simply against their data being used; some don't want it misused, some want compensation, some want attribution or acknowledgement as contributors, which makes it a complicated debate.",
+      "concepts": [
+        "stakeholder-analysis",
+        "creator-compensation",
+        "attribution",
+        "requirements-analysis"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Aviya Skowron (EleutherAI)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:28:51",
+          "kind": "speech",
+          "quote": "understanding the use cases, through people aren't just against the data being used"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:28:51",
+          "kind": "speech",
+          "quote": "they don't want it to be misused, or they would like to be compensated, or they would like to at least be attributed"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#copyright-not-the-one-solution",
+      "type": "claim",
+      "title": "Copyright is not the one solution to the societal problems generative AI raises",
+      "statement": "Aviya Skowron said she agreed with Dave Hansen that copyright is not the one solution to all the societal problems under discussion. Rebekah Tweed likewise said copyright is not the only space where these issues need to be discussed.",
+      "details": "Second quote is Rebekah Tweed agreeing.",
+      "concepts": [
+        "legal-instruments",
+        "copyright-scope"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Aviya Skowron (EleutherAI)",
+      "links": [
+        {
+          "rel": "agrees_with",
+          "to": "2023-09-13_04_copyright-and-open-data#other-legal-regimes-may-fit-ai-harms-better"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:28:51",
+          "kind": "speech",
+          "quote": "I don't think that like copyright is the one solution to all the societal problems that we're talking about"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:30:24",
+          "kind": "speech",
+          "quote": "copyright is not explicitly the the only space where we need to be talking about things"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#target-the-real-leverage-point",
+      "type": "practice",
+      "title": "Address AI's impact on creators where the leverage is (livelihoods), not in what the technology does",
+      "statement": "Aviya Skowron said the Writers Guild of America correctly identified where leverage lies and where pressure is being applied: if the concern is people's ability to make a living, it almost doesn't matter what the technology is doing when an executive decides to replace someone's job.",
+      "details": "Generalised from her WGA remark; the end of the passage is garbled.",
+      "concepts": [
+        "leverage-points",
+        "labour-rights",
+        "problem-framing"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy",
+        "labour"
+      ],
+      "stance": "recommended",
+      "framing": "generalised",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "medium",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Aviya Skowron (EleutherAI)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:28:51",
+          "kind": "speech",
+          "quote": "like correctly identifies sort of leverage and where the pressure is being applied, you know, it almost doesn't matter what the tech is doing"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#wga-labour-approach",
+      "type": "example",
+      "title": "Writers Guild of America treated generative AI as a labour issue, an approach EleutherAI supports",
+      "statement": "Aviya Skowron said her organisation supports the approach taken by the Writers Guild of America, which treated the problem as a labour issue, about people being able to make a living, rather than as a copyright issue.",
+      "details": "The transcript says 'labor shortage', which contradicts the context; the statement follows the clearer following sentence. 'we' is EleutherAI per corpus.json.",
+      "concepts": [
+        "labour-rights",
+        "collective-bargaining",
+        "creator-livelihoods"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy",
+        "labour"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "medium",
+      "maturity": "not_applicable",
+      "evidence_type": "cited_research",
+      "model_specificity": "not_applicable",
+      "speaker": "Aviya Skowron (EleutherAI)",
+      "links": [
+        {
+          "rel": "example_of",
+          "to": "2023-09-13_04_copyright-and-open-data#target-the-real-leverage-point"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:28:51",
+          "kind": "speech",
+          "quote": "another approach that we actually support is that taken by the Writers Guild of America"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:28:51",
+          "kind": "speech",
+          "quote": "It's a labor issue in the sense that people are concerned about being able to make a living"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#collective-creative-livelihoods-at-stake",
+      "type": "claim",
+      "title": "What is at stake is creative professionals' collective livelihoods, not one person's artwork",
+      "statement": "Rebekah Tweed agreed with the labour framing: the issue is not one person's piece of art or even one person's body of 40 paintings, but the future ability of creative professionals in general to make a living if everyone's copyrighted works are collectively scraped and used by for-profit companies to do their jobs.",
+      "concepts": [
+        "creator-livelihoods",
+        "labour-rights",
+        "training-data"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy",
+        "labour"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Rebekah Tweed (All Tech Is Human)",
+      "links": [
+        {
+          "rel": "agrees_with",
+          "to": "2023-09-13_04_copyright-and-open-data#wga-labour-approach"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:30:24",
+          "kind": "speech",
+          "quote": "we aren't even talking about one person's like collected body of 40 paintings"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:30:24",
+          "kind": "speech",
+          "quote": "an entire creative professionals in general, the future of their ability to make a living"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:30:24",
+          "kind": "speech",
+          "quote": "scraped and utilized by for profit companies to then do your job for you"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#novel-problems-multi-pronged-approach",
+      "type": "claim",
+      "title": "Novel problems call for novel solutions: a multi-pronged approach beyond copyright",
+      "statement": "Rebekah Tweed said novel problems call for novel solutions; this is an opportunity to rethink how people want their data and these technologies to be used, and it needs to be a multi-pronged approach going forward.",
+      "concepts": [
+        "ai-governance",
+        "policy-design"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Rebekah Tweed (All Tech Is Human)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:30:24",
+          "kind": "speech",
+          "quote": "novel problems call for novel solutions"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:30:24",
+          "kind": "speech",
+          "quote": "I think it needs to be a multi pronged approach going forward."
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#cc-preference-signalling",
+      "type": "pattern",
+      "title": "Preference signalling: creators state if and under what circumstances their work may be used for AI",
+      "statement": "Rebekah Tweed praised Creative Commons' exploration of preference signalling, which would give creators the opportunity to say if, and under what circumstances, their data and creations may be used, as a good adaptation within a multi-pronged approach.",
+      "concepts": [
+        "preference-signalling",
+        "creator-control",
+        "opt-out",
+        "creative-commons-licences"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy",
+        "open-licensing"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "idea",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Rebekah Tweed (All Tech Is Human)",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_04_copyright-and-open-data#novel-problems-multi-pronged-approach"
+        },
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_04_copyright-and-open-data#cc-licences-communicate-permitted-uses"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:30:24",
+          "kind": "speech",
+          "quote": "the Creative Commons, exploration around preference signaling, I think, is a great kind of adaptation"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:30:24",
+          "kind": "speech",
+          "quote": "say, if and under what circumstances, I would like my own data and creations to be utilized"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#regulate-output-harms-fraud-disinformation",
+      "type": "claim",
+      "title": "Outside copyright, AI regulation fits best on output-side harms such as fraud and disinformation",
+      "statement": "Dave Hansen said that, for regulation outside copyright, he sees many of the harms on the output side, particularly where generative AI is used for fraud or disinformation, and that there is probably room for regulation there.",
+      "concepts": [
+        "ai-regulation",
+        "disinformation",
+        "fraud",
+        "ai-outputs"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Dave Hansen (Authors Alliance)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_04_copyright-and-open-data#other-legal-regimes-may-fit-ai-harms-better"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:31:58",
+          "kind": "speech",
+          "quote": "where I see a lot of the harms are on the output side, particularly where generative AI is used for fraud or disinformation. I think that those there's probably some room there for regulation"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#rights-of-publicity-persona-exploitation",
+      "type": "claim",
+      "title": "Rights of publicity may need to address AI exploitation of people's personas",
+      "statement": "Dave Hansen said there is probably also room for regulation around the exploitation of people's personalities or personas, under rights of publicity.",
+      "concepts": [
+        "rights-of-publicity",
+        "persona",
+        "ai-regulation"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy",
+        "law"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Dave Hansen (Authors Alliance)",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_04_copyright-and-open-data#regulate-output-harms-fraud-disinformation"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:31:58",
+          "kind": "speech",
+          "quote": "probably also around exploitation of people's personalities, or personas, rights, publicity"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#society-benefits-from-unconsented-use",
+      "type": "concept",
+      "title": "Learning has always relied on uncompensated, unconsented use of others' works",
+      "statement": "Dave Hansen said that, setting generative AI aside, society has always benefited from uncompensated and unconsented use of other people's works: that is how people learn, since nobody asks permission to absorb a book's information and use it. Technology facilitating that process changes the conversation somewhat, but the free exchange of ideas has produced enormous innovation and must be protected.",
+      "concepts": [
+        "commons",
+        "free-exchange-of-ideas",
+        "learning",
+        "fair-use"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Dave Hansen (Authors Alliance)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:31:58",
+          "kind": "speech",
+          "quote": "We live in a society where we have all benefited from uncompensated and unconsented, to exploitation of other people's works. That's how we learned, right?"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:31:58",
+          "kind": "speech",
+          "quote": "it does change the conversation, I don't think that it's exactly the same"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:31:58",
+          "kind": "speech",
+          "quote": "this is the world that has produced an incredible amount of innovation, because we do have this free exchange of ideas. And I think it's extremely important to protect that."
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#substantial-similarity-standard",
+      "type": "concept",
+      "title": "Substantial similarity: the court standard for whether an output infringes",
+      "statement": "Dave Hansen explained 'copyright 101': a near-identical copy infringes unless there is permission or a defence such as fair use, and courts use the substantial similarity standard, which does not require a perfect copy; other elements taken from a work can also indicate infringement.",
+      "concepts": [
+        "substantial-similarity",
+        "copyright-infringement",
+        "us-copyright-law"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy",
+        "law"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Dave Hansen (Authors Alliance)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:34:33",
+          "kind": "speech",
+          "quote": "if you photocopy somebody's stuff, and your output is like almost identical copyright infringement unless you have some sort of extra permission or defense like fair use"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:34:33",
+          "kind": "speech",
+          "quote": "the standard that the courts have use for that is substantial similarity. So it doesn't have to be a perfect photocopy"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#assess-individual-ai-outputs-for-infringement",
+      "type": "practice",
+      "title": "Assess generative AI infringement output by output, using substantial similarity",
+      "statement": "Dave Hansen said the substantial similarity standard is a pretty good place to start for assessing copyright infringement in generative AI outputs: looking at the individual output and whether it is infringing is probably the right starting point from a copyright perspective, with system-level protections as a complement.",
+      "concepts": [
+        "substantial-similarity",
+        "ai-outputs",
+        "copyright-infringement"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Dave Hansen (Authors Alliance)",
+      "links": [
+        {
+          "rel": "uses",
+          "to": "2023-09-13_04_copyright-and-open-data#substantial-similarity-standard"
+        },
+        {
+          "rel": "refines",
+          "to": "2023-09-13_04_copyright-and-open-data#judge-ai-by-outputs-not-process"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:34:33",
+          "kind": "speech",
+          "quote": "that standard actually seems to me like a pretty good place to start for assessing whether there's copyright infringement and generative AI outputs"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:34:33",
+          "kind": "speech",
+          "quote": "just looking at the individual output, and whether it's infringing that seems to me like probably the right place to start from a copyright perspective"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#matt-sag-resource",
+      "type": "resource",
+      "title": "Matt Sag, Emory law professor writing on memorization and infringing AI outputs",
+      "statement": "Dave Hansen pointed to Matt Sag (transcribed 'Matt sag'), a law professor at Emory who writes a lot about memorization and protecting against clearly infringing generative AI outputs.",
+      "concepts": [
+        "memorization",
+        "copyright-infringement"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy",
+        "people"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "cited_research",
+      "model_specificity": "not_applicable",
+      "speaker": "Dave Hansen (Authors Alliance)",
+      "url_source": "not_captured",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:34:33",
+          "kind": "speech",
+          "quote": "There's a law professor at Emory, Matt sag, who writes a lot about this and the problem of essentially memorization"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#snoopy-problem",
+      "type": "concept",
+      "title": "The 'Snoopy problem': asking for a well-known character yields that character, a copyright problem",
+      "statement": "Dave Hansen relayed Matt Sag's 'Snoopy problem': if you ask a model for a drawing of Snoopy, you get Snoopy, which is a copyright problem. He said there are ways to protect against this at the system level.",
+      "concepts": [
+        "memorization",
+        "copyright-infringement",
+        "iconic-characters",
+        "ai-outputs"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "cited_research",
+      "model_specificity": "model_agnostic",
+      "speaker": "Dave Hansen (Authors Alliance)",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_04_copyright-and-open-data#matt-sag-resource"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:34:33",
+          "kind": "speech",
+          "quote": "he calls it the Snoopy problem, right? If you, if you ask for a drawing of Snoopy, you're gonna get Snoopy. Like it that that's a copyright problem."
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:34:33",
+          "kind": "speech",
+          "quote": "there are ways to protect against that, I think at the system level"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#memorization-active-research-reducible",
+      "type": "claim",
+      "title": "Memorization is an active, emerging research area, and its risk can be reduced",
+      "statement": "Aviya Skowron said memorization is an active area of study, which her organisation researches, and the literature is still emerging, but there are certain things that can be done to minimise the risk of memorization. The specific techniques were not named.",
+      "concepts": [
+        "memorization",
+        "ai-safety",
+        "training-data"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy",
+        "ai-research"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "experiment",
+      "evidence_type": "opinion",
+      "model_specificity": "model_agnostic",
+      "speaker": "Aviya Skowron (EleutherAI)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:36:05",
+          "kind": "speech",
+          "quote": "memorization is an active area of study what we study actually, and, again, this is still like emerging literature"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:36:05",
+          "kind": "speech",
+          "quote": "there are certain things that you can do in order to minimize the risk of memorization"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#memorization-rates-low",
+      "type": "result",
+      "title": "Measured memorization rates: under 5% at most in studies, far below 0.1% in real-world settings",
+      "statement": "Aviya Skowron said the highest memorization rate anyone has found in a study is under 5%, and in a real-world setting it is way less than one-tenth of one percent, so memorization does not happen often. She did not name the studies.",
+      "details": "Studies, models and measurement method not named; figures kept as claimed.",
+      "concepts": [
+        "memorization",
+        "training-data",
+        "ai-outputs"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy",
+        "ai-research"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "numbers": [
+        {
+          "value": "<5%",
+          "measures": "highest memorization rate found in any study",
+          "metric_type": "claimed"
+        },
+        {
+          "value": "way less than 1/10 of 1%",
+          "measures": "memorization rate in a real-world setting (i.e. well under 0.1%)",
+          "metric_type": "claimed"
+        }
+      ],
+      "maturity": "not_applicable",
+      "evidence_type": "cited_research",
+      "model_specificity": "not_stated",
+      "speaker": "Aviya Skowron (EleutherAI)",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_04_copyright-and-open-data#memorization-active-research-reducible"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:36:05",
+          "kind": "speech",
+          "quote": "the highest percentage anyone has ever found in a study is like under 5%, and a real world setting, it's like way less than 1/10 of 1%"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#prompt-rewriting-guardrail-for-characters",
+      "type": "pattern",
+      "title": "Product guardrail: rewrite prompts naming protected characters so outputs don't invoke them",
+      "statement": "Aviya Skowron said customer-facing products can add guardrails, for example translating a request for Mickey Mouse into something that doesn't immediately invoke the image of Mickey Mouse, agreeing with the earlier point about system-level protections.",
+      "details": "'growth places' is probably 'guardrails' and 'problem' probably 'prompt' (transcription errors). 'Matthew said' probably refers to Matt Sag as relayed by Hansen; not confirmed.",
+      "concepts": [
+        "guardrails",
+        "prompt-rewriting",
+        "copyright-infringement",
+        "iconic-characters"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy",
+        "product-design"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "medium",
+      "maturity": "not_stated",
+      "evidence_type": "opinion",
+      "model_specificity": "model_agnostic",
+      "speaker": "Aviya Skowron (EleutherAI)",
+      "links": [
+        {
+          "rel": "addresses",
+          "to": "2023-09-13_04_copyright-and-open-data#snoopy-problem"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:36:05",
+          "kind": "speech",
+          "quote": "when you have a customer facing product, there are additional growth places that can be built so that you translate like Mickey Mouse to some other problem that doesn't doesn't immediately invoke the image of Mickey Mouse"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#memorization-solutions-in-progress",
+      "type": "open_question",
+      "title": "Preventing infringing outputs is still being worked out by everyone",
+      "statement": "Aviya Skowron said everyone is still working on finding solutions to memorization and infringing outputs, describing the field as being on a rapid journey.",
+      "concepts": [
+        "memorization",
+        "guardrails"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy",
+        "ai-research"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Aviya Skowron (EleutherAI)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:36:05",
+          "kind": "speech",
+          "quote": "everyone's working on it as we're trying to find a solution to these issues. So it's like we're all on this rapid journey"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#who-owns-ai-generated-work",
+      "type": "open_question",
+      "title": "Who, if anyone, holds copyright in an AI-generated work: the coder, the machine or the prompter?",
+      "statement": "The moderator posed copyrightability as the third area: when a work is AI-generated, can its copyright be registered and, if so, whose copyright is it: the person who wrote the code, the machine, or the person who wrote the prompt?",
+      "concepts": [
+        "copyrightability",
+        "authorship",
+        "ai-generated-works"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Marta Belcher (Filecoin Foundation)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:37:20",
+          "kind": "speech",
+          "quote": "Is it the person who wrote the code? Is it the machine? Is it the person who put in the prompt?"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#human-authorship-requirement",
+      "type": "concept",
+      "title": "US copyright requires human authorship; purely AI-generated works are not protectable",
+      "statement": "Dave Hansen said the current state of US law is that copyright requires a human author. The Copyright Office set that standard for registration, and one court case so far, in the DC District Court, affirmed that an AI-generated work with no human creativity added to the output is not protectable.",
+      "concepts": [
+        "human-authorship",
+        "copyrightability",
+        "ai-generated-works",
+        "us-copyright-law"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy",
+        "law"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Dave Hansen (Authors Alliance)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:38:00",
+          "kind": "speech",
+          "quote": "to obtain a copyright, you have to have a human author, you have to have human authorship"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:38:00",
+          "kind": "speech",
+          "quote": "there is really no human creativity added to the output, that's not going to be protectable"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#thaler-case",
+      "type": "resource",
+      "title": "'Thaler versus promoter' (DC District Court): AI-generated work without human creativity not protectable",
+      "statement": "Dave Hansen cited a suit in the DC District Court transcribed as 'Thaler versus promoter' as the one case so far on AI authorship; the court affirmed that an AI-generated work with no human creativity added is not protectable.",
+      "details": "Case name as transcribed; the second party's name could not be confirmed from the material.",
+      "concepts": [
+        "human-authorship",
+        "case-law",
+        "copyrightability"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy",
+        "case-law"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "cited_research",
+      "model_specificity": "not_applicable",
+      "speaker": "Dave Hansen (Authors Alliance)",
+      "url_source": "not_captured",
+      "links": [
+        {
+          "rel": "example_of",
+          "to": "2023-09-13_04_copyright-and-open-data#human-authorship-requirement"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:38:00",
+          "kind": "speech",
+          "quote": "there was a suit that went up in the DC District Court of Thaler versus promoter"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#copyright-office-disclose-ai-parts",
+      "type": "resource",
+      "title": "US Copyright Office guidance: disclose the AI-generated parts of a work, which get no protection",
+      "statement": "Dave Hansen said the Copyright Office has released guidance, not binding on anyone except for the registration process, on works that are partly AI-generated with human input: applicants must disclose the AI-generated parts, and those parts receive no protection.",
+      "concepts": [
+        "us-copyright-office",
+        "disclosure",
+        "copyrightability",
+        "ai-generated-works"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy",
+        "law"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "cited_research",
+      "model_specificity": "not_applicable",
+      "speaker": "Dave Hansen (Authors Alliance)",
+      "url_source": "not_captured",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_04_copyright-and-open-data#human-authorship-requirement"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:38:00",
+          "kind": "speech",
+          "quote": "The office has also released some guidance that isn't necessarily binding on anybody except for the process of registration"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:38:00",
+          "kind": "speech",
+          "quote": "you have to disclose the parts that are AI generated, and those don't receive protection"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#disclosure-hard-when-human-and-ai-melded",
+      "type": "limitation",
+      "title": "Separating AI-generated from human-made parts is hard when the two are melded",
+      "statement": "Dave Hansen said the Copyright Office's approach of disclosing and excluding AI-generated parts is pretty challenging for many people whose human creation and AI creation are very melded together.",
+      "concepts": [
+        "disclosure",
+        "human-ai-collaboration",
+        "copyrightability"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Dave Hansen (Authors Alliance)",
+      "links": [
+        {
+          "rel": "refines",
+          "to": "2023-09-13_04_copyright-and-open-data#copyright-office-disclose-ai-parts"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:38:00",
+          "kind": "speech",
+          "quote": "that's pretty challenging for a lot of people where human creation and AI creation are very melded together"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#ai-not-a-guy-in-a-box",
+      "type": "claim",
+      "title": "We give AI too much credit: it is not 'a guy in a box' making the work",
+      "statement": "Eryk Salvaggio said a real paradox with AI is that people give it too much credit; AI is not like a guy in a box who makes the work, but a system.",
+      "concepts": [
+        "anthropomorphism",
+        "authorship",
+        "ai-agency"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Eryk Salvaggio (Siegel Family Endowment)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:39:09",
+          "kind": "speech",
+          "quote": "we tend to give it too much credit. AI is not like a guy in a box, right? And this guy in a box isn't the one making the work. AI is a system."
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#ai-as-set-of-entanglements",
+      "type": "concept",
+      "title": "AI as a set of human entanglements: data makers, model builders, moderators, prompters, recirculators",
+      "statement": "Eryk Salvaggio described AI as a set of entanglements between the people making training data, the people building models, the people building content-moderation systems that block certain outputs, the people typing prompts, and the people who recirculate the images in their own contexts; every piece is driven by a human being.",
+      "concepts": [
+        "sociotechnical-systems",
+        "authorship",
+        "human-in-the-loop"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Eryk Salvaggio (Siegel Family Endowment)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_04_copyright-and-open-data#ai-not-a-guy-in-a-box"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:39:09",
+          "kind": "speech",
+          "quote": "AI is a set of entanglements, I like to say between the people making the training data, the people building the models, the people building the regular content, moderation systems that block certain outputs"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:39:09",
+          "kind": "speech",
+          "quote": "Every single piece of that is driven by a human being."
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#ai-made-it-framing-unhelpful",
+      "type": "anti_pattern",
+      "title": "Saying 'the AI made the picture' erases the human system and edges towards calling AI creative",
+      "statement": "Eryk Salvaggio said that saying 'the AI made the picture' cuts out a crucial systemic understanding of what AI is, and comes dangerously close to saying the AI is creative; for copyright law it seems unhelpful to define the AI as the creative agent. He noted he is not a lawyer.",
+      "concepts": [
+        "anthropomorphism",
+        "authorship",
+        "copyrightability"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy"
+      ],
+      "stance": "rejected",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Eryk Salvaggio (Siegel Family Endowment)",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_04_copyright-and-open-data#ai-as-set-of-entanglements"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:39:09",
+          "kind": "speech",
+          "quote": "to say the AI made the picture cuts out a crucial systemic understanding of what AI is"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:39:09",
+          "kind": "speech",
+          "quote": "It also is like dangerously close to saying that the AI is creative."
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:39:09",
+          "kind": "speech",
+          "quote": "by copyright law, it seems unhelpful to define it as creative as the creative agents in this process. I don't know I am not a lawyer."
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#systemic-authorship",
+      "type": "concept",
+      "title": "Systemic (collective) authorship: treat AI outputs as the product of a collaborative human system",
+      "statement": "Eryk Salvaggio proposed 'systemic authorship' for AI outputs: rather than reasoning that the AI made it and cannot hold copyright so the work cannot be copyrighted, which he called not useful, treat the outputs as a collective authorship problem, looking at the collaborative process that went into them. He framed it as an opportunity to think about systemic creativity instead of focusing on individual artists and technologies.",
+      "concepts": [
+        "systemic-authorship",
+        "collective-authorship",
+        "copyrightability",
+        "ai-generated-works"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "idea",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Eryk Salvaggio (Siegel Family Endowment)",
+      "caveats": [
+        "Speaker says he is not a lawyer"
+      ],
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_04_copyright-and-open-data#ai-as-set-of-entanglements"
+        },
+        {
+          "rel": "alternative_to",
+          "to": "2023-09-13_04_copyright-and-open-data#human-authorship-requirement"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:39:09",
+          "kind": "speech",
+          "quote": "one of the things that we really should be thinking about is sort of systemic authorship"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:39:09",
+          "kind": "speech",
+          "quote": "by saying the AI did this, and the AI can't give us permission to copyright it, so therefore, it can't be copyrighted, that isn't helpful"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:39:09",
+          "kind": "speech",
+          "quote": "think about how to treat that as a collective authorship problem"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#film-credits-analogy",
+      "type": "example",
+      "title": "Film-industry credits as an analogy for distributed authorship of AI outputs",
+      "statement": "Eryk Salvaggio said systemic authorship of AI outputs might be comparable to the film industry, where roles such as the best boy (transcribed 'best lawyer'), the gaffer, the writer and the director form a set of relationships that could apply to protecting the outputs.",
+      "details": "'best lawyer' is probably a mishearing of 'best boy', the film crew role, given its position next to 'gaffer'.",
+      "concepts": [
+        "collective-authorship",
+        "analogy",
+        "film-industry"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "medium",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Eryk Salvaggio (Siegel Family Endowment)",
+      "links": [
+        {
+          "rel": "example_of",
+          "to": "2023-09-13_04_copyright-and-open-data#systemic-authorship"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:39:09",
+          "kind": "speech",
+          "quote": "it might be more comparable to looking at like something like the film industry, where you have the best lawyer and the gaffer and the writer and the director"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#everything-is-a-remix-keeps-authorship",
+      "type": "claim",
+      "title": "'Everything is a Remix' doesn't mean discarding authorship, citation or labour",
+      "statement": "Eryk Salvaggio said the often-heard idea that 'Everything is a Remix' does not mean throwing out authorship, citation or the labour involved; it means looking at the collaborative process behind outputs, as people connected in a creative fabric.",
+      "concepts": [
+        "remix-culture",
+        "attribution",
+        "collective-authorship"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Eryk Salvaggio (Siegel Family Endowment)",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_04_copyright-and-open-data#systemic-authorship"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:39:09",
+          "kind": "speech",
+          "quote": "Everything is a Remix, right? That doesn't mean throw out authorship doesn't mean throw out citation doesn't mean ignore the labor"
+        },
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:39:09",
+          "kind": "speech",
+          "quote": "we are like connected and the creative fabric"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_04_copyright-and-open-data#camera-supreme-court-precedent",
+      "type": "example",
+      "title": "When the camera arrived, the Supreme Court decided whether photographs made via a machine can be copyrighted",
+      "statement": "The moderator recalled that when the camera came out, a case went to the Supreme Court over whether the person who took a photo could copyright the work, given that it went through a machine, as a historical parallel to AI copyrightability. The case was not named.",
+      "concepts": [
+        "copyrightability",
+        "historical-analogy",
+        "photography",
+        "case-law"
+      ],
+      "tags": [
+        "copyright",
+        "generative-ai",
+        "ai-policy",
+        "legal-history"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "cited_research",
+      "model_specificity": "not_applicable",
+      "speaker": "Marta Belcher (Filecoin Foundation)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_04_copyright-and-open-data#who-owns-ai-generated-work"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+          "ts": "00:42:02",
+          "kind": "speech",
+          "quote": "when the camera came out at that point, there was a case that went all the way up to the Supreme Court about whether whether you whether the person who took the photo has the ability to to copyright"
+        }
+      ]
+    }
+  ]
+}

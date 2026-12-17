@@ -1,0 +1,5 @@
+demo/kb/kb.sqlite
+demo/kb/kb.tmp
+__pycache__/
+*.pyc
+.DS_Store

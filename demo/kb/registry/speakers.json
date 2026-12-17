@@ -1,0 +1,337 @@
+{
+  "conference": "genai-creativity-cycle-2023",
+  "generated_at": "2026-12-18T06:06:24+11:00",
+  "count": 30,
+  "speakers": [
+    {
+      "id": "s-abbey-potter",
+      "name": "Abbey Potter",
+      "role": "",
+      "organisation": "Library of Congress",
+      "bio": null,
+      "links": {},
+      "sessions": [
+        "2023-09-13_01_digital-transformation"
+      ]
+    },
+    {
+      "id": "s-allison-sherrick",
+      "name": "Allison Sherrick",
+      "role": "",
+      "organisation": "METRO",
+      "bio": null,
+      "links": {},
+      "sessions": [
+        "2023-09-13_07_diversity-and-cultural-identity"
+      ]
+    },
+    {
+      "id": "s-amanda-figueroa",
+      "name": "Amanda Figueroa",
+      "role": "",
+      "organisation": "Curationist",
+      "bio": null,
+      "links": {},
+      "sessions": [
+        "2023-09-13_01_digital-transformation"
+      ]
+    },
+    {
+      "id": "s-ami-bhatt",
+      "name": "Ami Bhatt",
+      "role": "",
+      "organisation": "McKinsey & Co",
+      "bio": null,
+      "links": {},
+      "sessions": [
+        "2023-09-13_03_fair-remuneration"
+      ]
+    },
+    {
+      "id": "s-aviya-skowron",
+      "name": "Aviya Skowron",
+      "role": "",
+      "organisation": "EleutherAI",
+      "bio": null,
+      "links": {},
+      "sessions": [
+        "2023-09-13_04_copyright-and-open-data"
+      ]
+    },
+    {
+      "id": "s-brigitte-v-zina",
+      "name": "Brigitte Vézina",
+      "role": "",
+      "organisation": "Creative Commons",
+      "bio": null,
+      "links": {},
+      "sessions": [
+        "2023-09-13_02_culture-as-public-good"
+      ]
+    },
+    {
+      "id": "s-carla-gannis",
+      "name": "Carla Gannis",
+      "role": "",
+      "organisation": "NYU",
+      "bio": null,
+      "links": {},
+      "sessions": [
+        "2023-09-13_03_fair-remuneration"
+      ]
+    },
+    {
+      "id": "s-dave-hansen",
+      "name": "Dave Hansen",
+      "role": "",
+      "organisation": "Authors Alliance",
+      "bio": null,
+      "links": {},
+      "sessions": [
+        "2023-09-13_04_copyright-and-open-data"
+      ]
+    },
+    {
+      "id": "s-eryk-salvaggio",
+      "name": "Eryk Salvaggio",
+      "role": "",
+      "organisation": "Siegel Family Endowment",
+      "bio": null,
+      "links": {},
+      "sessions": [
+        "2023-09-13_04_copyright-and-open-data"
+      ]
+    },
+    {
+      "id": "s-garvita-kapur",
+      "name": "Garvita Kapur",
+      "role": "",
+      "organisation": "The New York Public Library",
+      "bio": null,
+      "links": {},
+      "sessions": [
+        "2023-09-13_01_digital-transformation"
+      ]
+    },
+    {
+      "id": "s-heather-timm",
+      "name": "Heather Timm",
+      "role": "Artist",
+      "organisation": "",
+      "bio": null,
+      "links": {},
+      "sessions": [
+        "2023-09-13_06_users-as-creators"
+      ]
+    },
+    {
+      "id": "s-jennie-rose-halperin",
+      "name": "Jennie Rose Halperin",
+      "role": "",
+      "organisation": "Library Futures",
+      "bio": null,
+      "links": {},
+      "sessions": [
+        "2023-09-13_06_users-as-creators"
+      ]
+    },
+    {
+      "id": "s-jocelyn-miyara",
+      "name": "Jocelyn Miyara",
+      "role": "",
+      "organisation": "Creative Commons",
+      "bio": null,
+      "links": {},
+      "sessions": [
+        "2023-09-13_07_diversity-and-cultural-identity"
+      ]
+    },
+    {
+      "id": "s-justin-haan",
+      "name": "Justin Haan",
+      "role": "",
+      "organisation": "Morrison Foerster",
+      "bio": null,
+      "links": {},
+      "sessions": [
+        "2023-09-13_03_fair-remuneration"
+      ]
+    },
+    {
+      "id": "s-karen-darricades",
+      "name": "karen darricades",
+      "role": "",
+      "organisation": "CC Canada",
+      "bio": null,
+      "links": {},
+      "sessions": [
+        "2023-09-13_03_fair-remuneration"
+      ]
+    },
+    {
+      "id": "s-kayvan-ghaffari",
+      "name": "Kayvan Ghaffari",
+      "role": "",
+      "organisation": "MakersPlace",
+      "bio": null,
+      "links": {},
+      "sessions": [
+        "2023-09-13_06_users-as-creators"
+      ]
+    },
+    {
+      "id": "s-kengchakaj",
+      "name": "Kengchakaj",
+      "role": "",
+      "organisation": "elekhlekha artist collective",
+      "bio": null,
+      "links": {},
+      "sessions": [
+        "2023-09-13_07_diversity-and-cultural-identity"
+      ]
+    },
+    {
+      "id": "s-marta-belcher",
+      "name": "Marta Belcher",
+      "role": "",
+      "organisation": "Filecoin Foundation",
+      "bio": null,
+      "links": {},
+      "sessions": [
+        "2023-09-13_04_copyright-and-open-data"
+      ]
+    },
+    {
+      "id": "s-matthew-allen",
+      "name": "Matthew Allen",
+      "role": "",
+      "organisation": "BRIC Arts",
+      "bio": null,
+      "links": {},
+      "sessions": [
+        "2023-09-13_07_diversity-and-cultural-identity"
+      ]
+    },
+    {
+      "id": "s-max-sills",
+      "name": "Max Sills",
+      "role": "",
+      "organisation": "Midjourney",
+      "bio": null,
+      "links": {},
+      "sessions": [
+        "2023-09-13_05_creativity-and-collaboration"
+      ]
+    },
+    {
+      "id": "s-mike-kemezis",
+      "name": "Mike Kemezis",
+      "role": "",
+      "organisation": "Connecticut Humanities",
+      "bio": null,
+      "links": {},
+      "sessions": [
+        "2023-09-13_01_digital-transformation"
+      ]
+    },
+    {
+      "id": "s-nicholas-garcia",
+      "name": "Nicholas Garcia",
+      "role": "",
+      "organisation": "Public Knowledge",
+      "bio": null,
+      "links": {},
+      "sessions": [
+        "2023-09-13_02_culture-as-public-good"
+      ]
+    },
+    {
+      "id": "s-nitcha-tothong",
+      "name": "Nitcha Tothong",
+      "role": "",
+      "organisation": "elekhlekha artist collective",
+      "bio": null,
+      "links": {},
+      "sessions": [
+        "2023-09-13_05_creativity-and-collaboration"
+      ]
+    },
+    {
+      "id": "s-rebekah-tweed",
+      "name": "Rebekah Tweed",
+      "role": "",
+      "organisation": "All Tech Is Human",
+      "bio": null,
+      "links": {},
+      "sessions": [
+        "2023-09-13_04_copyright-and-open-data"
+      ]
+    },
+    {
+      "id": "s-sarvesh-mahajan",
+      "name": "Sarvesh Mahajan",
+      "role": "",
+      "organisation": "Crowell & Moring",
+      "bio": null,
+      "links": {},
+      "sessions": [
+        "2023-09-13_05_creativity-and-collaboration"
+      ]
+    },
+    {
+      "id": "s-sasha-stiles",
+      "name": "Sasha Stiles",
+      "role": "Artist",
+      "organisation": "",
+      "bio": null,
+      "links": {},
+      "sessions": [
+        "2023-09-13_05_creativity-and-collaboration"
+      ]
+    },
+    {
+      "id": "s-scott-sholder",
+      "name": "Scott Sholder",
+      "role": "",
+      "organisation": "CDAS",
+      "bio": null,
+      "links": {},
+      "sessions": [
+        "2023-09-13_06_users-as-creators"
+      ]
+    },
+    {
+      "id": "s-stacey-lantagne",
+      "name": "Stacey Lantagne",
+      "role": "",
+      "organisation": "Western New England University",
+      "bio": null,
+      "links": {},
+      "sessions": [
+        "2023-09-13_02_culture-as-public-good"
+      ]
+    },
+    {
+      "id": "s-wade-wallerstein",
+      "name": "Wade Wallerstein",
+      "role": "",
+      "organisation": "Grey Area",
+      "bio": null,
+      "links": {},
+      "sessions": [
+        "2023-09-13_03_fair-remuneration"
+      ]
+    },
+    {
+      "id": "s-yacine-jernite",
+      "name": "Yacine Jernite",
+      "role": "",
+      "organisation": "Hugging Face",
+      "bio": null,
+      "links": {},
+      "sessions": [
+        "2023-09-13_02_culture-as-public-good"
+      ]
+    }
+  ]
+}

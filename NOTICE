@@ -1,0 +1,30 @@
+talks-to-knowledge
+Copyright (c) 2026 Tatiana Apostolova
+
+Code in scripts/ is licensed under the MIT License (LICENSE).
+Documentation, schema, prompts and templates are licensed under the
+Creative Commons Attribution 4.0 International licence (LICENSES/CC-BY-4.0.txt).
+
+THIRD-PARTY MATERIAL
+
+This repository contains transcripts that are not ours, in demo/raw/ and,
+converted to another format with the text unchanged, in demo/sources/talks/:
+
+  Seven episodes of Engelberg Center Live!, a podcast of the Engelberg Center
+  on Innovation Law & Policy at NYU Law: the panels of the Generative AI & the
+  Creativity Cycle Symposium (co-hosted by Creative Commons and the Engelberg
+  Center, recorded 13 September 2023), published 25 September to 3 October 2023.
+  Podcast: https://eclive.engelberg.center/
+  Licence: Creative Commons Attribution 4.0 International (CC BY 4.0),
+  https://creativecommons.org/licenses/by/4.0/
+  The citation, episode link and checksum for each transcript are in
+  demo/raw/README.md and demo/raw/sources.json.
+
+The files in demo/summaries/ and demo/kb/ are adaptations of those transcripts
+(summaries and extracted knowledge items written by an AI model). They are
+licensed under CC BY 4.0 and each file names its source, its licence and how it
+was changed. They are not endorsed by the speakers, the Engelberg Center or
+Creative Commons.
+
+Machine-generated transcripts may contain errors. Check quotes against the
+original audio before relying on exact wording.

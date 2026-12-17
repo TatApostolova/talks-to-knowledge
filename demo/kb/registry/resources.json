@@ -1,0 +1,22 @@
+{
+  "conference": "genai-creativity-cycle-2023",
+  "generated_at": "2026-12-18T06:06:24+11:00",
+  "count": 1,
+  "by_kind": {
+    "site": 1
+  },
+  "note": "Harvested by regex from transcripts, slide descriptions, abstracts and speaker profiles. Not fetched. Kinds placeholder/noise/joke/conference are noise. Machine transcripts and AI slide descriptions can misread URLs.",
+  "resources": [
+    {
+      "url": "ipl.org",
+      "kind": "site",
+      "session": "2023-09-13_01_digital-transformation",
+      "origin": "speech",
+      "first_ts": "00:08:51",
+      "occurrences": 1,
+      "speaker_id": null,
+      "context": "It's sort of hard to introduce New York Public Library institution. The mission of the library is to inspire lifelong learning, advanced knowledge and communities. There is a committed commitment to s",
+      "in_summary": true
+    }
+  ]
+}

@@ -1,0 +1,414 @@
+{
+  "schema_version": 1,
+  "corpus": {
+    "id": "genai-creativity-cycle-2023",
+    "name": "Generative AI & the Creativity Cycle Symposium (2023)",
+    "time_label": "elapsed",
+    "material_note": "Publisher's machine-generated transcripts with speaker labels; no slides. Timestamps are elapsed time from the start of each recording.",
+    "boilerplate_regex": null,
+    "own_domains": [
+      "engelberg.center",
+      "nyuengelberg.org"
+    ]
+  },
+  "speakers": [
+    {
+      "id": "s-abbey-potter",
+      "name": "Abbey Potter",
+      "role": "",
+      "organisation": "Library of Congress",
+      "links": {}
+    },
+    {
+      "id": "s-allison-sherrick",
+      "name": "Allison Sherrick",
+      "role": "",
+      "organisation": "METRO",
+      "links": {}
+    },
+    {
+      "id": "s-amanda-figueroa",
+      "name": "Amanda Figueroa",
+      "role": "",
+      "organisation": "Curationist",
+      "links": {}
+    },
+    {
+      "id": "s-ami-bhatt",
+      "name": "Ami Bhatt",
+      "role": "",
+      "organisation": "McKinsey & Co",
+      "links": {}
+    },
+    {
+      "id": "s-aviya-skowron",
+      "name": "Aviya Skowron",
+      "role": "",
+      "organisation": "EleutherAI",
+      "links": {}
+    },
+    {
+      "id": "s-brigitte-v-zina",
+      "name": "Brigitte Vézina",
+      "role": "",
+      "organisation": "Creative Commons",
+      "links": {}
+    },
+    {
+      "id": "s-carla-gannis",
+      "name": "Carla Gannis",
+      "role": "",
+      "organisation": "NYU",
+      "links": {}
+    },
+    {
+      "id": "s-dave-hansen",
+      "name": "Dave Hansen",
+      "role": "",
+      "organisation": "Authors Alliance",
+      "links": {}
+    },
+    {
+      "id": "s-eryk-salvaggio",
+      "name": "Eryk Salvaggio",
+      "role": "",
+      "organisation": "Siegel Family Endowment",
+      "links": {}
+    },
+    {
+      "id": "s-garvita-kapur",
+      "name": "Garvita Kapur",
+      "role": "",
+      "organisation": "The New York Public Library",
+      "links": {}
+    },
+    {
+      "id": "s-heather-timm",
+      "name": "Heather Timm",
+      "role": "Artist",
+      "organisation": "",
+      "links": {}
+    },
+    {
+      "id": "s-jennie-rose-halperin",
+      "name": "Jennie Rose Halperin",
+      "role": "",
+      "organisation": "Library Futures",
+      "links": {}
+    },
+    {
+      "id": "s-jocelyn-miyara",
+      "name": "Jocelyn Miyara",
+      "role": "",
+      "organisation": "Creative Commons",
+      "links": {}
+    },
+    {
+      "id": "s-justin-haan",
+      "name": "Justin Haan",
+      "role": "",
+      "organisation": "Morrison Foerster",
+      "links": {}
+    },
+    {
+      "id": "s-karen-darricades",
+      "name": "karen darricades",
+      "role": "",
+      "organisation": "CC Canada",
+      "links": {}
+    },
+    {
+      "id": "s-kayvan-ghaffari",
+      "name": "Kayvan Ghaffari",
+      "role": "",
+      "organisation": "MakersPlace",
+      "links": {}
+    },
+    {
+      "id": "s-kengchakaj",
+      "name": "Kengchakaj",
+      "role": "",
+      "organisation": "elekhlekha artist collective",
+      "links": {}
+    },
+    {
+      "id": "s-marta-belcher",
+      "name": "Marta Belcher",
+      "role": "",
+      "organisation": "Filecoin Foundation",
+      "links": {}
+    },
+    {
+      "id": "s-matthew-allen",
+      "name": "Matthew Allen",
+      "role": "",
+      "organisation": "BRIC Arts",
+      "links": {}
+    },
+    {
+      "id": "s-max-sills",
+      "name": "Max Sills",
+      "role": "",
+      "organisation": "Midjourney",
+      "links": {}
+    },
+    {
+      "id": "s-mike-kemezis",
+      "name": "Mike Kemezis",
+      "role": "",
+      "organisation": "Connecticut Humanities",
+      "links": {}
+    },
+    {
+      "id": "s-nicholas-garcia",
+      "name": "Nicholas Garcia",
+      "role": "",
+      "organisation": "Public Knowledge",
+      "links": {}
+    },
+    {
+      "id": "s-nitcha-tothong",
+      "name": "Nitcha Tothong",
+      "role": "",
+      "organisation": "elekhlekha artist collective",
+      "links": {}
+    },
+    {
+      "id": "s-rebekah-tweed",
+      "name": "Rebekah Tweed",
+      "role": "",
+      "organisation": "All Tech Is Human",
+      "links": {}
+    },
+    {
+      "id": "s-sarvesh-mahajan",
+      "name": "Sarvesh Mahajan",
+      "role": "",
+      "organisation": "Crowell & Moring",
+      "links": {}
+    },
+    {
+      "id": "s-sasha-stiles",
+      "name": "Sasha Stiles",
+      "role": "Artist",
+      "organisation": "",
+      "links": {}
+    },
+    {
+      "id": "s-scott-sholder",
+      "name": "Scott Sholder",
+      "role": "",
+      "organisation": "CDAS",
+      "links": {}
+    },
+    {
+      "id": "s-stacey-lantagne",
+      "name": "Stacey Lantagne",
+      "role": "",
+      "organisation": "Western New England University",
+      "links": {}
+    },
+    {
+      "id": "s-wade-wallerstein",
+      "name": "Wade Wallerstein",
+      "role": "",
+      "organisation": "Grey Area",
+      "links": {}
+    },
+    {
+      "id": "s-yacine-jernite",
+      "name": "Yacine Jernite",
+      "role": "",
+      "organisation": "Hugging Face",
+      "links": {}
+    }
+  ],
+  "sessions": [
+    {
+      "key": "2023-09-13_01_digital-transformation",
+      "title": "GenAI & the Creativity Cycle: Can AI propel cultural heritage institutions through their digital transformation?",
+      "type": "panel",
+      "track": null,
+      "date": "2023-09-13",
+      "start": "00:00:00",
+      "end": "00:45:09",
+      "speaker_ids": [
+        "s-mike-kemezis",
+        "s-garvita-kapur",
+        "s-abbey-potter",
+        "s-amanda-figueroa"
+      ],
+      "moderator_id": "s-mike-kemezis",
+      "listed_not_speaking": [
+        "Mike Trizna"
+      ],
+      "speaker_note": "Mike Trizna is listed in the episode notes but does not speak in the transcript; the moderator says only three panelists are present.",
+      "abstract": "",
+      "material_file": "sources/talks/2023-09-13_01_digital-transformation.md",
+      "material_source": "publisher transcript (machine-generated)",
+      "summary_file": "summaries/2023-09-13_01_digital-transformation.md",
+      "source_url": "https://eclive.engelberg.center/episodes/genai-the-creativity-cycle-can-ai-propel-cultural-heritage-institutions-through-their-digital-transformation-A_nY0X_C",
+      "licence": "CC BY 4.0 International",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Engelberg Center Live!, *GenAI & the Creativity Cycle: Can AI propel cultural heritage institutions through their digital transformation?* (Sept. 25, 2023), https://eclive.engelberg.center/episodes/genai-the-creativity-cycle-can-ai-propel-cultural-heritage-institutions-through-their-digital-transformation-A_nY0X_C"
+    },
+    {
+      "key": "2023-09-13_02_culture-as-public-good",
+      "title": "GenAI & the Creativity Cycle: Can AI help everyone enjoy culture as a global public good?",
+      "type": "panel",
+      "track": null,
+      "date": "2023-09-13",
+      "start": "00:00:00",
+      "end": "00:45:57",
+      "speaker_ids": [
+        "s-brigitte-v-zina",
+        "s-yacine-jernite",
+        "s-stacey-lantagne",
+        "s-nicholas-garcia"
+      ],
+      "moderator_id": "s-brigitte-v-zina",
+      "listed_not_speaking": [],
+      "speaker_note": null,
+      "abstract": "",
+      "material_file": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+      "material_source": "publisher transcript (machine-generated)",
+      "summary_file": "summaries/2023-09-13_02_culture-as-public-good.md",
+      "source_url": "https://eclive.engelberg.center/episodes/genai-the-creativity-cycle-can-ai-help-everyone-enjoy-culture-as-a-global-public-good-LAWN38h6",
+      "licence": "CC BY 4.0 International",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Engelberg Center Live!, *GenAI & the Creativity Cycle: Can AI help everyone enjoy culture as a global public good?* (Sept. 26, 2023), https://eclive.engelberg.center/episodes/genai-the-creativity-cycle-can-ai-help-everyone-enjoy-culture-as-a-global-public-good-LAWN38h6"
+    },
+    {
+      "key": "2023-09-13_03_fair-remuneration",
+      "title": "GenAI & the Creativity Cycle: Fair remuneration of creators — Can AI be an answer?",
+      "type": "panel",
+      "track": null,
+      "date": "2023-09-13",
+      "start": "00:00:00",
+      "end": "00:52:33",
+      "speaker_ids": [
+        "s-ami-bhatt",
+        "s-justin-haan",
+        "s-wade-wallerstein",
+        "s-karen-darricades",
+        "s-carla-gannis"
+      ],
+      "moderator_id": "s-ami-bhatt",
+      "listed_not_speaking": [],
+      "speaker_note": "karen darricades speaks in the transcript but is missing from the publisher's Markdown header; their turns appear inline as 'karen darricades <time>' rather than as bold speaker labels.",
+      "abstract": "",
+      "material_file": "sources/talks/2023-09-13_03_fair-remuneration.md",
+      "material_source": "publisher transcript (machine-generated)",
+      "summary_file": "summaries/2023-09-13_03_fair-remuneration.md",
+      "source_url": "https://eclive.engelberg.center/episodes/genai-the-creativity-cycle-fair-remuneration-of-creators-can-ai-be-an-answer-e0jNr8dU",
+      "licence": "CC BY 4.0 International",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Engelberg Center Live!, *GenAI & the Creativity Cycle: Fair remuneration of creators — Can AI be an answer?* (Sept. 27, 2023), https://eclive.engelberg.center/episodes/genai-the-creativity-cycle-fair-remuneration-of-creators-can-ai-be-an-answer-e0jNr8dU"
+    },
+    {
+      "key": "2023-09-13_04_copyright-and-open-data",
+      "title": "GenAI & the Creativity Cycle: Copyright and open sharing of heritage collections and data: bounty or bane for creativity in the age of AI?",
+      "type": "panel",
+      "track": null,
+      "date": "2023-09-13",
+      "start": "00:00:00",
+      "end": "00:43:18",
+      "speaker_ids": [
+        "s-marta-belcher",
+        "s-aviya-skowron",
+        "s-dave-hansen",
+        "s-rebekah-tweed",
+        "s-eryk-salvaggio"
+      ],
+      "moderator_id": "s-marta-belcher",
+      "listed_not_speaking": [],
+      "speaker_note": null,
+      "abstract": "",
+      "material_file": "sources/talks/2023-09-13_04_copyright-and-open-data.md",
+      "material_source": "publisher transcript (machine-generated)",
+      "summary_file": "summaries/2023-09-13_04_copyright-and-open-data.md",
+      "source_url": "https://eclive.engelberg.center/episodes/genai-the-creativity-cycle-copyright-and-open-sharing-of-heritage-collections-and-data-bounty-or-bane-for-creativity-in-the-age-of-ai-IX7F5DpJ",
+      "licence": "CC BY 4.0 International",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Engelberg Center Live!, *GenAI & the Creativity Cycle: Copyright and open sharing of heritage collections and data: bounty or bane for creativity in the age of AI?* (Sept. 28, 2023), https://eclive.engelberg.center/episodes/genai-the-creativity-cycle-copyright-and-open-sharing-of-heritage-collections-and-data-bounty-or-bane-for-creativity-in-the-age-of-ai-IX7F5DpJ"
+    },
+    {
+      "key": "2023-09-13_05_creativity-and-collaboration",
+      "title": "GenAI & the Creativity Cycle: Creativity, machines, and the heritage commons — What collaboration opportunities are there?",
+      "type": "panel",
+      "track": null,
+      "date": "2023-09-13",
+      "start": "00:00:00",
+      "end": "00:41:53",
+      "speaker_ids": [
+        "s-nitcha-tothong",
+        "s-sasha-stiles",
+        "s-max-sills",
+        "s-sarvesh-mahajan"
+      ],
+      "moderator_id": "s-nitcha-tothong",
+      "listed_not_speaking": [],
+      "speaker_note": null,
+      "abstract": "",
+      "material_file": "sources/talks/2023-09-13_05_creativity-and-collaboration.md",
+      "material_source": "publisher transcript (machine-generated)",
+      "summary_file": "summaries/2023-09-13_05_creativity-and-collaboration.md",
+      "source_url": "https://eclive.engelberg.center/episodes/genai-the-creativity-cycle-creativity-machines-and-the-heritage-commons-what-collaboration-opportunities-are-there-91LsyNOe",
+      "licence": "CC BY 4.0 International",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Engelberg Center Live!, *GenAI & the Creativity Cycle: Creativity, machines, and the heritage commons — What collaboration opportunities are there?* (Oct. 2, 2023), https://eclive.engelberg.center/episodes/genai-the-creativity-cycle-creativity-machines-and-the-heritage-commons-what-collaboration-opportunities-are-there-91LsyNOe"
+    },
+    {
+      "key": "2023-09-13_06_users-as-creators",
+      "title": "GenAI & the Creativity Cycle: Users are creators — Is AI blurring the lines of creativity in the copyright framework?",
+      "type": "panel",
+      "track": null,
+      "date": "2023-09-13",
+      "start": "00:00:00",
+      "end": "00:48:39",
+      "speaker_ids": [
+        "s-scott-sholder",
+        "s-kayvan-ghaffari",
+        "s-jennie-rose-halperin",
+        "s-heather-timm"
+      ],
+      "moderator_id": "s-scott-sholder",
+      "listed_not_speaking": [],
+      "speaker_note": null,
+      "abstract": "",
+      "material_file": "sources/talks/2023-09-13_06_users-as-creators.md",
+      "material_source": "publisher transcript (machine-generated)",
+      "summary_file": "summaries/2023-09-13_06_users-as-creators.md",
+      "source_url": "https://eclive.engelberg.center/episodes/genai-the-creativity-cycle-users-are-creators-is-ai-blurring-the-lines-of-creativity-in-the-copyright-framework-Q7dsC1ws",
+      "licence": "CC BY 4.0 International",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Engelberg Center Live!, *GenAI & the Creativity Cycle: Users are creators — Is AI blurring the lines of creativity in the copyright framework?* (Oct. 3, 2023), https://eclive.engelberg.center/episodes/genai-the-creativity-cycle-users-are-creators-is-ai-blurring-the-lines-of-creativity-in-the-copyright-framework-Q7dsC1ws"
+    },
+    {
+      "key": "2023-09-13_07_diversity-and-cultural-identity",
+      "title": "GenAI & the Creativity Cycle: Diversity, inclusivity, sustainability, and cultural identity — What role for AI?",
+      "type": "panel",
+      "track": null,
+      "date": "2023-09-13",
+      "start": "00:00:00",
+      "end": "00:42:50",
+      "speaker_ids": [
+        "s-matthew-allen",
+        "s-allison-sherrick",
+        "s-kengchakaj",
+        "s-jocelyn-miyara"
+      ],
+      "moderator_id": "s-matthew-allen",
+      "listed_not_speaking": [],
+      "speaker_note": null,
+      "abstract": "",
+      "material_file": "sources/talks/2023-09-13_07_diversity-and-cultural-identity.md",
+      "material_source": "publisher transcript (machine-generated)",
+      "summary_file": "summaries/2023-09-13_07_diversity-and-cultural-identity.md",
+      "source_url": "https://eclive.engelberg.center/episodes/genai-the-creativity-cycle-diversity-inclusivity-sustainability-and-cultural-identity-what-role-for-ai-A6B1brCt",
+      "licence": "CC BY 4.0 International",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Engelberg Center Live!, *GenAI & the Creativity Cycle: Diversity, inclusivity, sustainability, and cultural identity — What role for AI?* (Sept. 29, 2023), https://eclive.engelberg.center/episodes/genai-the-creativity-cycle-diversity-inclusivity-sustainability-and-cultural-identity-what-role-for-ai-A6B1brCt"
+    }
+  ]
+}

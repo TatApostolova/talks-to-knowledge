@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "sessions": {
+    "2023-09-13_01_digital-transformation": {
+      "status": "validated",
+      "mode": "transcript",
+      "summary_sha": "06dbaf8679fec73c",
+      "material_sha": "bb5244c66b83c873",
+      "validated_at": "2026-12-18T06:06:25+11:00",
+      "errors": 0,
+      "warnings": 0,
+      "items": 89,
+      "tool_recall": "10/10",
+      "number_recall": "10/10",
+      "stale": false
+    },
+    "2023-09-13_02_culture-as-public-good": {
+      "status": "validated",
+      "mode": "transcript",
+      "summary_sha": "37d6bf0c43490586",
+      "material_sha": "82440e30beed7aee",
+      "validated_at": "2026-12-18T06:06:25+11:00",
+      "errors": 0,
+      "warnings": 0,
+      "items": 81,
+      "tool_recall": "11/11",
+      "number_recall": "5/5",
+      "stale": false
+    },
+    "2023-09-13_03_fair-remuneration": {
+      "status": "validated",
+      "mode": "transcript",
+      "summary_sha": "81c605fff90b6c15",
+      "material_sha": "bbe1b889efb42e36",
+      "validated_at": "2026-12-18T06:06:25+11:00",
+      "errors": 0,
+      "warnings": 0,
+      "items": 102,
+      "tool_recall": "17/17",
+      "number_recall": "5/5",
+      "stale": false
+    },
+    "2023-09-13_04_copyright-and-open-data": {
+      "status": "validated",
+      "mode": "transcript",
+      "summary_sha": "ff3bdff64fa3a64c",
+      "material_sha": "debaece5e093fe21",
+      "validated_at": "2026-12-18T06:06:25+11:00",
+      "errors": 0,
+      "warnings": 0,
+      "items": 80,
+      "tool_recall": "7/7",
+      "number_recall": "5/5",
+      "stale": false
+    },
+    "2023-09-13_05_creativity-and-collaboration": {
+      "status": "validated",
+      "mode": "transcript",
+      "summary_sha": "4d01ba1f6144ff4c",
+      "material_sha": "1766f766ae8d22c9",
+      "validated_at": "2026-12-18T06:06:25+11:00",
+      "errors": 0,
+      "warnings": 0,
+      "items": 77,
+      "tool_recall": "9/9",
+      "number_recall": "5/5",
+      "stale": false
+    },
+    "2023-09-13_06_users-as-creators": {
+      "status": "validated",
+      "mode": "transcript",
+      "summary_sha": "05339e312d7ea396",
+      "material_sha": "b8185a260281d325",
+      "validated_at": "2026-12-18T06:06:25+11:00",
+      "errors": 0,
+      "warnings": 0,
+      "items": 89,
+      "tool_recall": "9/9",
+      "number_recall": "4/4",
+      "stale": false
+    },
+    "2023-09-13_07_diversity-and-cultural-identity": {
+      "status": "validated",
+      "mode": "transcript",
+      "summary_sha": "d1b74e5b4a55f29d",
+      "material_sha": "9aa2a8d74bcb7424",
+      "validated_at": "2026-12-18T06:06:25+11:00",
+      "errors": 0,
+      "warnings": 0,
+      "items": 84,
+      "tool_recall": "9/9",
+      "number_recall": "2/2",
+      "stale": false
+    }
+  }
+}

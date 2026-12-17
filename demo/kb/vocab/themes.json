@@ -1,0 +1,125 @@
+{
+  "note": "Topic guide for the demo: groups of canonical concepts (kb/vocab/concepts.json). Briefs and exports are made on demand.",
+  "themes": [
+    {
+      "id": "creators-consent-credit-pay",
+      "name": "Consent, credit and pay for creators",
+      "description": "How creators could consent to, be credited for and be paid for AI use of their work; labour and power behind it.",
+      "concepts": [
+        "consent",
+        "opt-out",
+        "creator-compensation",
+        "creator-livelihoods",
+        "creator-control",
+        "attribution",
+        "creative-labour",
+        "power-imbalance",
+        "universal-basic-income",
+        "contracts",
+        "terms-of-service"
+      ]
+    },
+    {
+      "id": "copyright-and-authorship",
+      "name": "Copyright and authorship",
+      "description": "Training inputs, outputs, copyrightability and who counts as an author.",
+      "concepts": [
+        "copyrightability",
+        "fair-use",
+        "copyright-infringement",
+        "copyright-scope",
+        "authorship",
+        "legal-precedent",
+        "us-copyright-law",
+        "memorization",
+        "indemnification"
+      ]
+    },
+    {
+      "id": "heritage-institutions-and-ai",
+      "name": "Cultural heritage institutions using AI",
+      "description": "Libraries, archives and museums adopting AI: metadata, search, procurement, cost.",
+      "concepts": [
+        "metadata-enrichment",
+        "findability",
+        "digitisation",
+        "digital-preservation",
+        "procurement",
+        "vendor-lock-in",
+        "ai-adoption",
+        "ai-cost",
+        "small-institutions",
+        "evaluation",
+        "human-in-the-loop",
+        "problem-framing",
+        "mission-alignment"
+      ]
+    },
+    {
+      "id": "cultural-identity-and-representation",
+      "name": "Cultural identity, bias and representation",
+      "description": "Whose culture is in the data, bias, homogenisation, Indigenous data sovereignty and languages.",
+      "concepts": [
+        "representation",
+        "bias",
+        "cultural-homogenisation",
+        "indigenous-data-sovereignty",
+        "cultural-appropriation",
+        "multilingual-ai",
+        "language-preservation",
+        "reparative-description",
+        "stakeholder-engagement"
+      ]
+    },
+    {
+      "id": "commons-openness-and-public-ai",
+      "name": "Commons, openness and public AI",
+      "description": "Open licensing, the commons, access to culture and public AI infrastructure.",
+      "concepts": [
+        "commons",
+        "open-licensing",
+        "open-access",
+        "access-to-culture",
+        "public-ai",
+        "digital-divide",
+        "open-internet",
+        "market-concentration",
+        "public-funding",
+        "web-scraping"
+      ]
+    },
+    {
+      "id": "artists-practice-with-ai",
+      "name": "Artists' practice with AI",
+      "description": "How artists actually make work with AI tools and how that work is received.",
+      "concepts": [
+        "ai-art",
+        "creative-process",
+        "human-ai-collaboration",
+        "prompting",
+        "image-generation",
+        "large-language-models",
+        "remix-culture",
+        "digital-immortality",
+        "nft"
+      ]
+    },
+    {
+      "id": "governance-literacy-and-trust",
+      "name": "Governance, literacy and trust",
+      "description": "Regulation, norms, transparency, AI literacy and misinformation.",
+      "concepts": [
+        "ai-governance",
+        "regulatory-lag",
+        "norms",
+        "transparency",
+        "ai-literacy",
+        "ai-discourse",
+        "disinformation",
+        "ai-content-detection",
+        "responsible-ai",
+        "trust"
+      ]
+    }
+  ]
+}

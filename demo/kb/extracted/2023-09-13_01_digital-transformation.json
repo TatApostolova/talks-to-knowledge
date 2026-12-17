@@ -1,0 +1,4016 @@
+{
+  "schema_version": 1,
+  "conference": "genai-creativity-cycle-2023",
+  "session": "2023-09-13_01_digital-transformation",
+  "extracted_at": "2026-12-17T15:00:00+11:00",
+  "extracted_by": "claude-opus-5-5",
+  "sources": [
+    {
+      "path": "summaries/2023-09-13_01_digital-transformation.md",
+      "sha256": "06dbaf8679fec73c"
+    },
+    {
+      "path": "sources/talks/2023-09-13_01_digital-transformation.md",
+      "sha256": "bb5244c66b83c873"
+    }
+  ],
+  "coverage_notes": "Full ~45-minute panel transcript (publisher machine transcript, no slides, heavy garbling). Three panellists plus moderator; Mike Trizna is listed in the episode notes but does not speak. Names corrected from corpus.json in statements: 'gar Vita before'/'Vita' -> Garvita Kapur, 'Abby Porter'/'Fabien Potter' -> Abbey Potter, 'Amanda Figaro'/'creationist'/'curation is' -> Amanda Figueroa, Curationist; 'kinetic humanities' -> Connecticut Humanities; 'Mark records' -> MARC records; 'Chad GBT' -> ChatGPT. Unconfirmed readings left as transcribed and flagged in details: 'National Digital Information Session' (NDIIPP?), 'badji' (FADGI?), 'lion dataset' (LAION?), 'ipl.org', NYPL's student ebook platform name, 'the manual mentioned'. The 00:36:05 answer has no speaker label; attributed to Mike Kemezis by content (attribution inferred, confidence medium). The 00:34:21 line holds a fragmentary Potter/Kemezis exchange via inline labels. Two audience questioners (00:34:46, 00:41:07) are unnamed; their items use attribution 'audience'. The MARC subject-term figure (25%) is ambiguous in the transcript and recorded with a conflict note. Moderator remarks with substance use attribution 'mc'. No AI model was named for the LC or HTR work (model_specificity not_stated).",
+  "source_attribution": {
+    "citation": "Engelberg Center Live!, *GenAI & the Creativity Cycle: Can AI propel cultural heritage institutions through their digital transformation?* (Sept. 25, 2023), https://eclive.engelberg.center/episodes/genai-the-creativity-cycle-can-ai-propel-cultural-heritage-institutions-through-their-digital-transformation-A_nY0X_C",
+    "source_url": "https://eclive.engelberg.center/episodes/genai-the-creativity-cycle-can-ai-propel-cultural-heritage-institutions-through-their-digital-transformation-A_nY0X_C",
+    "licence": "CC BY 4.0 International",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Knowledge items extracted from the transcript by claude-opus-5-5 on 2026-12-17: statements paraphrase, evidence quotes are verbatim. Not endorsed by the speakers or the publisher."
+  },
+  "items": [
+    {
+      "id": "2023-09-13_01_digital-transformation#cc-consultation-on-sharing-in-age-of-ai",
+      "type": "resource",
+      "title": "Creative Commons consultation on sharing knowledge and culture in the public interest in the age of generative AI",
+      "statement": "The 'Generative AI and the Creativity Cycle' symposium, hosted by Creative Commons at the Engelberg Center (NYU Law) on 13 September 2023, was part of Creative Commons' broader consultation with the cultural heritage, creative and tech communities on how to support sharing knowledge and culture thoughtfully and in the public interest in the age of generative AI. Video recordings of all panels are on Creative Commons' YouTube channel under CC BY.",
+      "details": "Announcer's introduction to the episode; organiser content kept because it frames the panel's purpose.",
+      "concepts": [
+        "open-culture",
+        "public-interest",
+        "community-consultation"
+      ],
+      "tags": [
+        "cultural-heritage",
+        "generative-ai",
+        "organisations"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "other",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "not_applicable",
+      "model_specificity": "not_applicable",
+      "speaker": "Announcer (Engelberg Center Live!)",
+      "url_source": "not_captured",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:00:00",
+          "kind": "speech",
+          "quote": "This symposium is part of Creative Commons broader consultation with the cultural heritage, creative and tech communities to support sharing knowledge and culture thoughtfully and in the public interest"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:00:00",
+          "kind": "speech",
+          "quote": "You can find the video recordings for all panels on Creative Commons YouTube channel licensed via CC BY"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#how-ai-helps-fulfil-mission",
+      "type": "open_question",
+      "title": "How can AI help a cultural heritage institution fulfil its mission, and what is the elevator pitch?",
+      "statement": "The moderator asked how AI can help cultural heritage institutions, from the Library of Congress and NYPL down to a local historical society, art museum or community group, fulfil their mission, and what the elevator pitch should be when someone asks how it would help them. He said he gets this question all the time and that, although everyone can see AI is powerful, articulating its value is hard.",
+      "concepts": [
+        "mission-alignment",
+        "ai-adoption",
+        "value-proposition"
+      ],
+      "tags": [
+        "cultural-heritage",
+        "generative-ai",
+        "museums",
+        "libraries"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Mike Kemezis (Connecticut Humanities)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:15:56",
+          "kind": "speech",
+          "quote": "how can this help institutions fulfill their mission?"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:15:56",
+          "kind": "speech",
+          "quote": "what's the elevator pitch?"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:15:56",
+          "kind": "speech",
+          "quote": "I get this question all the time"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#curationist-search-aggregator",
+      "type": "tool",
+      "title": "Curationist: a search aggregator over museums' open access APIs (14 partners, 4.4 million art records)",
+      "statement": "Curationist is at heart a search aggregator: its dev team pulled together the open access APIs of large museum institutions around the world, so that a single search on the platform returns digitised open access art images from 14 institutional partners, which have supplied 4.4 million art records. Amanda Figueroa said it works, and most records have more than one image attached.",
+      "details": "Transcript spells the name 'creationist' / 'curation is'; the platform address is transcribed 'creationists.org'. A non-profit platform describing itself, treated as vendor_claim per the schema. The 12-years figure comes from the moderator's introduction (00:00:51); the rest from Figueroa.",
+      "concepts": [
+        "search-aggregation",
+        "open-access",
+        "api-integration",
+        "metadata-aggregation"
+      ],
+      "tags": [
+        "cultural-heritage",
+        "museums",
+        "open-access",
+        "platforms"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "numbers": [
+        {
+          "value": "14",
+          "measures": "institutional partners supplying Curationist",
+          "metric_type": "claimed"
+        },
+        {
+          "value": "4.4 million",
+          "measures": "art records in Curationist's database",
+          "metric_type": "claimed"
+        },
+        {
+          "value": "12 years",
+          "measures": "Amanda Figueroa's experience in arts and culture (moderator's introduction)",
+          "metric_type": "claimed"
+        }
+      ],
+      "maturity": "production",
+      "evidence_type": "vendor_claim",
+      "model_specificity": "not_applicable",
+      "speaker": "Amanda Figueroa (Curationist)",
+      "url_source": "not_captured",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:02:10",
+          "kind": "speech",
+          "quote": "curation is is at heart a search aggregator"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:02:10",
+          "kind": "speech",
+          "quote": "pulling together all of the Open Access API's from large museum institutions around the world"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:02:10",
+          "kind": "speech",
+          "quote": "search results from 14 of our institutional partners which have sourced us with 4.4 million art records in our database"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:00:51",
+          "kind": "speech",
+          "quote": "curation is where she brings 12 years of experience in arts and culture"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#siloed-museum-collections",
+      "type": "problem",
+      "title": "Digitised museum collections are siloed: users must search each institution separately",
+      "statement": "Digitised collections at institutions such as the Met or the Reykjavik museum are siloed to that organisation, so someone looking for something has to search the Reykjavik museum, then the British Museum, then the Metropolitan Museum and so on. Curationist was built to remove this by aggregating their open access APIs.",
+      "concepts": [
+        "data-silos",
+        "findability",
+        "search-aggregation"
+      ],
+      "tags": [
+        "cultural-heritage",
+        "museums",
+        "open-access"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Amanda Figueroa (Curationist)",
+      "links": [
+        {
+          "rel": "addresses",
+          "to": "2023-09-13_01_digital-transformation#curationist-search-aggregator",
+          "note": "Curationist is the solution to this problem"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:02:10",
+          "kind": "speech",
+          "quote": "all of the digitized collections in places like the Met or the Reykjavik museum are siloed to that organization"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:02:10",
+          "kind": "speech",
+          "quote": "you have to search, the Reykjavik Museum, and then you have to search at the British Museum"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#aggregation-enables-metadata-contribution",
+      "type": "practice",
+      "title": "Aggregating collections creates an opportunity not just to normalise metadata but to contribute new metadata",
+      "statement": "When an aggregator makes many institutions' systems talk to each other, it can go beyond normalising their metadata and contribute metadata of its own. At Curationist, metadata and digital archivists research individual works, creators or sets of works to augment the digital metadata records, making them more findable and therefore more accessible.",
+      "concepts": [
+        "metadata-enrichment",
+        "metadata-normalisation",
+        "findability",
+        "data-aggregation"
+      ],
+      "tags": [
+        "cultural-heritage",
+        "museums",
+        "metadata"
+      ],
+      "stance": "recommended",
+      "framing": "generalised",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "production",
+      "evidence_type": "production_experience",
+      "model_specificity": "not_applicable",
+      "speaker": "Amanda Figueroa (Curationist)",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_01_digital-transformation#curationist-search-aggregator"
+        }
+      ],
+      "benefit": "More findable and therefore more accessible records.",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:02:10",
+          "kind": "speech",
+          "quote": "we actually have an opportunity not simply to normalize metadata"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:02:10",
+          "kind": "speech",
+          "quote": "we actually have an opportunity to contribute metadata. And to do research on individual works individual creators or sets of works to augment these digital metadata records"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:02:10",
+          "kind": "speech",
+          "quote": "make them more findable and therefore more accessible"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#fellows-and-art-writers-programme",
+      "type": "practice",
+      "title": "Bring outside subject experts (fellows, art writers, critics) in to enrich collection records",
+      "statement": "Curationist runs programmes for fellows and for art writers or critics to come in and share their subject matter expertise, adding to the work its own metadata and digital archivists do on individual works and collections.",
+      "concepts": [
+        "metadata-enrichment",
+        "subject-matter-experts",
+        "community-contribution"
+      ],
+      "tags": [
+        "cultural-heritage",
+        "museums",
+        "metadata"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "production",
+      "evidence_type": "production_experience",
+      "model_specificity": "not_applicable",
+      "speaker": "Amanda Figueroa (Curationist)",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_01_digital-transformation#aggregation-enables-metadata-contribution"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:02:10",
+          "kind": "speech",
+          "quote": "we also run programs for fellows and for art right it art writers or critics more broadly, to come in share their subject matter expertise"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#decolonial-metadata-knowledge-parity",
+      "type": "concept",
+      "title": "Metadata enrichment as decolonial work for knowledge parity with holding institutions",
+      "statement": "Amanda Figueroa described Curationist's metadata research as deeply vital decolonial work on knowledge parity: at its best it elevates Indigenous knowledge to a position of parity with the institutions that hold Indigenous objects whose provenance is under question.",
+      "concepts": [
+        "knowledge-parity",
+        "decolonial-practice",
+        "indigenous-knowledge",
+        "provenance",
+        "metadata-enrichment"
+      ],
+      "tags": [
+        "cultural-heritage",
+        "museums",
+        "indigenous-data"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Amanda Figueroa (Curationist)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_01_digital-transformation#aggregation-enables-metadata-contribution"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:02:10",
+          "kind": "speech",
+          "quote": "deeply vital decolonial work that intervenes on issues of knowledge parity"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:02:10",
+          "kind": "speech",
+          "quote": "elevate indigenous knowledge to a position of parity with the institutions that holds indigenous objects, provenance under question"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#metadata-work-exceeds-human-capacity",
+      "type": "problem",
+      "title": "Item-level metadata work on millions of records exceeds what any number of archivists could do",
+      "statement": "With 4.4 million object records, most with more than one image, Amanda Figueroa said even all the digital archivists in the world could not do the vital research work on every individual record. Even the Smithsonian, which holds some of these works, lacks the resources to do all that individual work.",
+      "concepts": [
+        "metadata-backlog",
+        "scale",
+        "staff-capacity",
+        "metadata-enrichment"
+      ],
+      "tags": [
+        "cultural-heritage",
+        "museums",
+        "metadata"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "numbers": [
+        {
+          "value": "4.4 million",
+          "measures": "object records in Curationist's database, most with more than one image",
+          "metric_type": "claimed"
+        }
+      ],
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Amanda Figueroa (Curationist)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:02:10",
+          "kind": "speech",
+          "quote": "Most, if not all of those records have more than one image attached to them"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:02:10",
+          "kind": "speech",
+          "quote": "there is no way we could have all the digital archivists in the world"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:02:10",
+          "kind": "speech",
+          "quote": "we still would not be able to do the vital work on every single individual record"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:02:10",
+          "kind": "speech",
+          "quote": "these works are held in places like the Smithsonian, and they don't even have the resources to do all of that individual work"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#support-small-museums-open-access",
+      "type": "claim",
+      "title": "Aggregators can support open access for small museums that lack resources for an API, hosting or staff",
+      "statement": "Curationist wants to keep supporting open access digitisation and licensing for smaller museums that don't have the resources to create an API, manage their own web hosting, or the staff capacity even to consider this, let alone launch it.",
+      "concepts": [
+        "open-access",
+        "digitisation",
+        "small-institutions",
+        "resource-constraints"
+      ],
+      "tags": [
+        "cultural-heritage",
+        "museums",
+        "open-access"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "idea",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Amanda Figueroa (Curationist)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:02:10",
+          "kind": "speech",
+          "quote": "continue supporting open access, digitization, and licensing for even smaller museums who don't have the same resources to create an API, manage their own web hosting"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#natural-language-search-related-terms",
+      "type": "pattern",
+      "title": "Natural language search that links related but non-overlapping metadata terms",
+      "statement": "Curationist is considering AI to speed up metadata review, first and foremost through natural language search that builds links between metadata terms that are related but not necessarily overlapping, so it delivers the results people are seeking even if they don't type the right terms in the search box.",
+      "details": "Described as under consideration; no system or model was named.",
+      "concepts": [
+        "natural-language-search",
+        "semantic-search",
+        "metadata-linking",
+        "findability",
+        "nlp"
+      ],
+      "tags": [
+        "cultural-heritage",
+        "museums",
+        "search"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "idea",
+      "evidence_type": "opinion",
+      "model_specificity": "not_stated",
+      "speaker": "Amanda Figueroa (Curationist)",
+      "benefit": "Finds relevant records whose metadata doesn't use the searcher's exact words.",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:02:10",
+          "kind": "speech",
+          "quote": "how can we use artificial intelligence to help speed up this process of metadata review"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:02:10",
+          "kind": "speech",
+          "quote": "natural language search, which would help us build links between metadata terms that are related, but not necessarily overlapping"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:02:10",
+          "kind": "speech",
+          "quote": "deliver results that people are seeking, even if they don't have the right terms in the search box"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#curationist-search-gap-example",
+      "type": "example",
+      "title": "Keyword search example: 'indigenous cultural heritage from Canada' only returns records tagged with those words",
+      "statement": "Amanda Figueroa's example: typing 'indigenous cultural heritage from Canada' into Curationist returns items tagged indigenous, cultural heritage and Canada, but should also return relevant items that lack some of those exact terms. Natural language search is meant to close that gap.",
+      "details": "The second half of the example is garbled in the transcript ('what you really shouldn't be receiving our things that are simply tagged anyway'); the statement follows its evident intent.",
+      "concepts": [
+        "keyword-search",
+        "natural-language-search",
+        "findability"
+      ],
+      "tags": [
+        "cultural-heritage",
+        "museums",
+        "search"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "medium",
+      "maturity": "not_applicable",
+      "evidence_type": "anecdote",
+      "model_specificity": "not_applicable",
+      "speaker": "Amanda Figueroa (Curationist)",
+      "links": [
+        {
+          "rel": "example_of",
+          "to": "2023-09-13_01_digital-transformation#natural-language-search-related-terms"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:02:10",
+          "kind": "speech",
+          "quote": "if you come and you type into creationist indigenous cultural heritage from Canada, you'll get things that are tagged indigenous culture, heritage, Canada"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#bias-risks-in-ai-for-heritage",
+      "type": "limitation",
+      "title": "AI systems can carry bad-actor use, racial and colonialist bias and white supremacy into heritage search",
+      "statement": "Amanda Figueroa said any natural language processing Curationist implements must consider major sticking points: bad actors, racial bias, colonialist bias and white supremacy more broadly infiltrating AI systems.",
+      "details": "She said these were points 'Bridgette mentioned earlier' in the symposium (an earlier speaker; not identified further in the transcript).",
+      "concepts": [
+        "algorithmic-bias",
+        "colonial-bias",
+        "misuse"
+      ],
+      "tags": [
+        "cultural-heritage",
+        "ai-ethics"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Amanda Figueroa (Curationist)",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_01_digital-transformation#natural-language-search-related-terms"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:02:10",
+          "kind": "speech",
+          "quote": "bad actors of use racial bias. colonialist bias, white supremacy more broadly, that infiltrate AI systems"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#expert-review-loop-for-shifting-terminology",
+      "type": "pattern",
+      "title": "Build expert human review into AI metadata systems because cultural terminology shifts quickly",
+      "statement": "Even setting bias aside, terminology in a domain like cultural heritage shifts, changes and is uncovered quickly, so an AI system that works with it needs a built-in review process. For Curationist's natural language processing, that means metadata and digital archivists continue to check that the system uses the most accurate, relevant and culturally sensitive terms.",
+      "concepts": [
+        "human-in-the-loop",
+        "expert-review",
+        "evolving-terminology",
+        "cultural-sensitivity",
+        "metadata-quality"
+      ],
+      "tags": [
+        "cultural-heritage",
+        "museums",
+        "ai-governance"
+      ],
+      "stance": "recommended",
+      "framing": "generalised",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "idea",
+      "evidence_type": "opinion",
+      "model_specificity": "model_agnostic",
+      "speaker": "Amanda Figueroa (Curationist)",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_01_digital-transformation#natural-language-search-related-terms"
+        },
+        {
+          "rel": "addresses",
+          "to": "2023-09-13_01_digital-transformation#bias-risks-in-ai-for-heritage"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:02:10",
+          "kind": "speech",
+          "quote": "it's also an issue of how quickly cultural heritage terms shift change and are uncovered"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:02:10",
+          "kind": "speech",
+          "quote": "build into whatever system for natural language processing that we implement a review process where our metadata and digital archivists, experts can continue to make sure that we're using the most accurate, the most relevant and the most culturally sensitive terms"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#ai-may-change-labour-not-relieve-it",
+      "type": "open_question",
+      "title": "Does adding AI plus expert review relieve staff labour, or just change the kind of work they do?",
+      "statement": "Amanda Figueroa asked whether an AI system with built-in archivist review actually improves the process, or just changes the type of work asked of the team: does it relieve their labour in a thoughtful way, or just ask them to learn a different task? She said she is not sure yet but hopes to find out.",
+      "concepts": [
+        "human-in-the-loop",
+        "labour-impact",
+        "workflow-change",
+        "automation"
+      ],
+      "tags": [
+        "cultural-heritage",
+        "future-of-work"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Amanda Figueroa (Curationist)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_01_digital-transformation#expert-review-loop-for-shifting-terminology"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:02:10",
+          "kind": "speech",
+          "quote": "is that actually improving our process? Or is that just changing the type of work that we asked those teams to do?"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:02:10",
+          "kind": "speech",
+          "quote": "Or is it just asking them to learn a different task? I'm not sure yet, but I hope to find out."
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#indigenous-data-sovereignty-priority",
+      "type": "concept",
+      "title": "Indigenous data sovereignty as a design priority for a technology platform",
+      "statement": "Amanda Figueroa said Curationist considers AI questions both technologically and from the perspective of prioritising Indigenous data sovereignty; its mission is more specifically compassionate, ethically minded sovereignty for Indigenous knowledge within access.",
+      "concepts": [
+        "indigenous-data-sovereignty",
+        "mission-alignment",
+        "data-governance"
+      ],
+      "tags": [
+        "cultural-heritage",
+        "indigenous-data",
+        "ai-ethics"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Amanda Figueroa (Curationist)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:02:10",
+          "kind": "speech",
+          "quote": "from a perspective of prioritizing indigenous data sovereignty"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:23:46",
+          "kind": "speech",
+          "quote": "we also more specifically, why compassionate, ethically minded sovereignty for indigenous knowledge in that access"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#access-mission-so-ai-is-good-undercooked",
+      "type": "anti_pattern",
+      "title": "'Our mission is access, so AI is good' is an undercooked argument",
+      "statement": "Amanda Figueroa warned against reasoning that because a mission is access, and AI makes things more searchable and findable, AI must be good. She called that idea undercooked: Curationist's mission is access, but more specifically access with sovereignty for Indigenous knowledge, so it has had to go very slowly in judging whether AI fits.",
+      "concepts": [
+        "mission-alignment",
+        "access",
+        "technology-solutionism"
+      ],
+      "tags": [
+        "cultural-heritage",
+        "ai-strategy"
+      ],
+      "stance": "rejected",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Amanda Figueroa (Curationist)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_01_digital-transformation#indigenous-data-sovereignty-priority"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:23:46",
+          "kind": "speech",
+          "quote": "more searchable, more findable equals more access"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:23:46",
+          "kind": "speech",
+          "quote": "just saying your, your mission is access so AI is good is so under undercooked"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:23:46",
+          "kind": "speech",
+          "quote": "we've really had to go very slowly with AI in terms of Thinking about does it fit our mission"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#not-everything-is-for-everyone",
+      "type": "claim",
+      "title": "Untracked AI's 'all access, anyone can download' logic contradicts Indigenous thinking: not everything is for everyone",
+      "statement": "Amanda Figueroa said the rampant, all-access, full-distribution, anyone-can-download-at-any-time idea that untracked AI would apply to Curationist's collection is in direct contradiction to much Indigenous best thinking about their cultural heritage. 'Not everything is for everyone.'",
+      "concepts": [
+        "indigenous-data-sovereignty",
+        "access-control",
+        "open-access-limits"
+      ],
+      "tags": [
+        "cultural-heritage",
+        "indigenous-data",
+        "ai-ethics"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Amanda Figueroa (Curationist)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_01_digital-transformation#indigenous-data-sovereignty-priority"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:23:46",
+          "kind": "speech",
+          "quote": "AI untracked would give our collection certainly is in direct contradiction to a lot of indigenous best thinking around their cultural heritage. Not everything is for everyone."
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#ai-embeds-infinite-access-scale-growth",
+      "type": "claim",
+      "title": "AI as a model embeds infinite access, infinite scale and infinite growth, which can be antithetical to a care-based mission",
+      "statement": "Amanda Figueroa argued that built into AI as a model is the idea of infinite access, infinite scale and infinite growth, echoing the ugly sides of capitalism: just as we try to accumulate wealth, we try to accumulate knowledge. In that sense AI can be deeply antithetical to Curationist's mission.",
+      "details": "'lated in AI' is likely a mishearing (e.g. 'embedded in AI' or 'baked into AI').",
+      "concepts": [
+        "ai-critique",
+        "scale",
+        "knowledge-accumulation",
+        "mission-alignment"
+      ],
+      "tags": [
+        "cultural-heritage",
+        "ai-ethics"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "medium",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Amanda Figueroa (Curationist)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:23:46",
+          "kind": "speech",
+          "quote": "lated in AI as a model is this idea of infinite access, infinite scale, infinite growth"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:23:46",
+          "kind": "speech",
+          "quote": "just as we tried to accumulate wealth, we also tried to accumulate knowledge"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:23:46",
+          "kind": "speech",
+          "quote": "AI can be deeply antithetical to our mission"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#two-frames-of-access",
+      "type": "concept",
+      "title": "Two frames of access: serving an audience that craves infinite access versus elevating source communities' own choices",
+      "statement": "Amanda Figueroa said deciding on AI requires knowing whom you serve: an audience that craves infinite access to, and infinite surveillance of, all human cultural heritage, or communities who have already thought through the use, value and dissemination of objects they created, whose perspective you simply elevate. She still counts the second as access, but a very different frame of access.",
+      "concepts": [
+        "access",
+        "audience-definition",
+        "indigenous-data-sovereignty",
+        "stakeholder-perspective"
+      ],
+      "tags": [
+        "cultural-heritage",
+        "indigenous-data",
+        "ai-ethics"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Amanda Figueroa (Curationist)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_01_digital-transformation#ai-embeds-infinite-access-scale-growth"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:23:46",
+          "kind": "speech",
+          "quote": "Are we trying to serve an audience that that just craves infinite access, and infinite surveillance on all human created cultural heritage?"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:23:46",
+          "kind": "speech",
+          "quote": "people who have already deeply thought through the use and value and dissemination of objects they've create"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:23:46",
+          "kind": "speech",
+          "quote": "it's a very different frame of access"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#ai-prompted-mission-reconsideration",
+      "type": "claim",
+      "title": "Considering AI adoption can force an organisation to re-examine its mission, a benefit in itself",
+      "statement": "Amanda Figueroa said considering AI has called Curationist to reconsider its mission in many ways, and that this has been the real advantage of the work so far.",
+      "concepts": [
+        "mission-alignment",
+        "organisational-reflection",
+        "ai-strategy"
+      ],
+      "tags": [
+        "cultural-heritage",
+        "ai-strategy"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "production_experience",
+      "model_specificity": "not_applicable",
+      "speaker": "Amanda Figueroa (Curationist)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:23:46",
+          "kind": "speech",
+          "quote": "considering AI has really called our organization to really reconsider our mission in many ways"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:23:46",
+          "kind": "speech",
+          "quote": "that I think, has been the real advantage of doing this work so far"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#loss-of-boolean-search-knowledge",
+      "type": "claim",
+      "title": "Natural language search may cost users Boolean search skills",
+      "statement": "In passing, Amanda Figueroa mentioned her own problems with the loss of Boolean search knowledge, in the context of AI making collections more searchable; she did not elaborate.",
+      "details": "A one-line aside; the reasons were not given.",
+      "concepts": [
+        "boolean-search",
+        "information-literacy",
+        "natural-language-search"
+      ],
+      "tags": [
+        "libraries",
+        "search"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "medium",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Amanda Figueroa (Curationist)",
+      "links": [
+        {
+          "rel": "contradicts",
+          "to": "2023-09-13_01_digital-transformation#natural-language-search-related-terms",
+          "note": "a cost of the approach she also proposes"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:23:46",
+          "kind": "speech",
+          "quote": "that doesn't even get into my problems with the loss of like Boolean search knowledge"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#nypl-digital-department",
+      "type": "example",
+      "title": "NYPL's digital department: website, digital preservation, catalogues and ebooks, about seven years old",
+      "statement": "Garvita Kapur said NYPL's digital department is fairly new, about seven years old. It runs the library's website, digital preservation, the research and branch catalogues (millions of records), and ebooks and audiobooks through the library's apps. The library's mission is to inspire lifelong learning, advance knowledge and strengthen communities, with humans at the centre.",
+      "details": "The website is transcribed 'ipl.org' (probably nypl.org; left uncorrected). The branch count is garbled.",
+      "concepts": [
+        "digital-services",
+        "library-catalogue",
+        "digital-preservation"
+      ],
+      "tags": [
+        "libraries",
+        "organisations"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "medium",
+      "numbers": [
+        {
+          "value": "about 7 years",
+          "measures": "age of NYPL's digital department",
+          "metric_type": "claimed"
+        },
+        {
+          "value": "millions",
+          "measures": "records in NYPL's research catalogue",
+          "metric_type": "claimed"
+        },
+        {
+          "value": "about four",
+          "measures": "branches (as transcribed; 'we haven't had about four branches' is garbled)",
+          "metric_type": "claimed",
+          "conflict": "likely a transcription error"
+        }
+      ],
+      "maturity": "production",
+      "evidence_type": "production_experience",
+      "model_specificity": "not_applicable",
+      "speaker": "Garvita Kapur (The New York Public Library)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:08:51",
+          "kind": "speech",
+          "quote": "it's a fairly new department. It's been around for about seven years"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:08:51",
+          "kind": "speech",
+          "quote": "catalog research catalog as millions of records in there"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:08:51",
+          "kind": "speech",
+          "quote": "The mission of the library is to inspire lifelong learning, advanced knowledge and communities"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#petabytes-digital-preservation-challenge",
+      "type": "problem",
+      "title": "Preserving petabytes of digital objects on hard drives and making them accessible needs huge amounts of metadata",
+      "statement": "NYPL holds petabytes of data on hard drives that it must preserve and make accessible; Garvita Kapur said this has been challenging given the amount of metadata needed to describe it.",
+      "concepts": [
+        "digital-preservation",
+        "metadata-backlog",
+        "scale"
+      ],
+      "tags": [
+        "libraries",
+        "digital-preservation"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "numbers": [
+        {
+          "value": "petabytes",
+          "measures": "NYPL digital objects stored on hard drives",
+          "metric_type": "claimed"
+        }
+      ],
+      "maturity": "not_applicable",
+      "evidence_type": "production_experience",
+      "model_specificity": "not_applicable",
+      "speaker": "Garvita Kapur (The New York Public Library)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:08:51",
+          "kind": "speech",
+          "quote": "petabytes of data sitting in hard drives that we have the challenges to preserve them and make them accessible"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:08:51",
+          "kind": "speech",
+          "quote": "given the amount of metadata data is going to need"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#nypl-student-ebook-platform",
+      "type": "tool",
+      "title": "NYPL platform giving any schoolchild free books via their school login at their reading level",
+      "statement": "NYPL runs a platform that provides free books to students in schools: any child can log in with their school login and get access to library books at whatever reading level they are comfortable with.",
+      "details": "The platform's name is unrecoverable from the transcript ('EBV', 'ebooks').",
+      "concepts": [
+        "ebooks",
+        "digital-access",
+        "reading-level"
+      ],
+      "tags": [
+        "libraries",
+        "education"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "medium",
+      "maturity": "production",
+      "evidence_type": "production_experience",
+      "model_specificity": "not_applicable",
+      "speaker": "Garvita Kapur (The New York Public Library)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:08:51",
+          "kind": "speech",
+          "quote": "It provides free books to students in schools, where any child can log in with their school login"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:08:51",
+          "kind": "speech",
+          "quote": "And whatever reading level that they are comfortable with"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#ai-complement-not-replace-staff",
+      "type": "concept",
+      "title": "Use AI to complement people rather than eliminate them, because libraries are about human connection",
+      "statement": "Garvita Kapur said a big question is where people fit in with AI: many leaders look at AI as a way to eliminate humans, whereas NYPL wants AI to complement staff rather than replace them, because libraries are about human connection and community.",
+      "concepts": [
+        "human-centred-ai",
+        "augmentation-not-replacement",
+        "workforce"
+      ],
+      "tags": [
+        "libraries",
+        "ai-strategy",
+        "future-of-work"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "model_agnostic",
+      "speaker": "Garvita Kapur (The New York Public Library)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:08:51",
+          "kind": "speech",
+          "quote": "where do people fit in with AI?"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:08:51",
+          "kind": "speech",
+          "quote": "a lot of leaders are looking at AI today is to find ways of eliminating humans using AI instead"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:08:51",
+          "kind": "speech",
+          "quote": "You want AI to complement or stop them rather than replace them?"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:08:51",
+          "kind": "speech",
+          "quote": "libraries, it's all about human connection, it's about community"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#staff-facing-and-patron-facing-ai-uses",
+      "type": "concept",
+      "title": "Candidate AI uses split into staff-facing (QA, procurement, productivity) and patron-facing (website gap analysis)",
+      "statement": "Garvita Kapur listed possible AI uses at NYPL in two groups. For staff: quality assurance in software, helping procurement with contracts and general productivity. For patrons: analysing how they use the website to find gaps and provide better support and services based on their needs.",
+      "details": "'patients' is a mishearing of 'patrons'.",
+      "concepts": [
+        "ai-use-cases",
+        "staff-productivity",
+        "user-research",
+        "software-qa"
+      ],
+      "tags": [
+        "libraries",
+        "ai-strategy"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "idea",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Garvita Kapur (The New York Public Library)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:20:13",
+          "kind": "speech",
+          "quote": "we could use it for staff or use it for patients"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:20:13",
+          "kind": "speech",
+          "quote": "we could use it for quality assurance. In software, we could use it for, you know, helping procurement with their contracts"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:20:13",
+          "kind": "speech",
+          "quote": "looking at patrons, you know how patrons use the website and see the gaps"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#staff-facing-ai-first-lower-risk",
+      "type": "practice",
+      "title": "Start AI adoption with staff-facing uses, a captive audience, before public-facing ones",
+      "statement": "Pilot AI internally first: Garvita Kapur said public-facing uses seem a little risky right now, while it feels safer to start with staff, a captive audience the library can work with to learn and improve before public-facing services.",
+      "details": "'stuff' is a mishearing of 'staff', 'scenes' probably of 'services'.",
+      "concepts": [
+        "risk-management",
+        "internal-pilot",
+        "phased-rollout",
+        "ai-adoption"
+      ],
+      "tags": [
+        "libraries",
+        "ai-strategy"
+      ],
+      "stance": "recommended",
+      "framing": "generalised",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "medium",
+      "maturity": "not_stated",
+      "evidence_type": "opinion",
+      "model_specificity": "model_agnostic",
+      "speaker": "Garvita Kapur (The New York Public Library)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_01_digital-transformation#staff-facing-and-patron-facing-ai-uses"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:20:13",
+          "kind": "speech",
+          "quote": "It seems a little risky, right? Now it feels a little bit safer to do that with stuff"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:20:13",
+          "kind": "speech",
+          "quote": "we have a control group of captive audience who we can work with fine to learn and improve public facing scenes"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:20:13",
+          "kind": "speech",
+          "quote": "So there's a bit more risky right now"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#ai-for-accessibility-multilingual-transcription",
+      "type": "claim",
+      "title": "AI opportunity for libraries: accessibility, multilingual support and transcription of vast collections",
+      "statement": "Garvita Kapur said there is an opportunity to use AI for accessibility, multilingual support and transcriptions of NYPL's vast collections.",
+      "concepts": [
+        "accessibility",
+        "multilingual-support",
+        "transcription",
+        "ai-use-cases"
+      ],
+      "tags": [
+        "libraries",
+        "accessibility"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "idea",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Garvita Kapur (The New York Public Library)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:20:13",
+          "kind": "speech",
+          "quote": "there's an opportunity here to use AI for accessibility, providing multilingual support transcriptions of our vast collections"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#nypl-ai-working-group",
+      "type": "practice",
+      "title": "Create a cross-organisation AI working group to review options and make recommendations",
+      "statement": "NYPL could not pursue every possible AI use, so it created an AI working group whose role is to look at the options and make recommendations, with attention to using AI in an ethical, responsible way that aligns with the organisation's mission and values.",
+      "concepts": [
+        "ai-governance",
+        "working-group",
+        "responsible-ai",
+        "mission-alignment"
+      ],
+      "tags": [
+        "libraries",
+        "ai-strategy",
+        "ai-governance"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_stated",
+      "evidence_type": "production_experience",
+      "model_specificity": "model_agnostic",
+      "speaker": "Garvita Kapur (The New York Public Library)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:20:13",
+          "kind": "speech",
+          "quote": "we have created an AI working group, the role of that working group is to look at all of these things and make recommendations"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:20:13",
+          "kind": "speech",
+          "quote": "I think it's important that we pay attention to how AI has given us an ethical, responsible way as an organization that aligns with our mission and values"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#shared-ai-literacy-first",
+      "type": "practice",
+      "title": "First build shared AI literacy so staff from different backgrounds speak the same language",
+      "statement": "The first thing NYPL's AI working group is doing is learning about AI, an 'AI 101', so that staff who come from branches, research and technology are on the same page about what AI is and speak the same language when they talk about it.",
+      "concepts": [
+        "ai-literacy",
+        "shared-vocabulary",
+        "change-management",
+        "ai-adoption"
+      ],
+      "tags": [
+        "libraries",
+        "ai-strategy",
+        "training"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_stated",
+      "evidence_type": "production_experience",
+      "model_specificity": "model_agnostic",
+      "speaker": "Garvita Kapur (The New York Public Library)",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_01_digital-transformation#nypl-ai-working-group"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:20:13",
+          "kind": "speech",
+          "quote": "the very first thing that we are doing in that working group is to learn about AI, make sure we are all on the same page about what AI is"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:20:13",
+          "kind": "speech",
+          "quote": "How do we all speak the same language when we talk about AI?"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:20:13",
+          "kind": "speech",
+          "quote": "get our AI one on one and speak the same language"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#ai-adoption-sequence-learn-investigate-educate-recommend",
+      "type": "pattern",
+      "title": "AI adoption sequence: shared literacy, try one staff-facing and one public-facing tool, educate, recommend, implement",
+      "statement": "NYPL's working group follows a sequence: get everyone to a shared understanding of AI; investigate which staff-facing tool and which public-facing tool to try; educate the rest of the library and stakeholders; make recommendations; then build up by implementing AI.",
+      "details": "'south facing' is a mishearing of 'staff facing'.",
+      "concepts": [
+        "ai-adoption",
+        "change-management",
+        "phased-rollout",
+        "stakeholder-education"
+      ],
+      "tags": [
+        "libraries",
+        "ai-strategy"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_stated",
+      "evidence_type": "production_experience",
+      "model_specificity": "model_agnostic",
+      "speaker": "Garvita Kapur (The New York Public Library)",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_01_digital-transformation#nypl-ai-working-group"
+        },
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_01_digital-transformation#shared-ai-literacy-first"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:20:13",
+          "kind": "speech",
+          "quote": "then do some investigation in terms of, you know, what is the south facing tool we should try? What's the public facing tool that we should try, and then educate the rest of the library or stakeholders, and then make recommendations"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:20:13",
+          "kind": "speech",
+          "quote": "and then build up by implementing AI"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#ai-buzzword-bandwagon",
+      "type": "problem",
+      "title": "Since ChatGPT, everyone wants on the AI bandwagon and non-AI things get labelled AI",
+      "statement": "Garvita Kapur said that with the fast adoption of ChatGPT, AI has become something everybody wants to get on the bandwagon for, and things that are not even AI get called AI because it is the new buzzword.",
+      "details": "'Chad GBT' is a mishearing of ChatGPT. ChatGPT is named as the driver of the hype, not evaluated as a model.",
+      "concepts": [
+        "ai-hype",
+        "buzzwords",
+        "technology-solutionism"
+      ],
+      "tags": [
+        "generative-ai",
+        "ai-strategy"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "model_family_specific",
+      "models": [
+        "ChatGPT"
+      ],
+      "speaker": "Garvita Kapur (The New York Public Library)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:20:13",
+          "kind": "speech",
+          "quote": "with the fast adoption of Chad GBT is sort of become this thing. Everybody wants to get on the bandwagon. Things which are not even AI called AI, just because it's the new buzzword"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#is-this-really-an-ai-problem",
+      "type": "practice",
+      "title": "Ask whether a problem needs AI or is a regular digital problem (don't buy a Ferrari to fetch milk)",
+      "statement": "Before using AI, ask whether the problem actually needs an AI solution or is a regular digital problem that doesn't. Garvita Kapur's analogy: if you need milk from the corner store, you don't need to buy a Ferrari; you can just walk. In Q&A she repeated that NYPL checks whether a problem can be solved another way that 'doesn't need to be AI'.",
+      "concepts": [
+        "problem-fit",
+        "technology-selection",
+        "ai-hype",
+        "simplest-solution"
+      ],
+      "tags": [
+        "ai-strategy",
+        "libraries"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_stated",
+      "evidence_type": "opinion",
+      "model_specificity": "model_agnostic",
+      "speaker": "Garvita Kapur (The New York Public Library)",
+      "links": [
+        {
+          "rel": "addresses",
+          "to": "2023-09-13_01_digital-transformation#ai-buzzword-bandwagon"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:20:13",
+          "kind": "speech",
+          "quote": "Is this a problem that we need to solve with AI? Or is this a regular digital problem? That doesn't mean an AI solution?"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:20:13",
+          "kind": "speech",
+          "quote": "if you had to go pick up milk from your corner store, do you need to buy a Ferrari to go there? Or can you just walk there?"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:36:49",
+          "kind": "speech",
+          "quote": "Or can this be solved with with a different horse doesn't need to be AI"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#ai-cost-and-staff-upskilling",
+      "type": "limitation",
+      "title": "AI is not cheap for cultural heritage institutions, and staff upskilling must be funded too",
+      "statement": "Garvita Kapur said that besides bias and racism inherent in algorithms, institutions must consider the cost of AI: there are many opportunities but it is not cheap, and cost is always a concern for cultural heritage institutions. It is also important to invest in upskilling staff so they have the skills to interact with, build or prompt AI.",
+      "concepts": [
+        "ai-cost",
+        "upskilling",
+        "algorithmic-bias",
+        "resource-constraints"
+      ],
+      "tags": [
+        "cultural-heritage",
+        "libraries",
+        "ai-strategy",
+        "training"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Garvita Kapur (The New York Public Library)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:27:50",
+          "kind": "speech",
+          "quote": "besides the basic bias and racism inherent in the algorithms"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:27:50",
+          "kind": "speech",
+          "quote": "it's important to think about that the cost of AI, there are so many opportunities, but it's not cheap"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:27:50",
+          "kind": "speech",
+          "quote": "it's important to invest in the upskilling of staff, making sure they have the right skill set to interact with AI or to build AI or prompt AI"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#generative-ai-walled-gardens-lock-in",
+      "type": "limitation",
+      "title": "Generative AI products create walled gardens: lock-in and little data interoperability between tools",
+      "statement": "Garvita Kapur said one challenge of generative AI is the walled gardens it creates: once locked into one, it is very hard to move to a different product, and there is little data interoperability between these tools.",
+      "concepts": [
+        "vendor-lock-in",
+        "walled-gardens",
+        "data-interoperability",
+        "portability"
+      ],
+      "tags": [
+        "generative-ai",
+        "procurement",
+        "ai-strategy"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "model_agnostic",
+      "speaker": "Garvita Kapur (The New York Public Library)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:27:50",
+          "kind": "speech",
+          "quote": "With generative AI, one of the challenges is the walled gardens it creates. Once you sort of locked into that walled garden, it's very hard to move to a different product. There's a lack of sort of data interoperability between these tools."
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#ai-shifts-power-structures",
+      "type": "claim",
+      "title": "Power structures will change depending on how AI evolves",
+      "statement": "Garvita Kapur added that power structures will change based on how things evolve with AI, following her point about walled gardens and lock-in.",
+      "concepts": [
+        "power-structures",
+        "market-concentration"
+      ],
+      "tags": [
+        "generative-ai",
+        "ai-policy"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "medium",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Garvita Kapur (The New York Public Library)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_01_digital-transformation#generative-ai-walled-gardens-lock-in"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:27:50",
+          "kind": "speech",
+          "quote": "there is that part of how just the power structures will change based on how how things evolve"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#ai-may-deepen-digital-divide",
+      "type": "limitation",
+      "title": "AI may deepen the digital divide",
+      "statement": "Garvita Kapur listed a possible deepening of the digital divide among AI risks for cultural heritage institutions, crediting someone who had mentioned it.",
+      "details": "She attributed the point to someone ('the manual mentioned'); the name is garbled.",
+      "concepts": [
+        "digital-divide",
+        "equity"
+      ],
+      "tags": [
+        "cultural-heritage",
+        "ai-ethics"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "medium",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Garvita Kapur (The New York Public Library)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:27:50",
+          "kind": "speech",
+          "quote": "there's like the deepening of the digital divide, that is possible"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#social-media-unforeseen-effects-analogy",
+      "type": "example",
+      "title": "Social media promised connection but ended up alienating people: AI may have unforeseen effects too",
+      "statement": "Garvita Kapur compared AI with social media, whose big promise was connecting people and bringing them together but which ended up alienating people rather than bringing them together. AI may bring effects we cannot foresee today, so institutions should take time to learn and educate themselves.",
+      "details": "Unsourced historical analogy, so opinion. Part of the sentence is garbled ('shopping and pulling', possibly 'shaming and polarising').",
+      "concepts": [
+        "unintended-consequences",
+        "historical-analogy",
+        "technology-adoption"
+      ],
+      "tags": [
+        "generative-ai",
+        "ai-ethics"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Garvita Kapur (The New York Public Library)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:27:50",
+          "kind": "speech",
+          "quote": "when social media was first introduced the promise of connecting and bringing together what was the big dream, but what it really ended up doing was alienating people"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:27:50",
+          "kind": "speech",
+          "quote": "what are the times that AI might bring that we can't foresee today"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#quantum-computing-next-wave",
+      "type": "prediction",
+      "title": "Generative AI is not the last wave: quantum computing will take AI to a new level",
+      "statement": "Garvita Kapur said the generative AI frenzy is not the first big technology and won't be the last; it is only a matter of time before quantum computing comes into play and takes AI to a whole new level.",
+      "concepts": [
+        "quantum-computing",
+        "technology-waves"
+      ],
+      "tags": [
+        "generative-ai",
+        "future-of-technology"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Garvita Kapur (The New York Public Library)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:27:50",
+          "kind": "speech",
+          "quote": "this generative AI, frenzy of AI, it's not the first big technology, it won't be the last"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:27:50",
+          "kind": "speech",
+          "quote": "it's only a matter of time before quantum computing comes into play and takes AI to a whole new levels"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#digital-mindset-lifelong-learning",
+      "type": "practice",
+      "title": "Institutions should keep a finger on the pulse of technology, advocate, and be lifelong learners of it",
+      "statement": "Garvita Kapur said cultural heritage institutions need a finger on the pulse of what is going on, to advocate for the right things, have these conversations, be responsible in their use of AI, and have a digital mindset as lifelong learners of technology and how it affects their work.",
+      "concepts": [
+        "digital-mindset",
+        "lifelong-learning",
+        "advocacy",
+        "responsible-ai"
+      ],
+      "tags": [
+        "cultural-heritage",
+        "ai-strategy"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_stated",
+      "evidence_type": "opinion",
+      "model_specificity": "model_agnostic",
+      "speaker": "Garvita Kapur (The New York Public Library)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_01_digital-transformation#quantum-computing-next-wave"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:27:50",
+          "kind": "speech",
+          "quote": "we have to have our pulse, our finger on the pulse of see what's going on, make sure we are advocating for the right things"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:27:50",
+          "kind": "speech",
+          "quote": "having a digital mindset, and being lifelong learners of technology, and see how that affects our work"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#vendor-ai-assessment-rubric",
+      "type": "practice",
+      "title": "Build a rubric to assess AI vendors against your values: real AI use, PII implications, data handling",
+      "statement": "NYPL's first step with vendors is a rubric to assess them: are they truly using AI, and if so, what does that imply for PII and for the library's data? The rubric should match the organisation's value system, draw a very clear line between what it is and isn't OK with, and ensure everyone in the library uses the same tools and speaks the same language.",
+      "details": "Described as being developed at the time of the panel.",
+      "concepts": [
+        "vendor-assessment",
+        "procurement",
+        "pii",
+        "data-governance",
+        "evaluation-rubric"
+      ],
+      "tags": [
+        "libraries",
+        "procurement",
+        "ai-governance"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "idea",
+      "evidence_type": "production_experience",
+      "model_specificity": "model_agnostic",
+      "speaker": "Garvita Kapur (The New York Public Library)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:36:49",
+          "kind": "speech",
+          "quote": "how do we even assess these vendors? Are they truly using AI? If they are? What are the implications for PII? What does that mean for our data?"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:36:49",
+          "kind": "speech",
+          "quote": "the very first thing they're trying to do is to come up with a rubric to just assess vendors"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:36:49",
+          "kind": "speech",
+          "quote": "being clear how the rubric kind of matches our value system and what we are okay with what you're not okay with, and drawing that very clear line"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#nypl-open-source-ai-future",
+      "type": "claim",
+      "title": "NYPL does a lot of open source work and would consider creating or open-sourcing LLM tools in future",
+      "statement": "Asked whether large institutions should create LLMs or provide them as open source, Garvita Kapur said NYPL does a lot of open source work, so that is something it would do in future, but it first needs to decide which problem to tackle.",
+      "concepts": [
+        "open-source",
+        "large-language-models",
+        "shared-infrastructure"
+      ],
+      "tags": [
+        "libraries",
+        "open-source"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "idea",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Garvita Kapur (The New York Public Library)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_01_digital-transformation#audience-role-of-large-institutions"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:36:49",
+          "kind": "speech",
+          "quote": "into terms of creating LLM or providing them as open source. That's something we end up with a lot of open source work. So that's definitely something we would do in the future"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#pick-problem-then-define-success-metrics",
+      "type": "practice",
+      "title": "Pick the most important problem first, then define success metrics and test whether results are accurate enough",
+      "statement": "Before building, Garvita Kapur said NYPL asks what the first and most important problem to address is, then defines metrics of success and measures whether results are accurate enough, or whether the problem can be solved another way.",
+      "concepts": [
+        "problem-definition",
+        "success-metrics",
+        "evaluation",
+        "ai-adoption"
+      ],
+      "tags": [
+        "libraries",
+        "ai-strategy"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_stated",
+      "evidence_type": "opinion",
+      "model_specificity": "model_agnostic",
+      "speaker": "Garvita Kapur (The New York Public Library)",
+      "links": [
+        {
+          "rel": "agrees_with",
+          "to": "2023-09-13_01_digital-transformation#start-from-values-and-problem-statement"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:36:49",
+          "kind": "speech",
+          "quote": "what is the problem that we address? What's the most important thing for us to do? And then sort of find the metrics of success? Is this accurate enough?"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#build-means-support-for-life",
+      "type": "trade_off",
+      "title": "Whatever you build you must support for its whole life, so go slowly and be risk-averse",
+      "statement": "Garvita Kapur said NYPL is taking AI slowly and is risk-averse because once you build something you have to support it for the rest of its life, which is costly in money and resources; the trade-off is speed of adoption against long-term maintenance burden.",
+      "details": "The 'trade-off' framing is the extractor's; the speaker gave the maintenance burden as the reason for going slowly.",
+      "concepts": [
+        "maintenance-cost",
+        "total-cost-of-ownership",
+        "risk-aversion",
+        "build-vs-buy"
+      ],
+      "tags": [
+        "libraries",
+        "ai-strategy"
+      ],
+      "stance": "cautioned",
+      "framing": "generalised",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "model_agnostic",
+      "speaker": "Garvita Kapur (The New York Public Library)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:36:49",
+          "kind": "speech",
+          "quote": "we are taking a little bit slow, we just look at risk averse in that sense"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:36:49",
+          "kind": "speech",
+          "quote": "once you build the thing, you can kind of help support it for the rest of its life. And that that can be costly"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#lc-labs-in-ocio",
+      "type": "example",
+      "title": "LC Labs: an experimentation team inside the Library of Congress's Office of the Chief Information Officer",
+      "statement": "Abbey Potter works in LC Labs within the Office of the Chief Information Officer (OCIO), which serves all Library of Congress units (including the Copyright Office, Congressional Research Service, Law Library and the national library for the blind and print disabled) and experiments with new technologies to see how they could help the library fulfil its mission and serve its very diverse users.",
+      "concepts": [
+        "innovation-lab",
+        "experimentation",
+        "organisational-structure"
+      ],
+      "tags": [
+        "libraries",
+        "organisations"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "numbers": [
+        {
+          "value": "nine",
+          "measures": "libraries inside the library part of the Library of Congress ('like nine different libraries')",
+          "metric_type": "claimed"
+        }
+      ],
+      "maturity": "production",
+      "evidence_type": "production_experience",
+      "model_specificity": "not_applicable",
+      "speaker": "Abbey Potter (Library of Congress)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:11:54",
+          "kind": "speech",
+          "quote": "includes the Copyright Office, the Congressional Research Service, Law Library, National Library for the Blind and print disabled"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:11:54",
+          "kind": "speech",
+          "quote": "I work in the OCIO Office Office of the Chief Information Officer. So we serve all of those units"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:11:54",
+          "kind": "speech",
+          "quote": "this is where we experiment with different new technologies that are coming back around to see how they could help us fulfill our mission"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#carla-hayden-connect-all-americans",
+      "type": "resource",
+      "title": "Librarian of Congress Carla Hayden's vision to connect to all Americans, which makes digital the main route",
+      "statement": "Abbey Potter said Librarian of Congress Carla Hayden's vision is for the library to connect to all Americans; because the Library of Congress does not circulate its collection, digital is the way it is looking to do that.",
+      "concepts": [
+        "institutional-mission",
+        "digital-access"
+      ],
+      "tags": [
+        "libraries",
+        "people"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Abbey Potter (Library of Congress)",
+      "url_source": "not_captured",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:11:54",
+          "kind": "speech",
+          "quote": "My Librarian of Congress, Carla Hayden, she, her new vision for the library is to connect to all Americans"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:11:54",
+          "kind": "speech",
+          "quote": "we don't circulate our collection"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:11:54",
+          "kind": "speech",
+          "quote": "So digital is really the way that we're looking to do that"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#lc-exploring-ai-since-2018",
+      "type": "example",
+      "title": "Library of Congress has explored AI practically since 2018, starting from computational access to collections",
+      "statement": "Abbey Potter said LC has been exploring AI since 2018, very practically and before the current hype, starting from computational access to collections: it had put a lot of effort into digitising mostly public domain collections and wanted to make them more useful and valuable to users.",
+      "concepts": [
+        "computational-access",
+        "collections-as-data",
+        "ai-exploration"
+      ],
+      "tags": [
+        "libraries",
+        "digitisation"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "numbers": [
+        {
+          "value": "2018",
+          "measures": "year the Library of Congress began exploring AI",
+          "metric_type": "claimed"
+        }
+      ],
+      "maturity": "experiment",
+      "evidence_type": "production_experience",
+      "model_specificity": "not_applicable",
+      "speaker": "Abbey Potter (Library of Congress)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:11:54",
+          "kind": "speech",
+          "quote": "we've been exploring AI and looking at it for since 2018"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:11:54",
+          "kind": "speech",
+          "quote": "we came by very sort of practically, and honestly, kind of before this big hype"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:11:54",
+          "kind": "speech",
+          "quote": "what we were first doing was looking at computational access to collections"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#digitised-but-no-item-level-metadata",
+      "type": "problem",
+      "title": "Digitised collections lack the item- or paragraph-level metadata people need to find things",
+      "statement": "LC put a lot of effort into digitising its collections, mostly public domain materials, and putting them online, but lacks the item-level or paragraph-level metadata that helps people find what they are looking for. AI looked like it could solve this.",
+      "concepts": [
+        "metadata-backlog",
+        "findability",
+        "digitisation",
+        "description-granularity"
+      ],
+      "tags": [
+        "libraries",
+        "metadata"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "production_experience",
+      "model_specificity": "not_applicable",
+      "speaker": "Abbey Potter (Library of Congress)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:11:54",
+          "kind": "speech",
+          "quote": "we've put a lot of effort into digitizing our collections, mostly public domain materials, putting them online"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:11:54",
+          "kind": "speech",
+          "quote": "we don't have the, you know, sort of item level metadata or paragraph level metadata that helps people find what they're looking for"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:11:54",
+          "kind": "speech",
+          "quote": "AI became like, oh, this could solve our problem"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#historic-data-vs-contemporary-training-mismatch",
+      "type": "limitation",
+      "title": "Models trained on contemporary, well-formed data don't fit historic, noisy, poorly understood collections",
+      "statement": "LC's early AI work didn't work the way it needed to. Its content is historic, noisy, messy, unstructured and described at different levels, and LC often doesn't know how it is formed or what is in it, whereas most AI models are trained on contemporary, well-formed, well-known data. Abbey Potter called this a mismatch.",
+      "concepts": [
+        "training-data-mismatch",
+        "domain-shift",
+        "historical-data",
+        "data-quality"
+      ],
+      "tags": [
+        "libraries",
+        "digitisation",
+        "machine-learning"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "experiment",
+      "evidence_type": "production_experience",
+      "model_specificity": "not_stated",
+      "speaker": "Abbey Potter (Library of Congress)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_01_digital-transformation#digitised-but-no-item-level-metadata"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:11:54",
+          "kind": "speech",
+          "quote": "unfortunately, it didn't really work the way that we needed it to work"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:11:54",
+          "kind": "speech",
+          "quote": "a lot of our content is historic, it's noisy, it's messy. It's not structured, it's described at different levels"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:11:54",
+          "kind": "speech",
+          "quote": "what most AI models are trained on contemporary data are trained on, especially research is well formed well known data"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:11:54",
+          "kind": "speech",
+          "quote": "So that became a mismatch"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#librarians-have-handled-tech-waves-before",
+      "type": "claim",
+      "title": "Librarians and archivists have weathered technology waves before (digitisation, going online) and know what to do",
+      "statement": "Abbey Potter framed AI as the next big technical wave crashing down on institutions, but said librarians and archivists have been through this before with digitisation and with things going online, so 'we know what to do here'.",
+      "concepts": [
+        "technology-waves",
+        "professional-experience",
+        "change-management"
+      ],
+      "tags": [
+        "libraries",
+        "archives"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Abbey Potter (Library of Congress)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:11:54",
+          "kind": "speech",
+          "quote": "we, as librarians, and archivists know, we've this has happened to us before with digitization with things going online, we know what to do here"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#lc-framework-people-data-models",
+      "type": "pattern",
+      "title": "Evaluate AI with a framework covering the people, the data and the models, plus format-specific quality standards",
+      "statement": "LC is building a framework that considers the people involved, the data it holds and the models used, to understand what works for its users. It is also sharing results and developing quality standards for specific formats and use cases.",
+      "details": "Transcript is partly garbled ('starts to consent that considers').",
+      "concepts": [
+        "evaluation-framework",
+        "quality-standards",
+        "responsible-ai",
+        "people-data-models"
+      ],
+      "tags": [
+        "libraries",
+        "ai-governance"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "medium",
+      "maturity": "not_stated",
+      "evidence_type": "production_experience",
+      "model_specificity": "model_agnostic",
+      "speaker": "Abbey Potter (Library of Congress)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:11:54",
+          "kind": "speech",
+          "quote": "come up with sort of quality standards for our sort of specific formats for our specific use cases"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:11:54",
+          "kind": "speech",
+          "quote": "this framework that really starts to consent that considers the people like other folks on this panel, talked about the the people that the data that we have, and then the models that we're using"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#start-from-values-and-problem-statement",
+      "type": "practice",
+      "title": "Start from your values, principles and a clear problem statement, not from the new tool",
+      "statement": "Abbey Potter's elevator-pitch answer starts with being very clear on the institution's or department's values and principles and on a clear problem statement, because that informs decisions along the way: you are not just trying to use a new toy, you are using it to solve a problem.",
+      "concepts": [
+        "problem-definition",
+        "values-led-design",
+        "technology-selection",
+        "ai-adoption"
+      ],
+      "tags": [
+        "libraries",
+        "ai-strategy"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_stated",
+      "evidence_type": "opinion",
+      "model_specificity": "model_agnostic",
+      "speaker": "Abbey Potter (Library of Congress)",
+      "links": [
+        {
+          "rel": "addresses",
+          "to": "2023-09-13_01_digital-transformation#how-ai-helps-fulfil-mission"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:16:56",
+          "kind": "speech",
+          "quote": "first being really clear on what your values and principles are as, as the mission and, or even as the department"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:16:56",
+          "kind": "speech",
+          "quote": "you're not just trying to use this new toy, you're actually using it to solve the problem, what is that problem?"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#stakeholder-mapping-incl-data-subjects-and-labellers",
+      "type": "practice",
+      "title": "Map all stakeholders, including the people depicted in the data and those who labelled it and their incentives",
+      "statement": "Abbey Potter's checklist includes identifying everyone involved: decision makers and managers, staff who will use the tool, the people depicted in the data (and how to bring out their voices), and, where training data is involved, who labelled it, whether that is known, and what their incentive structure was.",
+      "concepts": [
+        "stakeholder-analysis",
+        "data-subjects",
+        "data-labelling",
+        "training-data-provenance",
+        "responsible-ai"
+      ],
+      "tags": [
+        "libraries",
+        "ai-ethics",
+        "ai-strategy"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_stated",
+      "evidence_type": "opinion",
+      "model_specificity": "model_agnostic",
+      "speaker": "Abbey Potter (Library of Congress)",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_01_digital-transformation#start-from-values-and-problem-statement"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:16:56",
+          "kind": "speech",
+          "quote": "who are the stakeholders? Who are the people who are, you know, making decisions? Who are the people who will be using the system or tool"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:16:56",
+          "kind": "speech",
+          "quote": "Who are who is depicted in this data? Are they you know, how can we bring out their voices?"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:16:56",
+          "kind": "speech",
+          "quote": "who's been labeling the data? Who knows? You know, is that information clear? What was that incentive structure"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#make-it-boring-risk-benefit-per-part",
+      "type": "practice",
+      "title": "Make the big AI idea 'very, very boring': break it into parts and do a risk-benefit analysis on each",
+      "statement": "Abbey Potter's approach is to take a big, exciting AI idea and make it very, very boring: decompose it into little parts and do a risk-benefit analysis on each single part.",
+      "concepts": [
+        "risk-benefit-analysis",
+        "decomposition",
+        "risk-management",
+        "ai-adoption"
+      ],
+      "tags": [
+        "libraries",
+        "ai-strategy"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_stated",
+      "evidence_type": "opinion",
+      "model_specificity": "model_agnostic",
+      "speaker": "Abbey Potter (Library of Congress)",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_01_digital-transformation#start-from-values-and-problem-statement"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:16:56",
+          "kind": "speech",
+          "quote": "you have this very big, exciting idea, but try to make it very, very boring and do like risk benefit analysis on each little single part of it"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#define-task-specific-quality-standard",
+      "type": "practice",
+      "title": "Work on specific tasks and define what quality looks like: reuse an existing standard or develop a new one",
+      "statement": "Abbey Potter said LC works on specific tasks, rarely getting the desired results on the first try, and that a key step is getting a notion of what quality looks like: is there an existing quality standard to use, or does one need to be developed, and how? For the MARC experiment, LC is trying to work out what the standards are and whether people can agree on them.",
+      "concepts": [
+        "quality-standards",
+        "evaluation",
+        "acceptance-criteria",
+        "task-specific-evaluation"
+      ],
+      "tags": [
+        "libraries",
+        "ai-evaluation"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_stated",
+      "evidence_type": "production_experience",
+      "model_specificity": "model_agnostic",
+      "speaker": "Abbey Potter (Library of Congress)",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_01_digital-transformation#start-from-values-and-problem-statement"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:16:56",
+          "kind": "speech",
+          "quote": "it's not always been on the first try, where you get the results that you want"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:16:56",
+          "kind": "speech",
+          "quote": "that's why we're trying to think through like what the standards are, can we agree on these standards?"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:16:56",
+          "kind": "speech",
+          "quote": "Do you have like an existing quality standard that you could go to? Or do you need to sort of develop a new one? And how would you do that?"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#lc-marc-from-ebooks-experiment",
+      "type": "experiment",
+      "title": "Library of Congress experiment: using AI to generate MARC catalogue records from ebooks, compared with catalogers",
+      "statement": "LC ran an experiment using AI to create MARC records (library catalogue records) from ebooks, comparing generated fields with what catalogers produce. The team expected it to be easy; for some fields it was, for others it was not. The design principle set for the experiment is to help catalogers, not replace them.",
+      "details": "'Mark records ... Kevin, get library catalog records' is a mishearing of MARC records. The AI model used was not named.",
+      "concepts": [
+        "automated-cataloguing",
+        "metadata-generation",
+        "marc-records",
+        "human-baseline-comparison"
+      ],
+      "tags": [
+        "libraries",
+        "cataloguing",
+        "ai-evaluation"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "experiment",
+      "evidence_type": "measured_experiment",
+      "model_specificity": "not_stated",
+      "speaker": "Abbey Potter (Library of Congress)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:16:56",
+          "kind": "speech",
+          "quote": "we have an experiment where we're trying to make Mark records, which are Kevin, get library catalog records from ebooks. So can we use AI to do this"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:16:56",
+          "kind": "speech",
+          "quote": "this should be easy. And for some fields, it is easy for other fields, it's not"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#lc-marc-result-identifier-fields",
+      "type": "result",
+      "title": "AI-generated MARC records: about 98% accuracy on ISBN and LCCN fields",
+      "statement": "In LC's ebook-to-MARC experiment, AI reached about 98% accuracy on identifier fields such as ISBN and LCCN numbers compared with catalogers.",
+      "concepts": [
+        "automated-cataloguing",
+        "metadata-generation",
+        "field-level-accuracy"
+      ],
+      "tags": [
+        "libraries",
+        "cataloguing",
+        "ai-evaluation"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "numbers": [
+        {
+          "value": "~98%",
+          "measures": "accuracy on ISBN and LCCN fields of AI-generated MARC records versus catalogers",
+          "metric_type": "measured",
+          "baseline": "catalogers' records"
+        }
+      ],
+      "maturity": "experiment",
+      "evidence_type": "measured_experiment",
+      "model_specificity": "not_stated",
+      "speaker": "Abbey Potter (Library of Congress)",
+      "links": [
+        {
+          "rel": "measures",
+          "to": "2023-09-13_01_digital-transformation#lc-marc-from-ebooks-experiment"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:16:56",
+          "kind": "speech",
+          "quote": "we're getting, you know, like 98% accuracy for, like, ISBN number and LCCN numbers"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#lc-marc-result-subject-terms",
+      "type": "result",
+      "title": "AI-generated MARC records: subject terms only about 25% in line with catalogers",
+      "statement": "In the same experiment, subject terms performed poorly: Abbey Potter gave a figure of 25% for subject terms. Read with the 75% overall figure, about 25% of subject terms matched what catalogers assign, though the transcript wording is ambiguous.",
+      "details": "The ambiguous wording is recorded in the conflict field; the statement follows the most likely reading.",
+      "concepts": [
+        "automated-cataloguing",
+        "subject-indexing",
+        "field-level-accuracy"
+      ],
+      "tags": [
+        "libraries",
+        "cataloguing",
+        "ai-evaluation"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "medium",
+      "numbers": [
+        {
+          "value": "25%",
+          "measures": "subject terms of AI-generated MARC records matching catalogers",
+          "metric_type": "measured",
+          "baseline": "catalogers' records",
+          "conflict": "transcript says both 'only 25% of it' and '25% of the subject terms aren't matching'; could mean 25% match or 25% don't match"
+        }
+      ],
+      "maturity": "experiment",
+      "evidence_type": "measured_experiment",
+      "model_specificity": "not_stated",
+      "speaker": "Abbey Potter (Library of Congress)",
+      "links": [
+        {
+          "rel": "measures",
+          "to": "2023-09-13_01_digital-transformation#lc-marc-from-ebooks-experiment"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:16:56",
+          "kind": "speech",
+          "quote": "but only 25% of it 25% of the subject terms aren't matching what catalogers are doing"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#lc-marc-result-overall-not-good-enough",
+      "type": "result",
+      "title": "AI-generated MARC records: about 75% overall agreement with catalogers, 'probably not good enough'",
+      "statement": "Overall the AI-generated MARC records matched what catalogers do about 75% of the time, which Abbey Potter said is probably not good enough; this is why LC is working out what the quality standards should be.",
+      "concepts": [
+        "automated-cataloguing",
+        "acceptance-criteria",
+        "human-baseline-comparison"
+      ],
+      "tags": [
+        "libraries",
+        "cataloguing",
+        "ai-evaluation"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "numbers": [
+        {
+          "value": "~75%",
+          "measures": "overall agreement of AI-generated MARC records with catalogers",
+          "metric_type": "measured",
+          "baseline": "catalogers' records"
+        }
+      ],
+      "maturity": "experiment",
+      "evidence_type": "measured_experiment",
+      "model_specificity": "not_stated",
+      "speaker": "Abbey Potter (Library of Congress)",
+      "links": [
+        {
+          "rel": "measures",
+          "to": "2023-09-13_01_digital-transformation#lc-marc-from-ebooks-experiment"
+        },
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_01_digital-transformation#define-task-specific-quality-standard"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:16:56",
+          "kind": "speech",
+          "quote": "overall, we're getting about 75% matching catalogers do so that's probably not good enough"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#accuracy-varies-by-field",
+      "type": "limitation",
+      "title": "AI metadata generation is uneven: structured identifier fields are easy, subject analysis is hard",
+      "statement": "LC's MARC experiment showed that AI-generated catalogue records are very accurate on structured identifier fields (about 98% for ISBN and LCCN) but poor on subject terms (about 25%), so an overall figure (about 75%) hides large differences between fields.",
+      "details": "The general lesson (overall scores hide field differences) is assembled by the extractor from the three figures she gave.",
+      "concepts": [
+        "field-level-accuracy",
+        "metadata-generation",
+        "evaluation",
+        "subject-indexing"
+      ],
+      "tags": [
+        "libraries",
+        "cataloguing",
+        "ai-evaluation"
+      ],
+      "framing": "generalised",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "experiment",
+      "evidence_type": "measured_experiment",
+      "model_specificity": "not_stated",
+      "speaker": "Abbey Potter (Library of Congress)",
+      "links": [
+        {
+          "rel": "example_of",
+          "to": "2023-09-13_01_digital-transformation#lc-marc-from-ebooks-experiment"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:16:56",
+          "kind": "speech",
+          "quote": "for some fields, it is easy for other fields, it's not like we're getting, you know, like 98% accuracy for, like, ISBN number and LCCN numbers"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#design-principle-help-catalogers-not-replace",
+      "type": "practice",
+      "title": "Set an explicit design principle per AI experiment, e.g. 'help catalogers, not replace them'",
+      "statement": "For the cataloguing experiment, LC set out design principles whose goal is to help catalogers, not to replace them, keeping in mind who the people affected are.",
+      "concepts": [
+        "design-principles",
+        "augmentation-not-replacement",
+        "human-centred-ai"
+      ],
+      "tags": [
+        "libraries",
+        "cataloguing",
+        "future-of-work"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "experiment",
+      "evidence_type": "production_experience",
+      "model_specificity": "model_agnostic",
+      "speaker": "Abbey Potter (Library of Congress)",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_01_digital-transformation#lc-marc-from-ebooks-experiment"
+        },
+        {
+          "rel": "agrees_with",
+          "to": "2023-09-13_01_digital-transformation#ai-complement-not-replace-staff"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:16:56",
+          "kind": "speech",
+          "quote": "the goal is to design the sort of design principles we set out is to help catalogers it's not to replace catalogers is to help them"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#biggest-risk-costly-systems-that-dont-work",
+      "type": "claim",
+      "title": "The most immediate AI risk for institutions is paying for big, costly systems that don't work",
+      "statement": "Abbey Potter agreed with Garvita Kapur on cost and said the biggest immediate risk is paying for big, costly AI systems that don't work; there are deeper existential risks, but this is the most immediate one.",
+      "concepts": [
+        "procurement-risk",
+        "ai-cost",
+        "failed-projects"
+      ],
+      "tags": [
+        "cultural-heritage",
+        "procurement",
+        "ai-strategy"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Abbey Potter (Library of Congress)",
+      "links": [
+        {
+          "rel": "agrees_with",
+          "to": "2023-09-13_01_digital-transformation#ai-cost-and-staff-upskilling"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:31:11",
+          "kind": "speech",
+          "quote": "the biggest risk right now is that we pay for big costly systems, and they don't work"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:31:11",
+          "kind": "speech",
+          "quote": "there are other deeper, big, you know, cyber existential risks, but that's like the most immediate one"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#slow-down-wait-or-experiment",
+      "type": "practice",
+      "title": "Slow down: wait, or experiment on a small scale to learn your data, the models' real capability and the review effort",
+      "statement": "Abbey Potter said the biggest thing institutions must do now is slow down: either wait or experiment, learning about the technologies while trying them, so staff gain experience, learn more about their data and what the models are actually capable of, and see what the review process will be like.",
+      "concepts": [
+        "experimentation",
+        "risk-management",
+        "ai-adoption",
+        "learning-by-doing"
+      ],
+      "tags": [
+        "cultural-heritage",
+        "ai-strategy"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_stated",
+      "evidence_type": "opinion",
+      "model_specificity": "model_agnostic",
+      "speaker": "Abbey Potter (Library of Congress)",
+      "links": [
+        {
+          "rel": "addresses",
+          "to": "2023-09-13_01_digital-transformation#biggest-risk-costly-systems-that-dont-work"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:31:11",
+          "kind": "speech",
+          "quote": "slow down is, I think that's the biggest thing we have to do now is just sort of wait or, or, or experiment"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:31:11",
+          "kind": "speech",
+          "quote": "you get to know more about your data with these models are actually capable of what you know, how you have to, you know, what the review process will be like"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#ai-market-unverified-claims-no-regulation",
+      "type": "problem",
+      "title": "The AI marketplace is full of unverified claims with no regulation and no baseline",
+      "statement": "Abbey Potter said the AI marketplace is very crazy, with lots of unverified claims and no regulation, so there is no baseline and no evidence that claims will work. Vendors say it will be so much better next year, but buyers haven't yet seen this year's products deliver what they need.",
+      "concepts": [
+        "vendor-claims",
+        "ai-regulation",
+        "procurement",
+        "ai-hype"
+      ],
+      "tags": [
+        "procurement",
+        "ai-policy",
+        "cultural-heritage"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Abbey Potter (Library of Congress)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:31:11",
+          "kind": "speech",
+          "quote": "the marketplace now with AI is very crazy. And there's lots of unverified claims, and it's, there's no regulation. So there's no baseline either"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:31:11",
+          "kind": "speech",
+          "quote": "it's gonna be so much better next year. But we haven't even seen this year for what we need"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#federal-procurement-privacy-security-blocker",
+      "type": "limitation",
+      "title": "Federal IT acquisition is slow and AI systems don't yet meet its privacy and security terms",
+      "statement": "In the US federal government, acquiring IT services is a long process that relies on privacy and security terms that AI systems don't meet yet; Abbey Potter called this a blocker and a practical reason to wait before implementing anything at large scale.",
+      "concepts": [
+        "procurement",
+        "privacy",
+        "security-compliance",
+        "public-sector"
+      ],
+      "tags": [
+        "government",
+        "procurement",
+        "libraries"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "production_experience",
+      "model_specificity": "not_applicable",
+      "speaker": "Abbey Potter (Library of Congress)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:31:11",
+          "kind": "speech",
+          "quote": "all sorts of acquisition of IT services, work in the federal government, there's a long process to do that"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:31:11",
+          "kind": "speech",
+          "quote": "relying on both privacy and security, you know, sort of terms that are in there, that these systems don't meet yet. So like, that's a blocker too"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:31:11",
+          "kind": "speech",
+          "quote": "there's, you know, practical reasons to wait to before, you know, sort of anything is is, is implemented at a large scale"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#content-explosion-stewardship-challenge",
+      "type": "prediction",
+      "title": "Cheap generative content will cause a content explosion that libraries must select, steward and attribute",
+      "statement": "Abbey Potter predicted that as generative AI tools make creating content very cheap, there will be an explosion of content, as with the internet, that libraries and archives must acquire and steward, making selection, management and determining authorship much harder.",
+      "concepts": [
+        "content-explosion",
+        "collection-development",
+        "authorship",
+        "digital-stewardship"
+      ],
+      "tags": [
+        "libraries",
+        "archives",
+        "generative-ai"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Abbey Potter (Library of Congress)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:31:11",
+          "kind": "speech",
+          "quote": "these general data, AI tools make the cost of, you know, creating things very cheap"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:31:11",
+          "kind": "speech",
+          "quote": "there's just going to be explosion of content that we will have to acquire steward"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:31:11",
+          "kind": "speech",
+          "quote": "how are we going to select for our collections? How are we going to manage these things? How are we going to determine authorship"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#ai-for-born-digital-preservation",
+      "type": "open_question",
+      "title": "Could AI help digital preservation, especially selection of born-digital material?",
+      "statement": "The moderator wondered whether AI could help digital preservation, especially with born-digital material that larger state institutions are 'scared of', for example with selection. He noted the circularity: AI makes things and AI then helps preserve them.",
+      "details": "'how I could help' is a mishearing of 'how AI could help'.",
+      "concepts": [
+        "digital-preservation",
+        "born-digital",
+        "appraisal-and-selection"
+      ],
+      "tags": [
+        "archives",
+        "digital-preservation"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Mike Kemezis (Connecticut Humanities)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:33:57",
+          "kind": "speech",
+          "quote": "how I could help in digital preservation"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:33:57",
+          "kind": "speech",
+          "quote": "everyone is scared of born digital"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:33:57",
+          "kind": "speech",
+          "quote": "I'm wondering if that there's an opportunity there. I don't know what it would look like, for that selection"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#pii-removal-from-born-digital-archives",
+      "type": "limitation",
+      "title": "Removing PII from born-digital and web archives currently can't be done",
+      "statement": "Responding to the moderator's question on AI for digital preservation, Abbey Potter said that even getting PII out of born-digital archives and web archives 'you just can't do it'. The moderator mentioned a million-dollar grant in Connecticut in the same exchange.",
+      "details": "Fragmentary line with inline labels: Potter on PII, then Kemezis on the grant. 'foreign Digital Archives' is likely 'born-digital archives'.",
+      "concepts": [
+        "pii",
+        "born-digital",
+        "web-archives",
+        "privacy",
+        "digital-preservation"
+      ],
+      "tags": [
+        "archives",
+        "privacy"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "medium",
+      "numbers": [
+        {
+          "value": "a million dollar",
+          "measures": "grant in Connecticut the moderator mentioned (context unclear)",
+          "metric_type": "claimed",
+          "conflict": "fragmentary exchange; what the grant is for is not stated"
+        }
+      ],
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Abbey Potter (Library of Congress)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_01_digital-transformation#ai-for-born-digital-preservation"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:34:21",
+          "kind": "speech",
+          "quote": "even getting PII out of foreign Digital Archives web archive, you just can't do it"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:34:21",
+          "kind": "speech",
+          "quote": "like a million dollar grant in Connecticut"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#expectation-of-machine-perfection",
+      "type": "concept",
+      "title": "We expect AI to be perfect even when humans perform about the same",
+      "statement": "The moderator named a challenge: people expect machines to be perfect all the time, though they may not be, and should ask whether that is acceptable. His example was a handwriting recognition model whose accuracy was judged not good enough even though human transcribers were doing about the same.",
+      "concepts": [
+        "acceptance-criteria",
+        "human-baseline-comparison",
+        "expectations-of-ai"
+      ],
+      "tags": [
+        "ai-evaluation",
+        "cultural-heritage"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Mike Kemezis (Connecticut Humanities)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:26:26",
+          "kind": "speech",
+          "quote": "AI needs to be perfect, right? That's good machine needs to be perfect all the time"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:26:26",
+          "kind": "speech",
+          "quote": "we expect them to be perfect, and they might not be. And is that okay"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#htr-95-percent-not-good-enough",
+      "type": "example",
+      "title": "Handwriting text recognition neural network reached 95% but was judged not good enough, though humans did about the same",
+      "statement": "On a handwriting text recognition project the moderator worked on, building a neural network, accuracy reached 95% and 'it wasn't good enough', yet human transcribers, who found the material very difficult, were doing about the same.",
+      "concepts": [
+        "handwriting-recognition",
+        "htr",
+        "human-baseline-comparison",
+        "acceptance-criteria"
+      ],
+      "tags": [
+        "archives",
+        "transcription",
+        "ai-evaluation"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "high",
+      "numbers": [
+        {
+          "value": "95%",
+          "measures": "accuracy of the handwriting text recognition neural network",
+          "metric_type": "claimed",
+          "baseline": "human transcribers 'about the same'"
+        }
+      ],
+      "maturity": "experiment",
+      "evidence_type": "anecdote",
+      "model_specificity": "not_stated",
+      "speaker": "Mike Kemezis (Connecticut Humanities)",
+      "links": [
+        {
+          "rel": "example_of",
+          "to": "2023-09-13_01_digital-transformation#expectation-of-machine-perfection"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:26:26",
+          "kind": "speech",
+          "quote": "I worked in a project for handwriting, text recognition, building a neural network for that, and it got up to 95%. And it wasn't good enough"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:26:26",
+          "kind": "speech",
+          "quote": "if you talk to a transcriber, it was really difficult. They're doing about the same"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#connecticut-communities-beyond-stereotype",
+      "type": "claim",
+      "title": "Even in Connecticut, institutions serve diverse communities and must respect what they want for their collections",
+      "statement": "The moderator said that people think of Connecticut as 'old white people', but there is more to it, and Connecticut Humanities works with diverse groups and tries to be more sensitive to what they want for their collections and institutions.",
+      "concepts": [
+        "community-engagement",
+        "cultural-sensitivity",
+        "traditional-knowledge"
+      ],
+      "tags": [
+        "cultural-heritage",
+        "community"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Mike Kemezis (Connecticut Humanities)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:26:26",
+          "kind": "speech",
+          "quote": "when you think of Connecticut, you think of old white people, that's what we deal with. But there's more, there's more to it than that"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:26:26",
+          "kind": "speech",
+          "quote": "we're trying to be more sensitive to, to what they what they desire for their collections and for their institutions"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#funders-should-fund-open-ai-infrastructure",
+      "type": "practice",
+      "title": "Funders and humanities councils should fund open infrastructure, with an AI layer, that smaller institutions can use",
+      "statement": "Answering the question on vendor dependence, the moderator, speaking as a funder, said humanities councils, funders and nonprofits should fund this work so that it is open and reaches smaller places. In Connecticut they want to build infrastructure available to everyone, with workflows and a layer of AI so people get the benefits while still doing the work they need to do. He is pushing his organisation to fund more technology projects within its public humanities remit.",
+      "details": "The 00:36:05 answer has no speaker label; attributed to Mike Kemezis by content (works at a funder, Connecticut, public humanities), as in the summary.",
+      "concepts": [
+        "open-infrastructure",
+        "funding",
+        "small-institutions",
+        "shared-infrastructure"
+      ],
+      "tags": [
+        "cultural-heritage",
+        "funding",
+        "open-source"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "inferred",
+      "confidence": "medium",
+      "maturity": "idea",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Mike Kemezis (Connecticut Humanities)",
+      "links": [
+        {
+          "rel": "addresses",
+          "to": "2023-09-13_01_digital-transformation#audience-role-of-large-institutions"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:36:05",
+          "kind": "speech",
+          "quote": "I think that humanities, councils, funders, nonprofits should be funding this work. So it is open, to bring it to the smaller places"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:36:05",
+          "kind": "speech",
+          "quote": "we want to build infrastructure that's available to everyone"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:36:05",
+          "kind": "speech",
+          "quote": "there's a layer of AI there so that people can get the benefits, but still do the work they need to get done"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#library-dependence-on-vendors",
+      "type": "problem",
+      "title": "Libraries depend heavily on vended solutions; few top providers are nonprofit or open source",
+      "statement": "An audience member said libraries and cultural institutions are highly dependent on vended solutions: of the top 15 service providers for libraries, about two are nonprofit (one being OCLC) and almost none are open source. They warned of a race into a library market worth hundreds of millions of dollars, as happened with ebooks.",
+      "details": "Audience figures given without a source; OCLC named as one of the nonprofit providers.",
+      "concepts": [
+        "vendor-dependence",
+        "open-source",
+        "library-market"
+      ],
+      "tags": [
+        "libraries",
+        "procurement"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "audience",
+      "confidence": "high",
+      "numbers": [
+        {
+          "value": "15",
+          "measures": "top service providers for libraries considered",
+          "metric_type": "claimed"
+        },
+        {
+          "value": "2",
+          "measures": "of the top 15 library service providers that are nonprofit",
+          "metric_type": "claimed"
+        },
+        {
+          "value": "hundreds of millions of dollars",
+          "measures": "size of the library vendor market at stake",
+          "metric_type": "claimed"
+        }
+      ],
+      "maturity": "not_applicable",
+      "evidence_type": "anecdote",
+      "model_specificity": "not_applicable",
+      "speaker": "Audience member (unnamed)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:34:46",
+          "kind": "speech",
+          "quote": "libraries, cultural institutions are highly dependent on vended solutions"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:34:46",
+          "kind": "speech",
+          "quote": "of the top 15. Service providers for libraries, like two are nonprofit, almost not open source, and one is OCLC"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:34:46",
+          "kind": "speech",
+          "quote": "a race to get into this market, which is, you know, hundreds of millions of dollars for libraries, you know, likely saw, for example, with eBooks"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#audience-role-of-large-institutions",
+      "type": "open_question",
+      "title": "What role should large institutions play in building AI solutions usable by small institutions?",
+      "statement": "An audience member asked what role large institutions like NYPL and the Library of Congress should play in making and supporting AI solutions useful to institutions of all sizes, since larger institutions might build LLMs or neural networks but smaller ones lack the resources, and how they think about vended solutions.",
+      "concepts": [
+        "shared-infrastructure",
+        "small-institutions",
+        "large-language-models"
+      ],
+      "tags": [
+        "libraries",
+        "cultural-heritage"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "audience",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Audience member (unnamed)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_01_digital-transformation#library-dependence-on-vendors"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:34:46",
+          "kind": "speech",
+          "quote": "larger institutions might be able to make LLM neural networks, but often the resources don't exist for smaller institutions to do that"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:34:46",
+          "kind": "speech",
+          "quote": "what is the role of large institutions like NYPL, and Library of Congress to make and support solutions that are useful for all sorts of of institutions, large or small?"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#ndiipp-digital-preservation-partnership",
+      "type": "resource",
+      "title": "LC's earlier government-funded digital preservation partnership programme as a model for AI",
+      "statement": "Abbey Potter described an earlier Library of Congress programme (transcribed 'National Digital Information Session'), a big digital preservation programme funded by government, that built a partnership network to develop tools, standards and services around digital preservation. She said a similar programme is needed for AI.",
+      "details": "Programme name as transcribed; the summary suggests NDIIPP (National Digital Information Infrastructure and Preservation Program), not confirmed by the material.",
+      "concepts": [
+        "digital-preservation",
+        "partnership-network",
+        "public-funding",
+        "standards"
+      ],
+      "tags": [
+        "libraries",
+        "digital-preservation",
+        "funding"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "production",
+      "evidence_type": "production_experience",
+      "model_specificity": "not_applicable",
+      "speaker": "Abbey Potter (Library of Congress)",
+      "url_source": "not_captured",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:38:59",
+          "kind": "speech",
+          "quote": "National Digital Information Session. It was a big digital preservation program where government gave us money"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:38:59",
+          "kind": "speech",
+          "quote": "to build a partnership network to develop tools and standards and services around digital preservation"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#federally-funded-ai-partnership-programme",
+      "type": "practice",
+      "title": "Fund a national AI partnership linking libraries with research universities and computer science departments",
+      "statement": "Abbey Potter called for an AI programme similar to LC's digital preservation programme, funded perhaps by the NSF or Congress, to facilitate partnerships between libraries and research universities and computer science departments, so they can develop tools and learn how the tools work.",
+      "concepts": [
+        "partnership-network",
+        "public-funding",
+        "academic-partnerships",
+        "shared-infrastructure"
+      ],
+      "tags": [
+        "libraries",
+        "funding",
+        "ai-policy"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "idea",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Abbey Potter (Library of Congress)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_01_digital-transformation#ndiipp-digital-preservation-partnership"
+        },
+        {
+          "rel": "addresses",
+          "to": "2023-09-13_01_digital-transformation#audience-role-of-large-institutions"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:38:59",
+          "kind": "speech",
+          "quote": "I think we need a similar thing. So that we can facilitate partnerships with research universities and computer science departments so we can develop our develop tools"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:38:59",
+          "kind": "speech",
+          "quote": "I don't know if NSF or this this one came from Congress"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#fadgi-shared-digitisation-standards",
+      "type": "resource",
+      "title": "Federal Agencies Digitization Guidelines: shared standards that agencies and universities give to vendors",
+      "statement": "The digital preservation programme produced the Federal Agencies Digitization Guidelines (transcribed 'badji'), where different federal agencies and universities came together and clearly defined digitisation standards that they could all give to vendors.",
+      "details": "'badji' is probably FADGI (summary interpretation, not confirmed by the material).",
+      "concepts": [
+        "digitisation-standards",
+        "shared-standards",
+        "vendor-management"
+      ],
+      "tags": [
+        "libraries",
+        "digitisation",
+        "standards"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "production",
+      "evidence_type": "not_applicable",
+      "model_specificity": "not_applicable",
+      "speaker": "Abbey Potter (Library of Congress)",
+      "url_source": "not_captured",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_01_digital-transformation#ndiipp-digital-preservation-partnership"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:38:59",
+          "kind": "speech",
+          "quote": "this thing called badji came out of it the federal agency Digitization Guidelines"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:38:59",
+          "kind": "speech",
+          "quote": "clearly defined digitisation standards that they could all give to vendors"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#tiered-ai-quality-metrics-by-sensitivity",
+      "type": "pattern",
+      "title": "Define AI quality metrics in tiers: baselines per use, very high bars for mission-critical tasks, lower for internal processes",
+      "statement": "Abbey Potter would like institutions to define AI quality metrics the way FADGI did for digitisation: baseline quality metrics for a use such as large language models in a public-facing chatbot, very high quality metrics for mission-critical tasks that touch certain types of users, and separate quality levels for less sensitive internal processes.",
+      "concepts": [
+        "quality-standards",
+        "risk-tiering",
+        "acceptance-criteria",
+        "chatbots",
+        "large-language-models"
+      ],
+      "tags": [
+        "libraries",
+        "ai-evaluation",
+        "standards"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "idea",
+      "evidence_type": "opinion",
+      "model_specificity": "model_agnostic",
+      "speaker": "Abbey Potter (Library of Congress)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_01_digital-transformation#fadgi-shared-digitisation-standards"
+        },
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_01_digital-transformation#define-task-specific-quality-standard"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:38:59",
+          "kind": "speech",
+          "quote": "we're going to use large language models for a public facing Chatbot. What, you know, these are baseline quality metrics"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:38:59",
+          "kind": "speech",
+          "quote": "we can define, like, very high quality, quality metrics for tasks that are very mission critical"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:38:59",
+          "kind": "speech",
+          "quote": "we can also define quality for internal processes that maybe aren't as, you know, sort of sensitive"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#united-voice-on-standards-for-vendors",
+      "type": "claim",
+      "title": "A united voice on AI standards and quality would let institutions get vendors to work with them better",
+      "statement": "Abbey Potter said that if institutions had a united voice on AI standards and quality, they could use vendors, or get vendors to work with them, in a better way, as FADGI did for digitisation.",
+      "concepts": [
+        "shared-standards",
+        "vendor-management",
+        "collective-action",
+        "procurement"
+      ],
+      "tags": [
+        "libraries",
+        "procurement",
+        "standards"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "idea",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Abbey Potter (Library of Congress)",
+      "links": [
+        {
+          "rel": "addresses",
+          "to": "2023-09-13_01_digital-transformation#library-dependence-on-vendors"
+        },
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_01_digital-transformation#tiered-ai-quality-metrics-by-sensitivity"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:38:59",
+          "kind": "speech",
+          "quote": "if we had sort of united voice on standards and quality, then then then we can use or get the vendors to work with us, in a better way"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#audience-space-race-for-training-data",
+      "type": "open_question",
+      "title": "How should institutions think about commercial entities training AI on their open collections and metadata?",
+      "statement": "An audience member said there is a huge space race for AI training data, and the better metadata and curated open access content that Curationist or the Library of Congress produce could be extremely valuable to commercial entities, some of which may be well-meaning and want to avoid the mistakes of Stability AI and the LAION dataset. They noted misconceptions about what open access means and asked how panellists think about commercial training on their datasets and metadata.",
+      "details": "'the lion dataset' is likely LAION (not confirmed by the material). Stability AI is named, not described.",
+      "concepts": [
+        "training-data",
+        "open-access",
+        "commercial-reuse",
+        "metadata-value"
+      ],
+      "tags": [
+        "cultural-heritage",
+        "open-access",
+        "generative-ai"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "audience",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Audience member (unnamed)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:41:07",
+          "kind": "speech",
+          "quote": "there's a huge space race for data right now for AI model training"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:41:07",
+          "kind": "speech",
+          "quote": "could be construed as extremely valuable for commercial entities that wants to train"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:41:07",
+          "kind": "speech",
+          "quote": "they don't want to repeat the mistakes of stability AI and the lion dataset"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:41:07",
+          "kind": "speech",
+          "quote": "there's also a lot of misconceptions around what exactly open access means"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#open-data-already-used-for-training",
+      "type": "claim",
+      "title": "Anything openly available has probably already been used for AI training",
+      "statement": "Abbey Potter said that anything that is open has probably already been used for AI training: 'if your data is out there, it's been used already.'",
+      "concepts": [
+        "training-data",
+        "open-access",
+        "web-scraping"
+      ],
+      "tags": [
+        "cultural-heritage",
+        "open-access",
+        "generative-ai"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Abbey Potter (Library of Congress)",
+      "links": [
+        {
+          "rel": "addresses",
+          "to": "2023-09-13_01_digital-transformation#audience-space-race-for-training-data"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:41:53",
+          "kind": "speech",
+          "quote": "anything that's open, I think it's already been used"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:41:53",
+          "kind": "speech",
+          "quote": "if your data is out there, it's been used already"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#nordic-libraries-shared-newspaper-training-set",
+      "type": "example",
+      "title": "Nordic national libraries jointly built a training set from historic newspapers to train models for their own content",
+      "statement": "As a better model for training on heritage data, Abbey Potter said the Nordic national libraries got together and created a training set of historic Nordic newspapers to train models they can use on their own content.",
+      "details": "Other institutions' work relayed by the speaker.",
+      "concepts": [
+        "shared-training-data",
+        "domain-specific-models",
+        "collective-action",
+        "historical-newspapers"
+      ],
+      "tags": [
+        "libraries",
+        "training-data",
+        "digitisation"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_stated",
+      "evidence_type": "cited_research",
+      "model_specificity": "not_stated",
+      "speaker": "Abbey Potter (Library of Congress)",
+      "links": [
+        {
+          "rel": "addresses",
+          "to": "2023-09-13_01_digital-transformation#historic-data-vs-contemporary-training-mismatch",
+          "note": "a domain-specific training set for historic content"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:41:53",
+          "kind": "speech",
+          "quote": "the Nordic national libraries all got together and created like a training set for Nordic newspaper, Nordic historic newspapers, to train models that they can use on their content"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#national-library-of-norway-scale",
+      "type": "example",
+      "title": "National Library of Norway digitised its entire collection and leads experiments with AI on huge collections",
+      "statement": "Abbey Potter said the National Library of Norway digitised its entire collection ('they have a lot of oil money') and, facing scale issues, has been leading the way in experimenting with how to use AI for very large collections.",
+      "details": "Other institution's work relayed by the speaker.",
+      "concepts": [
+        "mass-digitisation",
+        "ai-at-scale",
+        "national-libraries"
+      ],
+      "tags": [
+        "libraries",
+        "digitisation"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_stated",
+      "evidence_type": "cited_research",
+      "model_specificity": "not_stated",
+      "speaker": "Abbey Potter (Library of Congress)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:41:53",
+          "kind": "speech",
+          "quote": "the National Library of Norway, digitize their entire collections. They have a lot of oil money"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:41:53",
+          "kind": "speech",
+          "quote": "have been leading the way in sort of experimenting and sort of trying to figure out how to use AI for, you know, big giant collections"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#vendors-enrich-and-sell-back-collections",
+      "type": "anti_pattern",
+      "title": "Vendors taking digitised public collections, adding metadata and selling them back to libraries may recur with AI",
+      "statement": "Abbey Potter recalled that in the digitisation era, vendors got their hands on digitised collections, applied lots of metadata and then sold them back to libraries, and said she can definitely see something like that happening again with AI training data.",
+      "details": "'sell on my back libraries' is likely 'sell them back to libraries'.",
+      "concepts": [
+        "vendor-lock-in",
+        "enclosure",
+        "metadata-value",
+        "commercial-reuse"
+      ],
+      "tags": [
+        "libraries",
+        "procurement",
+        "digitisation"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "anecdote",
+      "model_specificity": "not_applicable",
+      "speaker": "Abbey Potter (Library of Congress)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:41:53",
+          "kind": "speech",
+          "quote": "collections that are produced, and then vendors get their hands on, and then they're like, applied with lots of metadata, and then they sell on my back libraries. And I can definitely see something like that happening again"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#licence-to-govern-training-data-use",
+      "type": "claim",
+      "title": "Without a licence stipulating how training data may be used, institutions can't control reuse",
+      "statement": "Abbey Potter said it is hard to prevent commercial reuse of heritage data for training unless a licence is created that stipulates how training data can be used.",
+      "concepts": [
+        "licensing",
+        "training-data",
+        "data-governance"
+      ],
+      "tags": [
+        "cultural-heritage",
+        "licensing",
+        "generative-ai"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "idea",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Abbey Potter (Library of Congress)",
+      "links": [
+        {
+          "rel": "addresses",
+          "to": "2023-09-13_01_digital-transformation#vendors-enrich-and-sell-back-collections"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:41:53",
+          "kind": "speech",
+          "quote": "unless there's like a license sort of, created that stipple, stipulates how, how training data can be used"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#government-furnished-data-clause-for-training-data",
+      "type": "pattern",
+      "title": "Use 'government-furnished data' style contract clauses so vendors can't reuse training data you create with them",
+      "statement": "In US federal contracting, government-furnished data and government-furnished property may not be reused for other contracts. Abbey Potter suggested making the same clear when institutions work with vendors to create training data: vendors cannot use it to enhance their other products.",
+      "concepts": [
+        "contract-terms",
+        "training-data",
+        "data-governance",
+        "vendor-management",
+        "procurement"
+      ],
+      "tags": [
+        "government",
+        "procurement",
+        "licensing"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "idea",
+      "evidence_type": "opinion",
+      "model_specificity": "model_agnostic",
+      "speaker": "Abbey Potter (Library of Congress)",
+      "links": [
+        {
+          "rel": "addresses",
+          "to": "2023-09-13_01_digital-transformation#vendors-enrich-and-sell-back-collections"
+        },
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_01_digital-transformation#licence-to-govern-training-data-use"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:41:53",
+          "kind": "speech",
+          "quote": "In federal contracting, there's, there's government provided government provided data, and government, government furnished property, and you're not allowed to you reuse that for other contracts"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:41:53",
+          "kind": "speech",
+          "quote": "if we work with vendors to create training data, sort of trying to make that clear, where they can't use it for enhancing their other their products"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#aggregator-does-not-own-items",
+      "type": "claim",
+      "title": "An aggregator that owns none of its items has no say over others training on them",
+      "statement": "Amanda Figueroa agreed with Abbey Potter: Curationist doesn't own any of the items in its database, so whether people have been using them to train AI models is 'frankly, none of my business'. Someone could scrape the site and pull down all the object records and even the metadata Curationist contributed.",
+      "concepts": [
+        "ownership",
+        "training-data",
+        "web-scraping",
+        "open-access"
+      ],
+      "tags": [
+        "cultural-heritage",
+        "open-access",
+        "generative-ai"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Amanda Figueroa (Curationist)",
+      "links": [
+        {
+          "rel": "agrees_with",
+          "to": "2023-09-13_01_digital-transformation#open-data-already-used-for-training"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:43:59",
+          "kind": "speech",
+          "quote": "creationist doesn't own any of the items in our database. It's, frankly, none of my business"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:43:59",
+          "kind": "speech",
+          "quote": "possibly even pull down all of the metadata that we've contributed directly to these listings"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#curatorial-perspective-cannot-be-scraped",
+      "type": "claim",
+      "title": "Scrapers can take records and metadata but not an organisation's perspective and standard of care",
+      "statement": "Amanda Figueroa said what scrapers cannot train for is Curationist's perspective on knowledge parity and data sovereignty. That perspective will deeply affect any AI model Curationist builds internally, as it has shaped its metadata and art writing, and the care with which data is applied only comes from thoughtful, dedicated practice and a standard of care in cultural heritage.",
+      "concepts": [
+        "curatorial-perspective",
+        "knowledge-parity",
+        "indigenous-data-sovereignty",
+        "standard-of-care",
+        "differentiation"
+      ],
+      "tags": [
+        "cultural-heritage",
+        "generative-ai"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Amanda Figueroa (Curationist)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_01_digital-transformation#aggregation-enables-metadata-contribution"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:43:59",
+          "kind": "speech",
+          "quote": "what they can't train for is the curation of perspective on knowledge parity and data sovereignty"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:43:59",
+          "kind": "speech",
+          "quote": "that's a perspective that will deeply affect whatever AI model we come up with internally"
+        },
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:43:59",
+          "kind": "speech",
+          "quote": "that's something that you can't just RIP from the internet that's really something that only comes from thoughtful, dedicated practice and dedication to a standard of care"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_01_digital-transformation#marc-records-standard",
+      "type": "resource",
+      "title": "MARC records: the library catalogue record format LC tried to generate with AI",
+      "statement": "MARC records are library catalogue records; the Library of Congress experimented with generating them from ebooks with AI, with fields such as ISBN and LCCN.",
+      "details": "Transcribed 'Mark records'; MARC is the evident meaning from context ('library catalog records').",
+      "concepts": [
+        "marc-records",
+        "library-catalogue",
+        "metadata-standards"
+      ],
+      "tags": [
+        "libraries",
+        "cataloguing",
+        "standards"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "medium",
+      "maturity": "not_applicable",
+      "evidence_type": "not_applicable",
+      "model_specificity": "not_applicable",
+      "speaker": "Abbey Potter (Library of Congress)",
+      "url_source": "not_captured",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_01_digital-transformation#lc-marc-from-ebooks-experiment"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_01_digital-transformation.md",
+          "ts": "00:16:56",
+          "kind": "speech",
+          "quote": "we're trying to make Mark records, which are Kevin, get library catalog records from ebooks"
+        }
+      ]
+    }
+  ]
+}

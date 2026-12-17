@@ -1,0 +1,4617 @@
+{
+  "schema_version": 1,
+  "conference": "genai-creativity-cycle-2023",
+  "session": "2023-09-13_03_fair-remuneration",
+  "extracted_at": "2026-12-18T06:01:31+11:00",
+  "extracted_by": "claude-opus-5-5",
+  "sources": [
+    {
+      "path": "summaries/2023-09-13_03_fair-remuneration.md",
+      "sha256": "81c605fff90b6c15"
+    },
+    {
+      "path": "sources/talks/2023-09-13_03_fair-remuneration.md",
+      "sha256": "bbe1b889efb42e36"
+    }
+  ],
+  "coverage_notes": "Full ~52-minute panel transcript (publisher machine transcript, no slides, empty abstract), including three audience questions. Moderator items use attribution 'mc'; unlabelled audience questions (00:39:29, 00:43:33, 00:46:52) use attribution 'audience'. karen darricades has no '> SPEAKER:' labels: her turns are inline markers ('karen darricades 6:51', '14:22', '25:51', '35:50', '39:08', '40:05', '49:55', '52:54') inside other speakers' blocks, and her items follow those markers with evidence timestamped at the enclosing paragraph. The Scott Hartley / 'The Fuzzy and the Techie' passage at 00:38:11 sits inside karen's inline turn but is attributed to Carla Gannis (inferred, medium) because the speaker teaches at NYU's engineering school and addresses 'Karen'. The unlabelled line at 00:28:05 has no substance and is not an item. Names corrected from corpus.json in statements: 'Dustin Hahn' -> Justin Haan, 'Derek Hayes' -> karen darricades (lower case as in corpus.json), 'Morrison and Forrester' -> Morrison Foerster, 'Gray Area Foundation for the Arts' -> Grey Area, 'Sasha styles' -> Sasha Stiles, 'Josh Jasper Johns' -> Jasper Johns. Left as transcribed and flagged in details: 'copyright compatibility commitment' (likely Microsoft's Copilot copyright commitment), 'Mario Quan card', 'Stacy', the garbled name credited for the law-vs-culture framing, 'data' (probably Dada), 'guy in a cave' (probably cape). Garbled lines (Justin's children's ages, 'my wife at the last election', end-of-session quips about Adobe Acrobat and metadata) have medium or low confidence. Several numbers are hypothetical (karen's $40,000 buy-out, Justin's $500 cap) and are marked illustrative.",
+  "source_attribution": {
+    "citation": "Engelberg Center Live!, *GenAI & the Creativity Cycle: Fair remuneration of creators — Can AI be an answer?* (Sept. 27, 2023), https://eclive.engelberg.center/episodes/genai-the-creativity-cycle-fair-remuneration-of-creators-can-ai-be-an-answer-e0jNr8dU",
+    "source_url": "https://eclive.engelberg.center/episodes/genai-the-creativity-cycle-fair-remuneration-of-creators-can-ai-be-an-answer-e0jNr8dU",
+    "licence": "CC BY 4.0 International",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Knowledge items extracted from the transcript by claude-opus-5-5 on 2026-12-18: statements paraphrase, evidence quotes are verbatim. Not endorsed by the speakers or the publisher."
+  },
+  "items": [
+    {
+      "id": "2023-09-13_03_fair-remuneration#remuneration-sensitive-point",
+      "type": "concept",
+      "title": "Fair remuneration of creators is one of the sensitive points as generative AI takes a larger role",
+      "statement": "The moderator framed fair remuneration of creators as an incredibly important topic and possibly one of the sensitive points as generative AI takes a larger role in people's lives, work and society.",
+      "details": "'Jenny' in the transcript is 'GenAI' from context.",
+      "concepts": [
+        "creator-compensation",
+        "problem-framing"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Ami Bhatt (McKinsey & Co)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:00:59",
+          "kind": "speech",
+          "quote": "touches on maybe one of the sensitive points as Jenny is sort of takes a larger role"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#openai-ap-licensing-deal",
+      "type": "example",
+      "title": "OpenAI and the Associated Press: a one-to-one deal licensing an archive as LLM training data",
+      "statement": "Justin Haan said his work includes helping companies such as OpenAI negotiate a deal with the Associated Press to access its archival data for use as training data for machine learning models such as OpenAI's large language models. He called this one way to address the problem of paying for training data.",
+      "details": "Haan's own legal work as a technology-transactions lawyer at Morrison Foerster (transcribed 'Morrison and Forrester').",
+      "concepts": [
+        "training-data-licensing",
+        "training-data",
+        "large-language-models",
+        "content-licensing"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "law",
+        "deals"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "production",
+      "evidence_type": "production_experience",
+      "model_specificity": "not_stated",
+      "speaker": "Justin Haan (Morrison Foerster)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:02:41",
+          "kind": "speech",
+          "quote": "helping help companies like open AI, for example, negotiate a deal with the Associated Press to use a bunch of their archival data"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:02:41",
+          "kind": "speech",
+          "quote": "for use as training data for for machine learning models, like their large language models"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#one-to-one-licensing-does-not-scale",
+      "type": "limitation",
+      "title": "One-to-one training-data licensing deals don't scale: transaction costs are too high",
+      "statement": "Justin Haan said one-to-one licensing deals for training data do not scale across the entire internet, because the transaction costs are too high to do a deal with every potential content source.",
+      "concepts": [
+        "training-data-licensing",
+        "transaction-costs",
+        "scalability"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "law"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Justin Haan (Morrison Foerster)",
+      "links": [
+        {
+          "rel": "refines",
+          "to": "2023-09-13_03_fair-remuneration#openai-ap-licensing-deal"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:02:41",
+          "kind": "speech",
+          "quote": "it doesn't necessarily scale across the entirety of the internet, the transaction costs are just too high to try to do a deal with every, you know, potential content source"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#developers-rely-on-fair-use",
+      "type": "claim",
+      "title": "AI developers currently rely on copyright's fair use doctrine rather than licensing",
+      "statement": "Justin Haan said that, because licensing every source is impractical, developers of generative AI tools today rely on the fair use doctrine of copyright law. The moderator echoed that one-to-one licensing deals are acknowledged not to be sustainable.",
+      "details": "Second quote is the moderator (Ami Bhatt) restating the point.",
+      "concepts": [
+        "fair-use",
+        "training-data",
+        "us-copyright-law"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "law"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Justin Haan (Morrison Foerster)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_03_fair-remuneration#one-to-one-licensing-does-not-scale"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:02:41",
+          "kind": "speech",
+          "quote": "relying on the fair use doctrine of copyright law"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:13:01",
+          "kind": "speech",
+          "quote": "these one to one, sort of like licensing deals, but also acknowledge that it's not sustainable"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#values-beyond-compensation",
+      "type": "concept",
+      "title": "Creators' interests go beyond compensation: agency and attribution matter too",
+      "statement": "Justin Haan said the discussion should cover values beyond compensation alone, including the agency creators desire and seek, and the importance of attribution in many different communities.",
+      "concepts": [
+        "creator-agency",
+        "attribution",
+        "creator-compensation"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Justin Haan (Morrison Foerster)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:02:41",
+          "kind": "speech",
+          "quote": "values that play here beyond merely just kind of compensation, but also things like the agency that"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:02:41",
+          "kind": "speech",
+          "quote": "as well as the importance of attribution in many different communities"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#image-generation-with-kids",
+      "type": "example",
+      "title": "A non-artist parent using image-generation tools with young children to make fantastical images",
+      "statement": "Justin Haan, who described himself as not artistically talented, said it has been fun to use generative image-generation tools with his two young children to come up with fantastical ideas for images, things he would never have put pen to paper to create, and he wants to make sure that experience isn't lost.",
+      "details": "The children's ages are garbled in the transcript ('two kids or even five'); later he refers to 'an eight year old or a five year old'.",
+      "concepts": [
+        "image-generation-tools",
+        "creative-play",
+        "amateur-creativity"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "family"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "anecdote",
+      "model_specificity": "not_applicable",
+      "speaker": "Justin Haan (Morrison Foerster)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:02:41",
+          "kind": "speech",
+          "quote": "these image generation tools in particular, to to work with my, my two kids or even five"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:02:41",
+          "kind": "speech",
+          "quote": "We'd love to make sure that that's something that isn't lost."
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#kids-content-moderation-blocked",
+      "type": "example",
+      "title": "Content moderation in an image tool blocked what young children most wanted to draw",
+      "statement": "Justin Haan said one of the image-generation tools he uses with his children has content moderation, and what an eight- or five-year-old most wants to draw is often not permitted. He said this raised a discussion he did not talk through with them as well as he probably should have.",
+      "details": "What the children wanted to draw is garbled ('usually involves a bug or who'). He joked he had been preparing them for 'a life of being a prompt engineer'.",
+      "concepts": [
+        "content-moderation",
+        "image-generation-tools",
+        "ai-literacy"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "family",
+        "education"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "medium",
+      "maturity": "not_applicable",
+      "evidence_type": "anecdote",
+      "model_specificity": "not_stated",
+      "speaker": "Justin Haan (Morrison Foerster)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_03_fair-remuneration#image-generation-with-kids"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:29:09",
+          "kind": "speech",
+          "quote": "one of the tools we use has some sort of content moderation there"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:29:09",
+          "kind": "speech",
+          "quote": "if you ask an eight year old or a five year old really what they want to draw"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:29:09",
+          "kind": "speech",
+          "quote": "I don't know that I actually fully talk that through with them"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#grey-area-community-art-centre",
+      "type": "resource",
+      "title": "Grey Area: a small, DIY San Francisco art centre running exhibitions, an artist incubator and classes",
+      "statement": "Wade Wallerstein described Grey Area (transcribed 'Gray Area Foundation for the Arts') in San Francisco as operating more like a community art centre, doing everything DIY and being very small; besides exhibitions it runs an artist incubator and education classes.",
+      "details": "A non-profit describing itself; treated as vendor_claim per the schema's edge case.",
+      "concepts": [
+        "community-arts",
+        "artist-incubator",
+        "arts-education"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "organisations"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "vendor_claim",
+      "model_specificity": "not_applicable",
+      "speaker": "Wade Wallerstein (Grey Area)",
+      "url_source": "not_captured",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:05:08",
+          "kind": "speech",
+          "quote": "we operate a little bit more like a community art center. We do everything very DIY, and we're very small"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:05:08",
+          "kind": "speech",
+          "quote": "we also run an artist incubator"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#all-incubator-artists-use-genai",
+      "type": "claim",
+      "title": "Practically all artists in a community art incubator already use generative AI tools",
+      "statement": "Wade Wallerstein said he was extremely confident that 100% of the artists going through Grey Area's incubator and education classes already use generative AI tools, whatever they can find on the internet, and are being affected by it now.",
+      "concepts": [
+        "genai-adoption",
+        "artists",
+        "community-arts"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "art"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "numbers": [
+        {
+          "value": "100%",
+          "measures": "share of artists in Grey Area's incubator and classes already using generative AI tools (stated with confidence, not measured)",
+          "metric_type": "claimed"
+        }
+      ],
+      "maturity": "not_applicable",
+      "evidence_type": "production_experience",
+      "model_specificity": "not_applicable",
+      "speaker": "Wade Wallerstein (Grey Area)",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_03_fair-remuneration#grey-area-community-art-centre"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:05:08",
+          "kind": "speech",
+          "quote": "extremely confidently that 100% of the artists work going through our incubator"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:05:08",
+          "kind": "speech",
+          "quote": "the artists are already using this technology, they're putting their images out there, and they're being affected by it now"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#focus-on-what-is-implementable-now",
+      "type": "practice",
+      "title": "Focus on what is implementable now at community and user level, not only on the future",
+      "statement": "Wade Wallerstein said that, because artists are already using these tools and being affected now, his interest is not in the future but in what can be done right now at a community or user level, including onboarding small organisations and educational institutions and building infrastructure for artists at a larger, structural scale.",
+      "concepts": [
+        "pragmatism",
+        "community-level-action",
+        "arts-infrastructure"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Wade Wallerstein (Grey Area)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_03_fair-remuneration#all-incubator-artists-use-genai"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:05:08",
+          "kind": "speech",
+          "quote": "what can we do right now what's implementable right now at a community or like a user level"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:05:08",
+          "kind": "speech",
+          "quote": "develop and think about this kind of infrastructure for artists"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#educators-cannot-keep-up",
+      "type": "problem",
+      "title": "Educators can't keep up with the pace of generative AI change",
+      "statement": "Wade Wallerstein said the biggest hurdle to teaching people about generative AI is that the technology changes so fast that educators cannot keep up with developments; many colleagues without his specialist knowledge don't know where to start.",
+      "concepts": [
+        "ai-education",
+        "pace-of-change",
+        "educator-capacity"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "education"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Wade Wallerstein (Grey Area)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:05:08",
+          "kind": "speech",
+          "quote": "the technology is changing so fast that we on, you know, the educator side, can't keep up with with developments"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:22:37",
+          "kind": "speech",
+          "quote": "I have so many colleagues who are like, What the hell do I do with this"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#need-new-language",
+      "type": "claim",
+      "title": "Generative AI conversations need a whole new language; current terminology misleads",
+      "statement": "karen darricades said AI complicates matters such as fair use, the terminology used is often misused, and a whole new language is needed for some of these conversations.",
+      "details": "karen darricades has no speaker label; her turn starts at the inline marker 'karen darricades 6:51' inside Wade Wallerstein's block.",
+      "concepts": [
+        "terminology",
+        "public-discourse"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "karen darricades (CC Canada)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:05:08",
+          "kind": "speech",
+          "quote": "we need we need a whole new language for some of these conversations"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#drm-businessman-solution-lessig",
+      "type": "concept",
+      "title": "DRM as 'a businessman solution to a technology issue' (Larry Lessig): a parallel for AI",
+      "statement": "karen darricades drew a parallel between the generative AI situation and digital rights management, which she linked to the creation of Creative Commons, and quoted Creative Commons co-founder Larry Lessig as saying DRM is essentially a businessman solution to a technology issue.",
+      "details": "The link between DRM and the inception of Creative Commons is garbled ('YouTube was so so instrumental'). Quoting a public figure is labelled cited_research.",
+      "concepts": [
+        "digital-rights-management",
+        "creative-commons",
+        "technology-governance"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "legal-history"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "cited_research",
+      "model_specificity": "not_applicable",
+      "speaker": "karen darricades (CC Canada)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:05:08",
+          "kind": "speech",
+          "quote": "Larry Lessig, one of the founders, you know, has said image digital rights management is essentially a businessman solution to a technology issue"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#lawyer-solution-to-technology-issue",
+      "type": "claim",
+      "title": "Treating generative AI as a legal problem is 'a lawyer solution' to a more complicated technology issue",
+      "statement": "karen darricades said that, as with DRM, the field is missing the forest for the trees: it is in a 'lawyer solution environment' for what is a much more complicated technology issue.",
+      "concepts": [
+        "problem-framing",
+        "technology-governance",
+        "legal-instruments"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "karen darricades (CC Canada)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_03_fair-remuneration#drm-businessman-solution-lessig"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:05:08",
+          "kind": "speech",
+          "quote": "we're missing the forest for the trees, and we're kind of in a lawyer solution environment"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:05:08",
+          "kind": "speech",
+          "quote": "to a to a to a much more complicated technology issue"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#labour-contract-power-not-property",
+      "type": "concept",
+      "title": "Creator remuneration is about labour, contract law and power, not property and IP",
+      "statement": "karen darricades said that for her the issue is not property, IP and those kinds of rights, but labour, contract law and power.",
+      "concepts": [
+        "labour-rights",
+        "contract-law",
+        "power-dynamics",
+        "creator-compensation"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "labour"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "karen darricades (CC Canada)",
+      "links": [
+        {
+          "rel": "alternative_to",
+          "to": "2023-09-13_03_fair-remuneration#developers-rely-on-fair-use"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:05:08",
+          "kind": "speech",
+          "quote": "it's it's not about property, and IP and these kinds of rights, but really about labor and contract law, and power."
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#negotiating-power-differential",
+      "type": "problem",
+      "title": "Creators negotiate AI-era contracts from a weaker position than studios",
+      "statement": "karen darricades asked what power differential creatives negotiate their contracts from, arguing that people in desperate circumstances sign away rights while the other party knows how much value can be earned, and that creators are perpetually in that position.",
+      "concepts": [
+        "power-dynamics",
+        "contract-law",
+        "bargaining-power"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "labour"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "karen darricades (CC Canada)",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_03_fair-remuneration#labour-contract-power-not-property"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:05:08",
+          "kind": "speech",
+          "quote": "what is the power differential from which they are negotiating that?"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:05:08",
+          "kind": "speech",
+          "quote": "if I'm in a place of desperation, where at the point where I'm signing a contract with a studio"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#license-avatar-for-simultaneous-gigs",
+      "type": "concept",
+      "title": "Licensing one's digital self or avatar to perform several gigs at once could multiply a creator's income",
+      "statement": "karen darricades suggested that if she could license her digital self and avatar to do three performances at a time, that would be three times the gigs, and could liberate and expand income for creatives.",
+      "concepts": [
+        "digital-twin",
+        "avatar-licensing",
+        "creator-income"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "performers"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "numbers": [
+        {
+          "value": "3",
+          "measures": "simultaneous performances by a licensed avatar (illustrative), i.e. three times the gigs",
+          "metric_type": "illustrative"
+        }
+      ],
+      "maturity": "idea",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "karen darricades (CC Canada)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:05:08",
+          "kind": "speech",
+          "quote": "use my digital self and my avatar, and license it out and have it do doing three performances at a time? Wonderful, right, that's three times the gigs."
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#desperation-buyout-voice-avatar",
+      "type": "example",
+      "title": "Hypothetical: a desperate creator sells all voice and avatar rights for $40,000 while the studio expects millions",
+      "statement": "karen darricades gave a hypothetical: a creator in desperation signs with a studio and accepts $40,000 for all rights to their voice and avatar, perhaps to put a down payment on a home, while the studio knows millions of dollars can be earned from them.",
+      "concepts": [
+        "power-dynamics",
+        "voice-rights",
+        "avatar-licensing",
+        "contract-law"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "performers",
+        "labour"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "numbers": [
+        {
+          "value": "$40,000",
+          "measures": "hypothetical buy-out for all rights to a creator's voice and avatar",
+          "metric_type": "illustrative"
+        },
+        {
+          "value": "millions of dollars",
+          "measures": "value the studio could earn from the same rights (hypothetical)",
+          "metric_type": "illustrative"
+        }
+      ],
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "karen darricades (CC Canada)",
+      "caveats": [
+        "Fictional scenario"
+      ],
+      "links": [
+        {
+          "rel": "example_of",
+          "to": "2023-09-13_03_fair-remuneration#negotiating-power-differential"
+        },
+        {
+          "rel": "contradicts",
+          "to": "2023-09-13_03_fair-remuneration#license-avatar-for-simultaneous-gigs",
+          "note": "the same avatar licensing can expand income or strip rights, depending on bargaining power"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:05:08",
+          "kind": "speech",
+          "quote": "sure, I'll take $40,000 and give over all my rights to my voice and my avatar"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:05:08",
+          "kind": "speech",
+          "quote": "there's millions of millions and millions and millions of dollars that can be earned"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#hard-to-be-optimistic-about-power",
+      "type": "claim",
+      "title": "Knowing how power works makes it hard to be optimistic about where generative AI is going",
+      "statement": "karen darricades said that, knowing how power works, it is hard to be optimistic about where things are going for creators.",
+      "concepts": [
+        "power-dynamics",
+        "outlook"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "karen darricades (CC Canada)",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_03_fair-remuneration#labour-contract-power-not-property"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:05:08",
+          "kind": "speech",
+          "quote": "knowing how power works, it's kind of hard to be optimistic about where things are going."
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#smart-contracts-and-residuals",
+      "type": "pattern",
+      "title": "Pay artists twice: a livelihood while creating plus residuals from continuing value, e.g. via smart contracts",
+      "statement": "karen darricades proposed changing the parameters around contracts and labour and 'exercising new muscles', possibly with technology such as smart contracts, so artists are paid enough to pay rent while creating the work and also benefit from its continuing market value, through residuals or similar, as long as the product keeps creating value.",
+      "concepts": [
+        "smart-contracts",
+        "residuals",
+        "creator-compensation",
+        "contract-design"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "labour"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "idea",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "karen darricades (CC Canada)",
+      "links": [
+        {
+          "rel": "addresses",
+          "to": "2023-09-13_03_fair-remuneration#negotiating-power-differential"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:05:08",
+          "kind": "speech",
+          "quote": "exercise some new muscles that might involve technology, like smart contracts"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:05:08",
+          "kind": "speech",
+          "quote": "not only them having the ability to to have pay rent and to have normally livelihood when they're creating the work"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:05:08",
+          "kind": "speech",
+          "quote": "benefit from the market value or, you know, residuals"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#web-monetization-pennies-from-many",
+      "type": "concept",
+      "title": "Web monetization: 'pennies from the many' instead of large sums from collectors and patrons",
+      "statement": "karen darricades said she still hopes for the larger promise of the internet and global communities: web monetization and 'pennies from the many' rather than hundreds of thousands or millions from collectors and wealthy patrons, with technology helping creatives receive small, affordable amounts from mass audiences.",
+      "concepts": [
+        "web-monetization",
+        "micropayments",
+        "patronage",
+        "creator-income"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "idea",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "karen darricades (CC Canada)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:05:08",
+          "kind": "speech",
+          "quote": "web monetization and pennies from the many instead of, you know, hundreds of 1000s or millions from collectors and wealthy patrons"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:05:08",
+          "kind": "speech",
+          "quote": "how can technology help us receive, you know, little bit of money affordability for the audience's for the masses"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#hyper-human-sasha-stiles",
+      "type": "concept",
+      "title": "Machine learning algorithms are not anti-human but 'hyper human' (Sasha Stiles)",
+      "statement": "Carla Gannis opened with a quote from Sasha Stiles that machine learning algorithms are not anti-human but 'hyper human', and asked how artists and educators can harness them to grow as a culture and to know more about themselves as humans.",
+      "details": "Quoted from an event Sasha Stiles (transcribed 'Sasha styles') hosted; labelled cited_research as a relayed public remark.",
+      "concepts": [
+        "human-ai-relationship",
+        "ai-art",
+        "framing"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "art"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "cited_research",
+      "model_specificity": "not_applicable",
+      "speaker": "Carla Gannis (NYU)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:10:45",
+          "kind": "speech",
+          "quote": "they are not anti human, or machine learning algorithms. They're actually hyper human."
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:10:45",
+          "kind": "speech",
+          "quote": "Sasha styles of poet and artists and creative technologists"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#sasha-stiles-resource",
+      "type": "resource",
+      "title": "Sasha Stiles: poet, artist and creative technologist",
+      "statement": "Carla Gannis named Sasha Stiles, a poet, artist and creative technologist who was present at the symposium, as the source of the 'hyper human' framing of machine learning.",
+      "concepts": [
+        "ai-art",
+        "poetry"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "people"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "not_applicable",
+      "model_specificity": "not_applicable",
+      "speaker": "Carla Gannis (NYU)",
+      "url_source": "not_captured",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_03_fair-remuneration#hyper-human-sasha-stiles"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:10:45",
+          "kind": "speech",
+          "quote": "a quote from Sasha Stiles, and I'm so happy she's here"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#avatars-to-give-talks",
+      "type": "concept",
+      "title": "An artist imagines AI easing stage nerves and avatars giving talks for her",
+      "statement": "Carla Gannis said one thing she would like AI to do is help with nervousness when starting to speak on a panel, and that, since she works with many avatars, she had been thinking about harnessing them to give some of these talks for her.",
+      "details": "Said light-heartedly at the start of her introduction.",
+      "concepts": [
+        "avatars",
+        "digital-twin",
+        "human-ai-collaboration"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "art"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "idea",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Carla Gannis (NYU)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:10:45",
+          "kind": "speech",
+          "quote": "One thing I'd like AI to do is help with like nervousness when you're first starting to talk on a panel"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:10:45",
+          "kind": "speech",
+          "quote": "I was also thinking about ways to harness my avatars to get up here and do some of these talks"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#ai-frees-time-to-know-ourselves",
+      "type": "claim",
+      "title": "Generative AI expedites processes, which may free time for people to know more about themselves",
+      "statement": "Carla Gannis said her students in ideation and prototyping classes are using these tools and they expedite processes; since there is still so much people don't know about themselves and their relationship to nature, one fundamental win could be gaining time to know more about themselves.",
+      "concepts": [
+        "productivity",
+        "human-flourishing",
+        "ai-in-education"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "education"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Carla Gannis (NYU)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:10:45",
+          "kind": "speech",
+          "quote": "it actually expedites processes"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:10:45",
+          "kind": "speech",
+          "quote": "maybe there's one, like fundamental win in this is that we get time to know more of ourselves."
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#rhizomatic-perspectives",
+      "type": "claim",
+      "title": "Collaborating with emerging technologies lets artists approach problems from different, 'rhizomatic' perspectives",
+      "statement": "Carla Gannis, who said she has worked as an artist with emerging technologies for over 25 years, said that collaborating with them means looking at ways to solve problems from different, perhaps more 'rhizomatic', perspectives, which she finds exciting.",
+      "concepts": [
+        "human-ai-collaboration",
+        "creative-problem-solving",
+        "ai-art"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "art"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "numbers": [
+        {
+          "value": "over 25 years",
+          "measures": "Carla Gannis's experience as an artist working with emerging technologies",
+          "metric_type": "claimed"
+        }
+      ],
+      "maturity": "not_applicable",
+      "evidence_type": "production_experience",
+      "model_specificity": "not_applicable",
+      "speaker": "Carla Gannis (NYU)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:10:45",
+          "kind": "speech",
+          "quote": "I've been working as an artist with emerging technologies for over 25 years"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:10:45",
+          "kind": "speech",
+          "quote": "we are looking at resolutions or ways to solve problems from different perspectives. And for more, you know, rhizomatic perspectives"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#reject-dystopic-lens",
+      "type": "claim",
+      "title": "It has become popular to see AI through a dystopic lens; artists should hold on to optimism",
+      "statement": "Carla Gannis said it has become very popular to frame all of this through a dystopic lens, but as an educator and artist who approaches it poetically, creatively and philosophically she believes there are abundant possibilities and that people must hold on to optimism about what is possible.",
+      "concepts": [
+        "outlook",
+        "ai-narratives",
+        "optimism"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Carla Gannis (NYU)",
+      "links": [
+        {
+          "rel": "contradicts",
+          "to": "2023-09-13_03_fair-remuneration#hard-to-be-optimistic-about-power"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:10:45",
+          "kind": "speech",
+          "quote": "it has become very popular to posit all of this through a dystopic lens"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:10:45",
+          "kind": "speech",
+          "quote": "there are abundant possibilities here. And we have to still hold on to our optimism"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#what-remuneration-models-exist",
+      "type": "open_question",
+      "title": "What models of creator remuneration exist now, or should exist, for generative AI?",
+      "statement": "The moderator asked the panel to level-set on the different models of remuneration that exist now, starting from one-to-one licensing deals (acknowledged as not sustainable), and what other models are being seen or would be desirable.",
+      "concepts": [
+        "creator-compensation",
+        "business-models"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Ami Bhatt (McKinsey & Co)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:13:01",
+          "kind": "speech",
+          "quote": "we can just talk about sort of the different models of remuneration that exists right now"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#genai-speeds-ideation-labour",
+      "type": "practice",
+      "title": "Use image generators to speed up the labour-intensive ideation phase, leaving more time for creative problem solving",
+      "statement": "Carla Gannis said that in low-paying tech jobs much of the work goes into ideation; in her ideation and prototyping classes, students use generative image tools to expedite that labour, which gives them more time to creatively problem-solve because images are generated faster.",
+      "details": "From her own teaching at NYU Tandon; tools not named.",
+      "concepts": [
+        "ideation",
+        "prototyping",
+        "image-generation-tools",
+        "ai-in-education",
+        "productivity"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "education",
+        "design"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "production",
+      "evidence_type": "production_experience",
+      "model_specificity": "not_stated",
+      "speaker": "Carla Gannis (NYU)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:13:49",
+          "kind": "speech",
+          "quote": "for some of these low paying tech jobs, a lot of times a lot of work is put into the ideation process"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:13:49",
+          "kind": "speech",
+          "quote": "this is a way to expedite that labor"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:13:49",
+          "kind": "speech",
+          "quote": "it provides them time to maybe creatively problem solve more"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#ai-value-funds-universal-basic-income",
+      "type": "concept",
+      "title": "If AI creates economic value from everyone's cultural data, that value could fund a universal basic income",
+      "statement": "karen darricades proposed a larger vision: if AI systems create economic value from data that is largely arts and culture, and everyone feeds information into these datasets, the conversation becomes about culture rather than only artists, and harvesting some of that value could provide a kind of universal basic income.",
+      "details": "Her turn starts at the inline marker 'karen darricades 14:22' inside Carla Gannis's block. She mentions the 'liberation from labor' argument (machines do all the work) as the backdrop.",
+      "concepts": [
+        "universal-basic-income",
+        "data-dividend",
+        "collective-value",
+        "training-data"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "economics"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "idea",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "karen darricades (CC Canada)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:13:49",
+          "kind": "speech",
+          "quote": "if the AI systems are creating economic value"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:13:49",
+          "kind": "speech",
+          "quote": "this becomes a you know, conversation more about culture and less about artists because, of course, all of us are feeding information into these data sets."
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:13:49",
+          "kind": "speech",
+          "quote": "it has a massive potential, not only to, you know, give us a certain kind of universal basic income"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#global-south-pays-with-information",
+      "type": "claim",
+      "title": "People who can't pay for privacy, largely in the Global South, pay with their information and cultural capital",
+      "statement": "karen darricades said the Global South has been feeding much more information into these data systems because people there cannot pay for privacy; those who can't afford the paywall pay with their information and cultural capital, so redistributing AI value could massively shift global economic inequities.",
+      "concepts": [
+        "global-inequity",
+        "privacy",
+        "data-extraction",
+        "training-data"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "global-south",
+        "economics"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "karen darricades (CC Canada)",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_03_fair-remuneration#ai-value-funds-universal-basic-income"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:13:49",
+          "kind": "speech",
+          "quote": "Global South, in terms of who has actually been feeding a lot more information into these data systems, because they can't pay for privacy"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:13:49",
+          "kind": "speech",
+          "quote": "are paying with their, with their information and their cultural capital"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#western-payment-model-limits",
+      "type": "limitation",
+      "title": "'We take your story and pay you' is an overly Western model; many cultures don't see ideas as ownership",
+      "statement": "karen darricades cautioned that a model of 'we'll take your story and deposit money in your bank' is overly Western and simplified: many cultures don't see ideas as property or ownership, or simply don't consent to their culture being used that way at all.",
+      "concepts": [
+        "cultural-differences",
+        "consent",
+        "creator-compensation",
+        "intellectual-property"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "indigenous-knowledge"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "karen darricades (CC Canada)",
+      "links": [
+        {
+          "rel": "refines",
+          "to": "2023-09-13_03_fair-remuneration#ai-value-funds-universal-basic-income"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:13:49",
+          "kind": "speech",
+          "quote": "certainly is like overly Western and overly simplified"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:13:49",
+          "kind": "speech",
+          "quote": "we'll take your story, and we'll give you some, we're gonna deposit some money in your bank"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:13:49",
+          "kind": "speech",
+          "quote": "we just don't feel we don't want to consent to to that being used in that way"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#transparency-over-payment",
+      "type": "claim",
+      "title": "Artists worry more about where their images go than about getting paid",
+      "statement": "Wade Wallerstein said the concern he hears all the time from artists, more than getting paid, is knowing where their images are going and what is happening to them, or understanding why an image model produced a particular output.",
+      "details": "Based on what he hears from artists he works with.",
+      "concepts": [
+        "transparency",
+        "data-provenance",
+        "explainability",
+        "creator-control"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "art"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "anecdote",
+      "model_specificity": "not_applicable",
+      "speaker": "Wade Wallerstein (Grey Area)",
+      "links": [
+        {
+          "rel": "contradicts",
+          "to": "2023-09-13_03_fair-remuneration#labour-contract-power-not-property",
+          "note": "payment versus transparency as artists' main concern"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:16:43",
+          "kind": "speech",
+          "quote": "a concern that I hear all the time more so than getting paid is, knowing where my images are going and what's happening to them"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:16:43",
+          "kind": "speech",
+          "quote": "understanding why the output of a particular imaging model has produced that output"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#source-data-breakdown-for-outputs",
+      "type": "pattern",
+      "title": "Show a 'data breakdown' of the sources behind a generated image",
+      "statement": "Wade Wallerstein said he has heard several suggestions for a data breakdown that showcases some of the sources for a produced image and explains that back, so the obscurity around source becomes more transparent and people get more insight into what is happening behind an output.",
+      "details": "Suggestions he has heard; no proposer or implementation named.",
+      "concepts": [
+        "attribution",
+        "explainability",
+        "data-provenance",
+        "transparency"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "product-design"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "idea",
+      "evidence_type": "anecdote",
+      "model_specificity": "model_agnostic",
+      "speaker": "Wade Wallerstein (Grey Area)",
+      "links": [
+        {
+          "rel": "addresses",
+          "to": "2023-09-13_03_fair-remuneration#transparency-over-payment"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:16:43",
+          "kind": "speech",
+          "quote": "there could be a data breakdown, showcasing some of the sources for a produce image and kind of explaining that back"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#remix-culture-crucial",
+      "type": "claim",
+      "title": "Remix culture is crucial to contemporary internet culture and nobody wants AI to limit it",
+      "statement": "Wade Wallerstein said remix culture is a crucial part of contemporary internet culture; he does not see it going away or anyone wanting to use AI to limit it, but people crave understanding of how these image objects that shape culture are delineated.",
+      "concepts": [
+        "remix-culture",
+        "internet-culture"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "art"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Wade Wallerstein (Grey Area)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:16:43",
+          "kind": "speech",
+          "quote": "remix culture is such a crucial part of our contemporary culture, contemporary internet culture"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:16:43",
+          "kind": "speech",
+          "quote": "I don't see that going away, or anybody wanting to use AI to limit that"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#remix-connects-to-lineage",
+      "type": "concept",
+      "title": "Artistic remix always makes a connection to history or lineage, which AI models should carry forward",
+      "statement": "Wade Wallerstein said that artists in remix culture have shown it is not just appropriation: there is always some connection to the history or lineage, a historical point being made, and he hopes that can be brought into new models for this technology.",
+      "concepts": [
+        "remix-culture",
+        "lineage",
+        "attribution",
+        "art-history"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "art"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Wade Wallerstein (Grey Area)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_03_fair-remuneration#remix-culture-crucial"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:16:43",
+          "kind": "speech",
+          "quote": "there's always like some connection to the history or to the lineage"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:16:43",
+          "kind": "speech",
+          "quote": "I hope that yeah, we can bring that into into new contemporary models for for this technology"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#provenance-baseline-for-remuneration",
+      "type": "practice",
+      "title": "Any future remuneration model should start from a baseline picture of how an output was made and where it came from",
+      "statement": "Wade Wallerstein said that in any future remuneration model, a baseline should be a bigger picture of how an output is made and where it comes from, so that looking at an image people can understand that it looks the way it does because of a given source, and use the tools more effectively.",
+      "concepts": [
+        "data-provenance",
+        "transparency",
+        "creator-compensation"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Wade Wallerstein (Grey Area)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_03_fair-remuneration#source-data-breakdown-for-outputs"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:16:43",
+          "kind": "speech",
+          "quote": "in any future remuneration model that like I think is a baseline, we start to get a bigger picture of like, how this is being made, where it's coming from"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#fan-fiction-relies-on-fair-use",
+      "type": "example",
+      "title": "Fan fiction relies on fair use to repurpose mainstream culture without permission, especially for marginalised groups",
+      "statement": "Justin Haan said his wife wrote a paper in law school on fan fiction's reliance on fair use to repurpose elements of dominant mainstream media culture without permission, in particular for women and non-binary or gender-non-conforming people, which he has always found powerful.",
+      "details": "An unpublished paper by his wife (garbled 'my wife at the last election'); labelled cited_research as a relayed source.",
+      "concepts": [
+        "fan-fiction",
+        "fair-use",
+        "permissionless-reuse",
+        "marginalised-communities"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "law"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "cited_research",
+      "model_specificity": "not_applicable",
+      "speaker": "Justin Haan (Morrison Foerster)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:18:41",
+          "kind": "speech",
+          "quote": "she wrote a paper about the role of fan fiction, and its reliance on fair use"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:18:41",
+          "kind": "speech",
+          "quote": "in particular, for women and non binary or gender non conforming individuals"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#permissionless-reuse-vs-permissionless-training",
+      "type": "trade_off",
+      "title": "Valuing permissionless reuse (fan fiction, fair use) sits uneasily with LLMs trained without permission",
+      "statement": "Justin Haan said he strongly values fair use's ability to use works without seeking permission, as fan fiction does, but wrestles with squaring that with large language models trained largely without asking permission; he flagged it as an unresolved tension.",
+      "concepts": [
+        "fair-use",
+        "consent",
+        "training-data",
+        "permissionless-reuse"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "law"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Justin Haan (Morrison Foerster)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_03_fair-remuneration#fan-fiction-relies-on-fair-use"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:18:41",
+          "kind": "speech",
+          "quote": "I'm often just wrestling my own head with how to, you know how to square that with what we have here"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:18:41",
+          "kind": "speech",
+          "quote": "where you've got these large language models, where you know, permission was not thought"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#gptbot-robots-txt-opt-out",
+      "type": "tool",
+      "title": "GPTBot and robots.txt: OpenAI's crawler opt-out for website hosts",
+      "statement": "Justin Haan said companies are beginning to respect at least an opt-out: OpenAI released its GPTBot crawler (transcribed 'GPT bot'), and a website host can use the robots.txt standard to indicate it does not want to be scraped by that bot, which will be respected. Later he mentioned opt-outs from training on your data for future models.",
+      "details": "'robots dot txt' is robots.txt. Public company practice relayed by the speaker.",
+      "concepts": [
+        "opt-out",
+        "robots-txt",
+        "web-scraping",
+        "training-data"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "tools"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "production",
+      "evidence_type": "cited_research",
+      "model_specificity": "not_applicable",
+      "speaker": "Justin Haan (Morrison Foerster)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:18:41",
+          "kind": "speech",
+          "quote": "there are a number of steps companies are taking to begin to respect at least an opt out"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:18:41",
+          "kind": "speech",
+          "quote": "use this GPT bot which a user, which a website host can use it's robots dot txt standard to indicate that it does not want to be scraped"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:30:45",
+          "kind": "speech",
+          "quote": "having maybe like the opt out of not training on your data for future models"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#compulsory-licence-music-model",
+      "type": "pattern",
+      "title": "Compulsory licensing with statutory royalties (music model) as a template for AI training",
+      "statement": "Justin Haan said one of the few places he thinks copyright works best is the music compulsory licence: once a song is published, anyone can perform it, record it and sell copies without asking permission, and a back-end system pays statutory royalties to the publisher. He has considered how such a system might work for generative AI.",
+      "details": "The music compulsory licence itself is established law; applying it to AI is an idea.",
+      "concepts": [
+        "compulsory-licensing",
+        "statutory-royalties",
+        "creator-compensation",
+        "music-licensing"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "law"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "idea",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Justin Haan (Morrison Foerster)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:18:41",
+          "kind": "speech",
+          "quote": "one of the few instances where it works best is when there's something like a compulsory license in the music space"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:18:41",
+          "kind": "speech",
+          "quote": "I don't have to ask permission to do that"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:18:41",
+          "kind": "speech",
+          "quote": "there is a system on the back end where I'd have to pay statutory royalties"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#black-box-blocks-royalty-attribution",
+      "type": "limitation",
+      "title": "Black-box models can't say which works produced an output; asked to show their work, chatbots make something up",
+      "statement": "Justin Haan said a royalty system for AI isn't technically possible today because models are somewhat of a black box: you can ask a chatbot to show its work, and it will make something up rather than actually tell you how it produced the output.",
+      "concepts": [
+        "explainability",
+        "attribution",
+        "black-box-models",
+        "hallucination"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "model_agnostic",
+      "speaker": "Justin Haan (Morrison Foerster)",
+      "links": [
+        {
+          "rel": "refines",
+          "to": "2023-09-13_03_fair-remuneration#compulsory-licence-music-model"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:18:41",
+          "kind": "speech",
+          "quote": "the technology today isn't there to support that, because these things are somewhat of a black box"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:18:41",
+          "kind": "speech",
+          "quote": "you can ask the Chatbot, you know, show me your work? How did you do this? And we'll make something up."
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#style-imitation-not-compensated",
+      "type": "claim",
+      "title": "Humans painting in someone's style don't compensate that person, so style-based AI royalties may not be desirable",
+      "statement": "Justin Haan questioned whether a technology that attributed outputs for payment would even be a good thing, because in the real world, if he paints in the style of someone he has seen before, there is no mechanism by which that person is automatically compensated.",
+      "concepts": [
+        "artistic-style",
+        "creator-compensation",
+        "attribution"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Justin Haan (Morrison Foerster)",
+      "links": [
+        {
+          "rel": "refines",
+          "to": "2023-09-13_03_fair-remuneration#compulsory-licence-music-model"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:18:41",
+          "kind": "speech",
+          "quote": "if you were to be able to develop that technology, how would that be a good thing?"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:18:41",
+          "kind": "speech",
+          "quote": "if I paint in the style of someone that I've seen before, we don't, there's no mechanism by which that person automatically gets compensated"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#consent-and-knowledge-beyond-payment",
+      "type": "concept",
+      "title": "Remuneration includes consent and knowledge: 'I've been scraped, but am I in this generated content?'",
+      "statement": "The moderator said it helps to step away from pure payment: the discussion has touched on consent and knowledge, and the user experience of a creator who thinks they have been scraped but wants to know whether they actually fit into a given piece of generated content. She asked whether an education piece is needed for a better conversation.",
+      "details": "The moderator summarising earlier panellist remarks; 'consented to knowledge' is probably 'consent and knowledge'.",
+      "concepts": [
+        "consent",
+        "transparency",
+        "creator-experience",
+        "ai-education"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Ami Bhatt (McKinsey & Co)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:21:41",
+          "kind": "speech",
+          "quote": "step away from just pure like payment generation, I think we've touched on things like consented to knowledge"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:21:41",
+          "kind": "speech",
+          "quote": "okay, I think I've been scraped, but do I actually fit into this generated piece of content?"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:21:41",
+          "kind": "speech",
+          "quote": "do you think there's an education piece that needs to be brought in to allow for a better conversation?"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#users-lack-ml-basics",
+      "type": "problem",
+      "title": "Many people use generative models without a basic understanding of how machine learning works",
+      "statement": "Wade Wallerstein said many people use these models without a basic understanding of how machine learning works or that it is very iterative, and this is a huge learning curve for many people, including educators.",
+      "concepts": [
+        "ai-literacy",
+        "machine-learning",
+        "ai-education"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "education"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Wade Wallerstein (Grey Area)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:22:37",
+          "kind": "speech",
+          "quote": "a lot of folks are using these models without having just a basic understanding of how machine learning works"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#artists-patching-open-source-models",
+      "type": "claim",
+      "title": "Artists are stitching open-source code into their own models that even they don't fully understand",
+      "statement": "Wade Wallerstein said he sees artists finding bits of different open-source algorithms and code online and patching them together into their own models; he expects a proliferation of models whose workings neither viewers nor the artists who made them fully understand, with possible unintended consequences.",
+      "details": "From what he sees among the artists he works with.",
+      "concepts": [
+        "open-source-ai",
+        "custom-models",
+        "unintended-consequences",
+        "ai-art"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "art"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "anecdote",
+      "model_specificity": "not_applicable",
+      "speaker": "Wade Wallerstein (Grey Area)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:22:37",
+          "kind": "speech",
+          "quote": "they're starting to patch them together and make their own models"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:22:37",
+          "kind": "speech",
+          "quote": "The artists made them don't totally understand what they're doing. And there could be all different sorts of unintended consequences."
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#teach-baseline-empower-artists-to-build",
+      "type": "practice",
+      "title": "Teach artists a baseline of how the technology works and empower them to build models that suit them",
+      "statement": "Wade Wallerstein said the answer is to go back to a baseline of what the technology is and how it works, and to empower artists to understand it and use its components to build their own models that suit them best.",
+      "concepts": [
+        "ai-literacy",
+        "ai-education",
+        "artist-empowerment",
+        "custom-models"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "education"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Wade Wallerstein (Grey Area)",
+      "links": [
+        {
+          "rel": "addresses",
+          "to": "2023-09-13_03_fair-remuneration#users-lack-ml-basics"
+        },
+        {
+          "rel": "addresses",
+          "to": "2023-09-13_03_fair-remuneration#artists-patching-open-source-models"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:22:37",
+          "kind": "speech",
+          "quote": "going back to a baseline of like, what this technology is, how it works, and empowering artists to understand it"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#view-source-analogy",
+      "type": "example",
+      "title": "Teaching HTML via 'view source': seeing under the hood as a model for AI literacy",
+      "statement": "Carla Gannis said artists have long used proprietary applications, and the current situation reminded her of teaching HTML to students and showing them the view source of a web page, which was eye-opening because they saw under the hood.",
+      "details": "'revealed source' is probably 'view source'.",
+      "concepts": [
+        "ai-literacy",
+        "transparency",
+        "arts-education",
+        "html-view-source"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "education"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "anecdote",
+      "model_specificity": "not_applicable",
+      "speaker": "Carla Gannis (NYU)",
+      "links": [
+        {
+          "rel": "agrees_with",
+          "to": "2023-09-13_03_fair-remuneration#teach-baseline-empower-artists-to-build"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:24:11",
+          "kind": "speech",
+          "quote": "the early days of like teaching HTML to students and showing them revealed source on a web page"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:24:11",
+          "kind": "speech",
+          "quote": "seeing under the hood"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#xr-proprietary-apps-practice",
+      "type": "example",
+      "title": "An artist's XR, AR and VR work has long relied on proprietary apps",
+      "statement": "Carla Gannis said artists have been using proprietary applications for some time; she works in the XR space and has done many AR and VR projects using proprietary apps.",
+      "concepts": [
+        "proprietary-tools",
+        "extended-reality",
+        "ai-art"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "art"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "production",
+      "evidence_type": "production_experience",
+      "model_specificity": "not_applicable",
+      "speaker": "Carla Gannis (NYU)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:24:11",
+          "kind": "speech",
+          "quote": "I work in the XR space. And I've done lots of AR projects and VR projects using proprietary apps"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#reskilling-after-deskilling",
+      "type": "concept",
+      "title": "Re-skilling artists after a long period of de-skilling since conceptual art",
+      "statement": "Carla Gannis argued for re-skilling: the arts have seen de-skilling over the past hundred years with the rise of conceptual art and ideas, which remains important, but artists also need a fundamental understanding of what goes into these tools and what to expect coming out.",
+      "details": "'one more skilling' in the transcript is probably 're-skilling'.",
+      "concepts": [
+        "reskilling",
+        "deskilling",
+        "conceptual-art",
+        "ai-literacy"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "art",
+        "education"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Carla Gannis (NYU)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:24:11",
+          "kind": "speech",
+          "quote": "there has been at least in the arts over the past hundreds of years of kind of de skilling that we've seen rise with the rise of conceptual art"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:24:11",
+          "kind": "speech",
+          "quote": "some kind of fundamental understanding or comprehension of kind of what's going in and what to expect coming out"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#hybrid-pipelines-jasper-johns",
+      "type": "practice",
+      "title": "Hybrid pipelines: take something, do something to it, do something else to it (Jasper Johns)",
+      "statement": "Carla Gannis said she is excited by hybrid models in which artists and creative technologists work with one platform and mix the output with another and another, citing Jasper Johns's principle 'take something, do something to it, do something else to it', which she said has guided her work as a net artist, in remix culture and now with machine learning platforms.",
+      "details": "'Josh Jasper Johns' is Carla Gannis correcting herself mid-sentence.",
+      "concepts": [
+        "hybrid-workflows",
+        "tool-chaining",
+        "remix-culture",
+        "creative-process"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "art"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "production",
+      "evidence_type": "production_experience",
+      "model_specificity": "not_applicable",
+      "speaker": "Carla Gannis (NYU)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:24:11",
+          "kind": "speech",
+          "quote": "these hybrid models where artists or creative technologists are kind of working with one platform and then mixing it with another"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:24:11",
+          "kind": "speech",
+          "quote": "this Josh Jasper Johns, quote, this amazing, famous American artists take something, do something, do something else to it"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#serious-artists-not-prompt-and-post",
+      "type": "claim",
+      "title": "Serious AI art is not 'prompt and post'",
+      "statement": "karen darricades said more conversations are needed to show that the artists they know are not doing 'straight up prompt and post'; people playing with the new tool is wonderful, but that is not the work being discussed.",
+      "details": "Her turn starts at the inline marker 'karen darricades 25:51' inside Carla Gannis's block.",
+      "concepts": [
+        "ai-art",
+        "creative-process",
+        "public-perception"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "art"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "karen darricades (CC Canada)",
+      "links": [
+        {
+          "rel": "agrees_with",
+          "to": "2023-09-13_03_fair-remuneration#hybrid-pipelines-jasper-johns"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:24:11",
+          "kind": "speech",
+          "quote": "some straight up prompt, and post of that version"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:24:11",
+          "kind": "speech",
+          "quote": "that is not like the stuff that you're seeing"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#stop-saying-ai",
+      "type": "practice",
+      "title": "Stop saying 'AI': name the specific technique (algorithms, data mining, GANs, text-to-image prompts)",
+      "statement": "karen darricades said people need to stop saying 'AI', because there are many different kinds: the recommendation algorithms people already live with, data mining, GANs, text-to-image prompts and more; nuanced terms are needed.",
+      "concepts": [
+        "terminology",
+        "ai-literacy",
+        "gans",
+        "data-mining",
+        "algorithms"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "karen darricades (CC Canada)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_03_fair-remuneration#need-new-language"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:24:11",
+          "kind": "speech",
+          "quote": "I think we also need to stop saying AI"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:24:11",
+          "kind": "speech",
+          "quote": "then there's data mining, then there's GaNS, and there's prompts"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#language-an-eight-year-old-understands",
+      "type": "claim",
+      "title": "AI can only be shaped democratically if it is explained in language an eight-year-old understands",
+      "statement": "karen darricades said we need language that an eight-year-old or anybody can understand, because these systems cannot be built and shaped in any democratic or equitable sense unless many people are included in the conversation.",
+      "concepts": [
+        "ai-literacy",
+        "democratic-participation",
+        "plain-language"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "education"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "karen darricades (CC Canada)",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_03_fair-remuneration#stop-saying-ai"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:24:11",
+          "kind": "speech",
+          "quote": "find the language that an eight year old or that, you know, that anybody can understand"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:24:11",
+          "kind": "speech",
+          "quote": "we cannot build and shape these things in any kind of democratic or equitable sense."
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#public-doom-perception",
+      "type": "claim",
+      "title": "Many people believe AI is fine now but 'in two weeks we're all gonna die'",
+      "statement": "karen darricades said that what a lot of people think is that AI is fine right now but that in two weeks everyone is going to die; she said that is genuinely the conversation, and nuanced explanation is needed to counter it.",
+      "concepts": [
+        "public-perception",
+        "ai-narratives",
+        "ai-literacy"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "karen darricades (CC Canada)",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_03_fair-remuneration#language-an-eight-year-old-understands"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:24:11",
+          "kind": "speech",
+          "quote": "it's fine. But in two weeks, we're all gonna die. Because I mean, that's what a lot of people think"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#artists-vs-ai-dichotomy-distraction",
+      "type": "anti_pattern",
+      "title": "The 'artists against AI' dichotomy and lawsuits distract from educating about and shaping AI",
+      "statement": "karen darricades said the dichotomy being set up of artists against AI is super problematic and is creating all kinds of lawsuits, and that all of this distracts from actually educating people and shaping the technology.",
+      "concepts": [
+        "polarisation",
+        "litigation",
+        "ai-education",
+        "public-discourse"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy"
+      ],
+      "stance": "rejected",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "karen darricades (CC Canada)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:24:11",
+          "kind": "speech",
+          "quote": "the dichotomy that they're setting up with that, like artists against AI and stuff, which is super problematic"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:24:11",
+          "kind": "speech",
+          "quote": "all this stuff is distractions from actually educating and then shaping it"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#what-to-do-with-digital-abundance",
+      "type": "open_question",
+      "title": "After decades of archiving our digital abundance, what do we want to do with it?",
+      "statement": "karen darricades said society has a digital abundance: for the last 20 to 30 years people have been filing, archiving, naming and updating their digital lives, and now need thoughtful, inclusive conversations about what to do with all of it, other than ruining the planet by putting it in a cloud.",
+      "details": "Transcript reads 'last 2020 to 30 years', most likely '20 to 30 years'.",
+      "concepts": [
+        "digital-abundance",
+        "digital-archives",
+        "inclusive-governance",
+        "environmental-impact"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "medium",
+      "numbers": [
+        {
+          "value": "20 to 30 years",
+          "measures": "period over which people have been filing and archiving their digital lives",
+          "metric_type": "estimate"
+        }
+      ],
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "karen darricades (CC Canada)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:24:11",
+          "kind": "speech",
+          "quote": "Like we have an a digital abundance"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:24:11",
+          "kind": "speech",
+          "quote": "what not till we've been doing for last 2020 to 30 years is, you know, filing and archiving and naming"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:24:11",
+          "kind": "speech",
+          "quote": "really have thoughtful, inclusive conversations about what do we want to do with all this stuff?"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:24:11",
+          "kind": "speech",
+          "quote": "other than just like, ruining the planet, like putting it in a in a cloud?"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#recursive-learning-models-less-legible",
+      "type": "prediction",
+      "title": "Self-rewriting 'recursive learning' models built by artists will make AI increasingly less legible",
+      "statement": "Wade Wallerstein said text-to-image models are early baselines; he sees artists starting to build what he thinks are called recursive learning models, which teach and rewrite themselves, and expects systems to increase exponentially in complexity and decrease in legibility over time.",
+      "details": "He hedges on the term ('what I think they call'); 'increase in terms of degrees of legibility' is read from context as growing illegibility.",
+      "concepts": [
+        "recursive-learning",
+        "self-modifying-models",
+        "legibility",
+        "ai-art"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "art"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "medium",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_stated",
+      "speaker": "Wade Wallerstein (Grey Area)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:28:09",
+          "kind": "speech",
+          "quote": "text to image are such, like, early baselines"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:28:09",
+          "kind": "speech",
+          "quote": "what I think they call like a recursive learning model. So models that are teaching themselves rewriting themselves"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:28:09",
+          "kind": "speech",
+          "quote": "we're just going to exponentially increase in terms of degrees of legibility and complexity over time"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#predict-and-work-backwards",
+      "type": "practice",
+      "title": "With no clear path forward, predict what is coming and work backwards",
+      "statement": "Wade Wallerstein said he does not have a great way forward for increasingly complex models, but there must be a straight-line course to take knowing these steps are coming: predicting and then working backwards.",
+      "concepts": [
+        "foresight",
+        "backcasting",
+        "planning"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_stated",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Wade Wallerstein (Grey Area)",
+      "links": [
+        {
+          "rel": "addresses",
+          "to": "2023-09-13_03_fair-remuneration#recursive-learning-models-less-legible"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:28:09",
+          "kind": "speech",
+          "quote": "I don't necessarily have a like a great way forward"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:28:09",
+          "kind": "speech",
+          "quote": "Yeah, predicting and then working backwards."
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#law-policy-or-self-regulation",
+      "type": "open_question",
+      "title": "Is law, policy, company self-regulation, or a combination the right tool for creator remuneration?",
+      "statement": "The moderator asked the panel whether law is a helpful tool here, or policy, individual company approaches and self-regulation, or some combination.",
+      "concepts": [
+        "ai-governance",
+        "self-regulation",
+        "legal-instruments"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "ai-policy"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Ami Bhatt (McKinsey & Co)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:29:58",
+          "kind": "speech",
+          "quote": "law, policy, self regulation, what are combinations, maybe the way to think about this?"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#required-by-law-vs-promoted-by-culture",
+      "type": "concept",
+      "title": "Separate what law should require from what culture should promote",
+      "statement": "Justin Haan endorsed a framing he credited to a speaker from the previous day's discussion: distinguish what should be required by law from what should be promoted by culture.",
+      "details": "Credited to a speaker from the previous day whose name is garbled ('credit to your seen'); remark relayed from another session, so evidence_type not_stated.",
+      "concepts": [
+        "norms",
+        "legal-instruments",
+        "ai-governance"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "ai-policy"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "not_stated",
+      "model_specificity": "not_applicable",
+      "speaker": "Justin Haan (Morrison Foerster)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:30:45",
+          "kind": "speech",
+          "quote": "the difference or the importance between thinking about whether things should be required by law, or, you know, promoted by culture"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#living-artist-style-opt-out",
+      "type": "pattern",
+      "title": "Living-artist style opt-out: image tools stop processing 'in the style of [artist]' prompts on request",
+      "statement": "Justin Haan said almost all companies making image-generation tools will respect a living artist's request: if a user asks for something in the style of that artist and the artist has written in to opt out, the input is basically not processed by the algorithm.",
+      "details": "Example of culture/self-regulation rather than law; companies not named.",
+      "concepts": [
+        "opt-out",
+        "artistic-style",
+        "prompt-filtering",
+        "creator-control",
+        "image-generation-tools"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "product-design"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "production",
+      "evidence_type": "cited_research",
+      "model_specificity": "not_stated",
+      "speaker": "Justin Haan (Morrison Foerster)",
+      "links": [
+        {
+          "rel": "example_of",
+          "to": "2023-09-13_03_fair-remuneration#required-by-law-vs-promoted-by-culture"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:30:45",
+          "kind": "speech",
+          "quote": "almost all of them that make, you know, you mentioned generation tool, will respect artists requests"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:30:45",
+          "kind": "speech",
+          "quote": "respect an artist request, if a user says, you know, give me something in the style of blank living artists"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:30:45",
+          "kind": "speech",
+          "quote": "they can generally opt out so that that input is basically not processed by the algorithm"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#fan-works-make-models-robust",
+      "type": "claim",
+      "title": "Without alternative constructs from fan works, generative models would be less robust and default to dominant paradigms",
+      "statement": "Justin Haan relayed a point from a prior speaker, Stacy: generative AI models would be much less robust if they didn't take into account the alternative constructs proposed in fan works; a superhero would always be 'a guy in a cape' and could never be non-binary or anything other than the dominant paradigm.",
+      "details": "Relayed from a previous-day speaker ('Stacy'); 'somebody's unfinished work' in the transcript is probably 'fan works', and 'a guy in a cave' probably 'a guy in a cape'.",
+      "concepts": [
+        "fan-fiction",
+        "training-data-diversity",
+        "representation",
+        "model-robustness"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "medium",
+      "maturity": "not_applicable",
+      "evidence_type": "not_stated",
+      "model_specificity": "model_agnostic",
+      "speaker": "Justin Haan (Morrison Foerster)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_03_fair-remuneration#fan-fiction-relies-on-fair-use"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:30:45",
+          "kind": "speech",
+          "quote": "another one of the prior speakers, Stacy said yesterday"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:30:45",
+          "kind": "speech",
+          "quote": "we'd have a much less robust sort of generative AI model, if it didn't take into account any of the alternative constructs"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:30:45",
+          "kind": "speech",
+          "quote": "a superhero was always a guy in a cave, couldn't be someone non binary"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#law-jumping-in-too-early",
+      "type": "claim",
+      "title": "Law intervening too early could shut down fan-fiction-style reuse opportunities",
+      "statement": "Justin Haan said he would be concerned about law jumping in a little too early and shutting down opportunities such as the alternative constructs of fan works.",
+      "concepts": [
+        "regulatory-timing",
+        "fair-use",
+        "permissionless-reuse"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "ai-policy"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Justin Haan (Morrison Foerster)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_03_fair-remuneration#fan-works-make-models-robust"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:30:45",
+          "kind": "speech",
+          "quote": "I'd be concerned about law jumping in a little too early and shutting down those kinds of opportunities."
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#policy-cannot-keep-pace",
+      "type": "claim",
+      "title": "Policy will never keep pace with technological development and will always lag about 10 years",
+      "statement": "Wade Wallerstein, who worked in technology diplomacy for the Consulate General of Canada before Grey Area, said policy will never be able to keep up with the pace of technological development; former colleagues at the consulate still don't know what crypto is, and policy will always be about 10 years behind.",
+      "concepts": [
+        "regulatory-lag",
+        "pace-of-change",
+        "technology-diplomacy"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "ai-policy"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "numbers": [
+        {
+          "value": "10 years",
+          "measures": "how far policy is always behind technology",
+          "metric_type": "estimate"
+        }
+      ],
+      "maturity": "not_applicable",
+      "evidence_type": "production_experience",
+      "model_specificity": "not_applicable",
+      "speaker": "Wade Wallerstein (Grey Area)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:32:34",
+          "kind": "speech",
+          "quote": "prior to working in gray area, I worked for the Consul General of Canada, on technology diplomacy"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:32:34",
+          "kind": "speech",
+          "quote": "policy will never be able to keep up with the pace of the technological development"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:32:34",
+          "kind": "speech",
+          "quote": "they still don't know what crypto is"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:32:34",
+          "kind": "speech",
+          "quote": "that's always going to be like, 10 years behind"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#tech-companies-begging-for-regulation",
+      "type": "claim",
+      "title": "Tech companies asked governments to legislate them, to avoid retroactive liability",
+      "statement": "Wade Wallerstein said that in all his technology-diplomacy conversations, the number one thing tech companies said was that they were begging for policy ('Please legislate us'), because they don't want to be liable for things for which there was no rule until suddenly there is one.",
+      "details": "From his work in technology diplomacy at the Consulate General of Canada.",
+      "concepts": [
+        "regulatory-certainty",
+        "liability",
+        "self-regulation"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "ai-policy"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "production_experience",
+      "model_specificity": "not_applicable",
+      "speaker": "Wade Wallerstein (Grey Area)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:32:34",
+          "kind": "speech",
+          "quote": "they all were would were begging for policy from the government, they're like, Please legislate us"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:32:34",
+          "kind": "speech",
+          "quote": "they also don't want to be liable for things that haven't because there was no rule"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#baseline-policy-protocol-for-harm",
+      "type": "claim",
+      "title": "Even imperfect policy is needed as a benchmark so harmed artists have a protocol and legal foundation",
+      "statement": "Wade Wallerstein said he hopes for policy that at least sets a benchmark so that if something bad happens there is a protocol to follow; the stickiest situation is an artist who is misused with no precedent or legislation to act on. Even if imperfect and adjusted as it goes, he called that a reasonable way forward because the unintended consequences and extreme cases of harm are unknown.",
+      "concepts": [
+        "ai-regulation",
+        "iterative-policy",
+        "creator-protection",
+        "legal-recourse"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "ai-policy"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Wade Wallerstein (Grey Area)",
+      "links": [
+        {
+          "rel": "contradicts",
+          "to": "2023-09-13_03_fair-remuneration#law-jumping-in-too-early"
+        },
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_03_fair-remuneration#policy-cannot-keep-pace"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:32:34",
+          "kind": "speech",
+          "quote": "set a benchmark so that if something bad does happen, there is a protocol to follow"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:32:34",
+          "kind": "speech",
+          "quote": "there's no legal precedent, there's no legislation that they can use as like a foundation to take any kind of action"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:32:34",
+          "kind": "speech",
+          "quote": "So even if it's not perfect, like somebody earlier, they were talking about, you know, adjustments on either end"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#gatherings-as-crucial-as-policy",
+      "type": "claim",
+      "title": "Conversations and gatherings about ethics and inclusion matter as much as policy",
+      "statement": "Carla Gannis said that as much as policy, conversations like this symposium are crucial: people gathering to talk through ethics, diversity and inclusion.",
+      "concepts": [
+        "public-deliberation",
+        "ai-ethics",
+        "diversity-and-inclusion"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Carla Gannis (NYU)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:34:31",
+          "kind": "speech",
+          "quote": "as much as policies as conversations like this, I mean, this is really crucial that we are gathering"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#legislating-data-risks-homogeneity",
+      "type": "limitation",
+      "title": "Legislating which data can be used risks homogeneous, unrepresentative training data",
+      "statement": "Carla Gannis said that if legislation restricts what data or images can be used and the resulting data is very homogeneous, that is incredibly problematic.",
+      "concepts": [
+        "training-data-diversity",
+        "ai-regulation",
+        "representation",
+        "bias"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "ai-policy"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Carla Gannis (NYU)",
+      "links": [
+        {
+          "rel": "agrees_with",
+          "to": "2023-09-13_03_fair-remuneration#fan-works-make-models-robust"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:34:31",
+          "kind": "speech",
+          "quote": "we want to legislate what data is being used or what images are being used. But if it's really homogeneous, that's incredibly problematic"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#institutional-policy-paleolithic-pace",
+      "type": "problem",
+      "title": "Policy in companies and academia moves at a 'Paleolithic pace' while students already use LLMs",
+      "statement": "Carla Gannis said policy in corporations and academia often moves at a 'Paleolithic pace', while educators are already grappling with students turning in papers written using large language models.",
+      "concepts": [
+        "institutional-lag",
+        "academic-integrity",
+        "llms-in-education"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "education"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "anecdote",
+      "model_specificity": "not_applicable",
+      "speaker": "Carla Gannis (NYU)",
+      "links": [
+        {
+          "rel": "agrees_with",
+          "to": "2023-09-13_03_fair-remuneration#policy-cannot-keep-pace"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:34:31",
+          "kind": "speech",
+          "quote": "policy moves in corporations and also in academia at a Paleolithic pace"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:34:31",
+          "kind": "speech",
+          "quote": "students are turning in papers using large language models"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#humour-class-avatars-llm-comedy",
+      "type": "example",
+      "title": "'Humor makes us better storytellers': students build avatars, co-write comedy with LLMs and perform in metaverse spaces",
+      "statement": "Carla Gannis said she has turned to humour: in her class 'Humor makes us better storytellers', students make avatars, work with LLMs to come up with comedy routines and perform them in a metaverse space, so they can look at these technologies with a sense of humour.",
+      "concepts": [
+        "llms-in-education",
+        "avatars",
+        "metaverse",
+        "humour",
+        "storytelling"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "education"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "production",
+      "evidence_type": "production_experience",
+      "model_specificity": "not_stated",
+      "speaker": "Carla Gannis (NYU)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:34:31",
+          "kind": "speech",
+          "quote": "I teach this class humor makes us better storytellers"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:34:31",
+          "kind": "speech",
+          "quote": "make avatars and work with ll M's, and come up with comedy routines that they perform in Metaverse space"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#rigid-ethics-squeeze-out-subversion",
+      "type": "limitation",
+      "title": "Fixed ethics parameters can leave no room for creativity or the subversion artists are good at",
+      "statement": "Carla Gannis said that when people set fixed parameters for what the ethics are, there can be no room for creativity or subversion; artists are often very good at subverting these systems, and society learns from that where the trajectory forward lies.",
+      "concepts": [
+        "ai-ethics",
+        "subversion",
+        "creative-freedom"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "art"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Carla Gannis (NYU)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:34:31",
+          "kind": "speech",
+          "quote": "there's no room for the creativity or the subversion"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:34:31",
+          "kind": "speech",
+          "quote": "artists are really good at subverting these systems. And then we learn from that"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#institutions-slow-pandemic-example",
+      "type": "example",
+      "title": "Schools dismissed teaching online search until March 2020 forced them online overnight",
+      "statement": "karen darricades said that only about three years earlier, before the pandemic, schools dismissed her teaching of search as unimportant compared with the Dewey decimal system and the librarian, and objected to students making YouTube videos; two weeks later, in March 2020, they asked her to teach them to work at a computer.",
+      "details": "Her turn starts at the inline marker 'karen darricades 35:50' inside Carla Gannis's block.",
+      "concepts": [
+        "institutional-lag",
+        "digital-literacy",
+        "education-change"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "education"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "numbers": [
+        {
+          "value": "March 2020",
+          "measures": "when schools abruptly switched to computer-based teaching",
+          "metric_type": "claimed"
+        }
+      ],
+      "maturity": "not_applicable",
+      "evidence_type": "anecdote",
+      "model_specificity": "not_applicable",
+      "speaker": "karen darricades (CC Canada)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:34:31",
+          "kind": "speech",
+          "quote": "it's Dewey decimal, and it's the librarian"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:34:31",
+          "kind": "speech",
+          "quote": "two weeks later, March, you know, 2020, they're like, Oh, my God, you can teach us at a computer"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#tech-fast-and-unrepresentative-policy-more-representative",
+      "type": "claim",
+      "title": "Tech moves fast and is unrepresentative; policy is slower but more representative of the public",
+      "statement": "karen darricades said keeping up with tech is an impossible battle speed-wise, and the compounding problem is that tech is not inclusive or representative; policy, while slower, is at least somewhat more representative of the populace, which is why people want it.",
+      "concepts": [
+        "representation",
+        "ai-governance",
+        "regulatory-lag",
+        "diversity-and-inclusion"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "ai-policy"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "karen darricades (CC Canada)",
+      "links": [
+        {
+          "rel": "agrees_with",
+          "to": "2023-09-13_03_fair-remuneration#baseline-policy-protocol-for-harm"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:34:31",
+          "kind": "speech",
+          "quote": "not only does it move faster, but it's not inclusive, it's not representative"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:34:31",
+          "kind": "speech",
+          "quote": "I think it's an impossible battle speed wise, but the policy at least, is somewhat more representative of the populace"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#diverse-companies-ask-better-questions",
+      "type": "claim",
+      "title": "If tech companies looked more like the public inside, they would ask the right questions along the way",
+      "statement": "karen darricades said some policy should address not how AI is used but how these companies are composed: they would ask the right questions along the way if they looked different inside; instead outsiders must come in afterwards, and policy and companies end up like two vacuums yelling at each other too late.",
+      "concepts": [
+        "workforce-diversity",
+        "responsible-ai",
+        "ai-governance"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "ai-policy"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "karen darricades (CC Canada)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_03_fair-remuneration#tech-fast-and-unrepresentative-policy-more-representative"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:34:31",
+          "kind": "speech",
+          "quote": "some of the policies shouldn't necessarily address how AI is used, but just how these companies"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:34:31",
+          "kind": "speech",
+          "quote": "these companies wouldn't be asking these questions along the way, if they look different from inside"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#consent-culture-ways-of-being",
+      "type": "open_question",
+      "title": "Consent culture in a shareable, viral world still needs much work",
+      "statement": "karen darricades said larger issues such as consent culture offer opportunities to explore what it means to live in a world that is easily shareable, viral and duplicable, and that there is still much work to do on ways of being with each other.",
+      "concepts": [
+        "consent-culture",
+        "online-sharing",
+        "digital-ethics"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "karen darricades (CC Canada)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:34:31",
+          "kind": "speech",
+          "quote": "consent culture, you know, they're wonderful opportunities to really dive deeper into"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:34:31",
+          "kind": "speech",
+          "quote": "we still have so much work to do in terms of like ways of being with each other"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#fuzzy-and-techie-book",
+      "type": "resource",
+      "title": "Scott Hartley, 'The Fuzzy and the Techie': humanities people belong at the table with engineers",
+      "statement": "Carla Gannis cited the book 'The Fuzzy and the Techie' by VC Scott Hartley, whose premise is that 'fuzzy' people (poets, anthropologists, philosophers) need to be at the table alongside technologists. karen darricades agreed that the world needs more philosophers.",
+      "details": "This passage sits inside karen darricades's inline turn, but the speaker teaches at NYU's engineering school and addresses 'Karen', so it is attributed to Carla Gannis. The last quote is karen darricades (inline marker 39:08).",
+      "concepts": [
+        "interdisciplinarity",
+        "humanities",
+        "responsible-ai"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "books"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "inferred",
+      "confidence": "medium",
+      "maturity": "not_applicable",
+      "evidence_type": "cited_research",
+      "model_specificity": "not_applicable",
+      "speaker": "Carla Gannis (NYU)",
+      "url_source": "not_captured",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:38:11",
+          "kind": "speech",
+          "quote": "this VC, Scott Hartley. He wrote this book a few years ago"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:38:11",
+          "kind": "speech",
+          "quote": "it was called the fuzzy and the techie"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:38:11",
+          "kind": "speech",
+          "quote": "we need the fuzzy people to the people who are the poets, or the anthropologists or the philosophers"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:38:11",
+          "kind": "speech",
+          "quote": "does the world needs more philosophers?"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#interdisciplinary-table",
+      "type": "practice",
+      "title": "Put poets, writers, engineers and programmers at the same table for hard conversations about AI",
+      "statement": "Carla Gannis said that in NYU's Technology, Culture and Society department she is in conversation with poets, writers, engineers, creative technologists and programmers, all at the table together, on Zoom or in a metaverse space, having tough conversations, and that this sustains her.",
+      "details": "Attribution inferred as for the Scott Hartley passage.",
+      "concepts": [
+        "interdisciplinarity",
+        "collaboration",
+        "ai-education"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "education"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "inferred",
+      "confidence": "medium",
+      "maturity": "not_applicable",
+      "evidence_type": "production_experience",
+      "model_specificity": "not_applicable",
+      "speaker": "Carla Gannis (NYU)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_03_fair-remuneration#fuzzy-and-techie-book"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:38:11",
+          "kind": "speech",
+          "quote": "I am having conversations with poets and writers and engineers and creative technologists"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:38:11",
+          "kind": "speech",
+          "quote": "we're all at the table together"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#q-one-step-above-policy",
+      "type": "open_question",
+      "title": "Audience: treating policy as the minimum bar, what should companies do one step above it for creators?",
+      "statement": "An audience member who had worked with a large tech company on responsible innovation principles recalled the idea that policy standards should be the minimum bar to step above, and asked what one step above policy the panel would like companies or developers to take for creator remuneration.",
+      "details": "Unlabelled turn after the moderator opened Q&A; 'regeneration' is probably 'remuneration'.",
+      "concepts": [
+        "responsible-innovation",
+        "self-regulation",
+        "creator-compensation"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "audience",
+      "confidence": "medium",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Audience member",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:39:29",
+          "kind": "speech",
+          "quote": "standards of policy should be like the minimum bar and we should seek to you know, step above it"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:39:29",
+          "kind": "speech",
+          "quote": "What's maybe one step above that you would like to see for regeneration and creators"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#map-the-roots-transparency",
+      "type": "practice",
+      "title": "Use the technology itself to give context and consent: show a map of where an output's roots come from",
+      "statement": "Answering the 'one step above policy' question, karen darricades said technologists should use the technology to make things more transparent, giving context and consent: 'Could we have a map? Can we see the roots?' She assumed it is possible but said it is not where the energy is, and wished technologists would spend time on it.",
+      "details": "Her answer starts at the inline marker 'karen darricades 40:05'.",
+      "concepts": [
+        "transparency",
+        "data-provenance",
+        "consent",
+        "attribution"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "product-design"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "idea",
+      "evidence_type": "opinion",
+      "model_specificity": "model_agnostic",
+      "speaker": "karen darricades (CC Canada)",
+      "links": [
+        {
+          "rel": "addresses",
+          "to": "2023-09-13_03_fair-remuneration#q-one-step-above-policy"
+        },
+        {
+          "rel": "agrees_with",
+          "to": "2023-09-13_03_fair-remuneration#source-data-breakdown-for-outputs"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:39:29",
+          "kind": "speech",
+          "quote": "making it more transparent to like, giving the context and giving the client consent"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:39:29",
+          "kind": "speech",
+          "quote": "I'm assuming it's possible. It's just not where the energy is."
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:39:29",
+          "kind": "speech",
+          "quote": "Could we have a map? Can we see the roots? Can we see where it came from?"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#short-format-credits-impractical",
+      "type": "problem",
+      "title": "Full credits don't fit shareable short formats like a five-second GIF; there is no colloquial shorthand",
+      "statement": "karen darricades said she makes five-second GIFs from public-domain and Commons images, and that full credits don't suit that shareable format: unlike a bibliography, there is no colloquial shorthand for crediting sources.",
+      "details": "'gift' is 'GIF' and 'the comments' is 'the commons' from context.",
+      "concepts": [
+        "attribution",
+        "credit-formats",
+        "public-domain",
+        "gifs"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "open-licensing"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "anecdote",
+      "model_specificity": "not_applicable",
+      "speaker": "karen darricades (CC Canada)",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_03_fair-remuneration#map-the-roots-transparency"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:39:29",
+          "kind": "speech",
+          "quote": "you're making a five second gift"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:39:29",
+          "kind": "speech",
+          "quote": "So I use that from the comments in the public domain."
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:39:29",
+          "kind": "speech",
+          "quote": "it's not like bibliography you know, there's no kind of colloquial shorthand"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#attribute-model-builders-labour",
+      "type": "practice",
+      "title": "Make visible who built the models: attribute the labour behind AI tools",
+      "statement": "Wade Wallerstein said he is always curious about who wrote and worked on the models, and would like the labour that goes into building these tools to be more available, public or noted, as a baseline kind of attribution outside the nitty-gritty.",
+      "concepts": [
+        "attribution",
+        "labour-visibility",
+        "model-documentation"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "idea",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Wade Wallerstein (Grey Area)",
+      "links": [
+        {
+          "rel": "addresses",
+          "to": "2023-09-13_03_fair-remuneration#q-one-step-above-policy"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:41:04",
+          "kind": "speech",
+          "quote": "I am always curious about who like wrote the models who worked on them"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:41:04",
+          "kind": "speech",
+          "quote": "there's a little bit of attribution that is maybe even like, outside of like the nitty gritty"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#sign-works-with-software-used",
+      "type": "practice",
+      "title": "Credit the tools: sign digital artworks with the applications used, challenging the 'genius myth'",
+      "statement": "Carla Gannis said that when she began making digital work she signed each piece not only with her name but with the applications used, because she was thinking about attribution and wanted to challenge the art world's 'genius myth' of a sole creator, in favour of transparency about the 'hive mind' of people involved in creative processes.",
+      "concepts": [
+        "attribution",
+        "tool-credit",
+        "genius-myth",
+        "collective-authorship"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "art"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "production",
+      "evidence_type": "production_experience",
+      "model_specificity": "not_applicable",
+      "speaker": "Carla Gannis (NYU)",
+      "links": [
+        {
+          "rel": "agrees_with",
+          "to": "2023-09-13_03_fair-remuneration#attribute-model-builders-labour"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:41:31",
+          "kind": "speech",
+          "quote": "I wouldn't just sign it with my name, I'd sign it with, you know, the different applications that use"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:41:31",
+          "kind": "speech",
+          "quote": "I was also trying to challenge this genius myth that definitely is perpetuated in the art world"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:41:31",
+          "kind": "speech",
+          "quote": "we all speak of, you know, the hive mind today"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#invent-future-job-titles",
+      "type": "practice",
+      "title": "Speculative-design exercise: have students invent job titles for themselves that don't exist yet",
+      "statement": "Carla Gannis said she asks students to create titles for themselves that don't exist yet, as speculative design, to build an innovative thinking process about what role they could produce for themselves, and asked how companies could encourage that more, for example in education.",
+      "concepts": [
+        "speculative-design",
+        "future-of-work",
+        "career-development",
+        "arts-education"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "education"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "production",
+      "evidence_type": "production_experience",
+      "model_specificity": "not_applicable",
+      "speaker": "Carla Gannis (NYU)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:41:31",
+          "kind": "speech",
+          "quote": "creating titles for themselves that don't exist yet"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:41:31",
+          "kind": "speech",
+          "quote": "I work in the realm of speculative design"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:41:31",
+          "kind": "speech",
+          "quote": "how could companies actually encourage that more"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#pay-ai-collaborators-for-environment",
+      "type": "concept",
+      "title": "Platform and pay people who collaborate with AI models to work on the environment, not just entertainment",
+      "statement": "Carla Gannis suggested that instead of focusing on entertainment, companies could platform, celebrate and pay the people who collaborate with machine learning models for work on the environment and saving our species; she said the planet will be just fine, but the question is our species and the creativity humanity has amassed.",
+      "concepts": [
+        "creator-compensation",
+        "climate",
+        "human-ai-collaboration",
+        "purpose"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "idea",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Carla Gannis (NYU)",
+      "links": [
+        {
+          "rel": "addresses",
+          "to": "2023-09-13_03_fair-remuneration#q-one-step-above-policy"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:41:31",
+          "kind": "speech",
+          "quote": "platform, the people who are collaborating with these models, and really celebrate, but also pay them for doing things for our environment"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:41:31",
+          "kind": "speech",
+          "quote": "I think the planet is going to be just fine. But what about our species"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#q-microsoft-indemnity",
+      "type": "open_question",
+      "title": "Audience: is Microsoft's copyright-infringement indemnity for commercial customers a good model?",
+      "statement": "An audience member noted that Microsoft, which owns GitHub, had just announced it would take liability for copyright infringement for commercial clients, with many qualifiers; they wondered whether it was a cynical cost-benefit move given little infringement in GitHub code output, and whether it is a good model for pipelines such as ChatGPT text or text-to-image generation.",
+      "details": "'chat, GBT' is ChatGPT. GitHub and ChatGPT were named by the questioner.",
+      "concepts": [
+        "indemnification",
+        "copyright-liability",
+        "enterprise-ai"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "law"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "audience",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Audience member",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:43:33",
+          "kind": "speech",
+          "quote": "Microsoft, I think, who owns GitHub is taking liability or like owning all the liability for any copyright infringement? For commercial clients"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:43:33",
+          "kind": "speech",
+          "quote": "Are they just doing this? Because through GitHub, they already would have been liable"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:43:33",
+          "kind": "speech",
+          "quote": "with chat, GBT, you're producing text"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#microsoft-copilot-copyright-commitment",
+      "type": "resource",
+      "title": "Microsoft's Copilot copyright commitment: indemnity for commercial customers across all 'Copilot' products",
+      "statement": "Justin Haan identified the offer as Microsoft's copyright commitment for Copilot (transcribed 'copyright compatibility commitment'), noting Microsoft labels everything Copilot, so it is not just for code.",
+      "details": "Name as transcribed and hedged ('I think'); the official name is not confirmed by the material.",
+      "concepts": [
+        "indemnification",
+        "copyright-liability",
+        "enterprise-ai"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "law",
+        "vendors"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "medium",
+      "maturity": "production",
+      "evidence_type": "cited_research",
+      "model_specificity": "not_applicable",
+      "speaker": "Justin Haan (Morrison Foerster)",
+      "url_source": "not_captured",
+      "links": [
+        {
+          "rel": "addresses",
+          "to": "2023-09-13_03_fair-remuneration#q-microsoft-indemnity"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:44:50",
+          "kind": "speech",
+          "quote": "it's called the copyright compatibility commitment, I think and it's for co pilot, which they've labeled everything is co pilot. So it's not just for code."
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#indemnity-as-commercial-necessity",
+      "type": "claim",
+      "title": "Vendors offer copyright indemnity out of commercial necessity: risk-averse enterprises fear copyright uncertainty",
+      "statement": "Justin Haan said Microsoft is offering the indemnity because risk-averse businesses are very fearful of using these powerful tools given the uncertainty in the copyright landscape and whether fair use will apply; the move is a commercial necessity to counter fear, uncertainty and doubt.",
+      "details": "From his experience advising businesses ('something I've seen in the business world enterprise world').",
+      "concepts": [
+        "indemnification",
+        "enterprise-adoption",
+        "legal-uncertainty",
+        "risk-management"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "law"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "production_experience",
+      "model_specificity": "not_applicable",
+      "speaker": "Justin Haan (Morrison Foerster)",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_03_fair-remuneration#microsoft-copilot-copyright-commitment"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:44:50",
+          "kind": "speech",
+          "quote": "businesses that are risk averse, are very fearful of using these tools, because of the risk and the uncertainty around the copyright landscape"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:44:50",
+          "kind": "speech",
+          "quote": "they're really doing it just because of a commercial necessity"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:44:50",
+          "kind": "speech",
+          "quote": "there's just an incredible amount of fear, uncertainty and doubt about that"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#indemnity-conditions-output-filter",
+      "type": "limitation",
+      "title": "Indemnity conditions: enable an output filter checked against training data, and don't knowingly seek or use infringing output",
+      "statement": "Justin Haan said the commitment has more caveats than the questioner listed: customers must enable a filter that checks generated outputs against the training data set and suppresses matches; there is no indemnity if the user deliberately prompts for infringing material or knowingly uses an output they know to be infringing.",
+      "details": "'if there's a magic won't surface that' is 'if there's a match it won't surface that'.",
+      "concepts": [
+        "indemnification",
+        "output-filtering",
+        "training-data-matching",
+        "guardrails"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "law"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "production",
+      "evidence_type": "cited_research",
+      "model_specificity": "not_applicable",
+      "speaker": "Justin Haan (Morrison Foerster)",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_03_fair-remuneration#microsoft-copilot-copyright-commitment"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:44:50",
+          "kind": "speech",
+          "quote": "you have to enable a filter that will check Microsoft will check the outputs that are generated by something like co pilot against the training data set"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:44:50",
+          "kind": "speech",
+          "quote": "you also have to not deliberately put in an input that is, if you note or requesting infringing information"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:44:50",
+          "kind": "speech",
+          "quote": "or you get an output that you know, to be infringing, they also won't indemnify you for that"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#indemnity-liability-cap",
+      "type": "limitation",
+      "title": "A copyright indemnity may carry a dollar liability cap, likely tied to the cost of services procured",
+      "statement": "Justin Haan said the full policy had not yet been released (he understood it would go live on 1 October 2023) and it may be subject to a dollar liability cap; a cap of $500 would not be very helpful, and more likely the cap would be the cost of the services procured from Microsoft.",
+      "details": "He said he had not memorised the terms; the cap is speculative.",
+      "concepts": [
+        "indemnification",
+        "liability-cap",
+        "contract-terms"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "law"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "medium",
+      "numbers": [
+        {
+          "value": "$500",
+          "measures": "hypothetical liability cap used to illustrate an unhelpful cap",
+          "metric_type": "illustrative"
+        },
+        {
+          "value": "October 1 (2023)",
+          "measures": "date the full Microsoft policy was said to go live",
+          "metric_type": "claimed"
+        }
+      ],
+      "maturity": "not_applicable",
+      "evidence_type": "cited_research",
+      "model_specificity": "not_applicable",
+      "speaker": "Justin Haan (Morrison Foerster)",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_03_fair-remuneration#microsoft-copilot-copyright-commitment"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:44:50",
+          "kind": "speech",
+          "quote": "the full policy hasn't been released yet. I understand it goes live October 1"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:44:50",
+          "kind": "speech",
+          "quote": "it may be subject to some sort of dollar liability cap. So if you get all that up to $500, that's not very helpful."
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:44:50",
+          "kind": "speech",
+          "quote": "It may be more likely, you know, the cost of the services you procured from them."
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#q-ai-amplifies-misinformation",
+      "type": "open_question",
+      "title": "Audience: AI hyper-amplifies misinformation and art replication; can it be regulated at all?",
+      "statement": "An audience member said AI amplifies misinformation and disinformation and its advance will hyper-amplify it; in art, one can generate a sunrise in the style of Leonardo da Vinci, convert an image to text and regenerate it as another image, with nobody owning copyright. They asked how to deal with this and whether it can be regulated at all.",
+      "concepts": [
+        "misinformation",
+        "disinformation",
+        "ai-regulation",
+        "image-to-text"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "audience",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Audience member",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:46:52",
+          "kind": "speech",
+          "quote": "AI only serves to amplify it. And the advancement of AI is going to hyper amplify it"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:46:52",
+          "kind": "speech",
+          "quote": "reading the art and converting it to a text and then regenerating it into another image"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:46:52",
+          "kind": "speech",
+          "quote": "Do you can you even regulate it?"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#art-playful-misinformation-absurd",
+      "type": "concept",
+      "title": "Art can use 'misinformation' playfully: early-20th-century artists turned to the absurd to see the world anew",
+      "statement": "Carla Gannis said art sometimes plays with misinformation: at the start of the 20th century, around the First World War, artists who could not make sense of the world turned to the absurd, not nefariously but to look at the world through a different lens; done that way, it can open eyes to new perspectives.",
+      "details": "The movement is transcribed 'data'; probably Dada, not confirmed by the material.",
+      "concepts": [
+        "absurdism",
+        "art-history",
+        "misinformation",
+        "perspective-shifting"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "art"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "medium",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Carla Gannis (NYU)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:47:59",
+          "kind": "speech",
+          "quote": "art sometimes playfully, deals with misinformation"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:47:59",
+          "kind": "speech",
+          "quote": "several movements beginning with data"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:47:59",
+          "kind": "speech",
+          "quote": "it was our first World War. And so they turned to the absurd"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:47:59",
+          "kind": "speech",
+          "quote": "looking at the world from a different lens"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#election-disinformation-scarier",
+      "type": "claim",
+      "title": "Disinformation campaigns affecting elections are the scarier case",
+      "statement": "Carla Gannis distinguished playful artistic misinformation from disinformation campaigns that affect elections, which she said are scarier and have been seen across social media platforms for several years.",
+      "concepts": [
+        "disinformation",
+        "elections",
+        "social-media"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Carla Gannis (NYU)",
+      "links": [
+        {
+          "rel": "refines",
+          "to": "2023-09-13_03_fair-remuneration#art-playful-misinformation-absurd"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:47:59",
+          "kind": "speech",
+          "quote": "in terms of how we can regulate disinformation campaigns that like, affect elections, that stuff gets scarier"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#canny-sensibility-train-film",
+      "type": "prediction",
+      "title": "People may develop a 'canny sensibility' for fakes, as audiences learned the early train film wasn't real",
+      "statement": "Carla Gannis recalled the anecdote of early cinema audiences thinking a grainy black-and-white film of an oncoming train was real; today we would know it wasn't. She hopes people will develop a 'canny sensibility' to detect fake or untrue media more easily, while allowing she may be overly optimistic.",
+      "concepts": [
+        "deepfake-detection",
+        "media-literacy",
+        "historical-analogy"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Carla Gannis (NYU)",
+      "caveats": [
+        "Speaker says she may be overly optimistic"
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:47:59",
+          "kind": "speech",
+          "quote": "there's this anecdote about people being in a theater and the train is coming towards them"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:47:59",
+          "kind": "speech",
+          "quote": "I think we have a canny sensibility to start to learn and detect"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:47:59",
+          "kind": "speech",
+          "quote": "Maybe I'm overly optimistic"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#media-literacy-defence",
+      "type": "practice",
+      "title": "Media and digital literacy, and understanding how media are constructed, as the defence against fakes",
+      "statement": "karen darricades answered the misinformation question with media literacy and digital literacy: fakes get better and harder to detect, but people can also get better at understanding; it is all about transparency, understanding how these systems work and how media are constructed so people can distinguish them.",
+      "details": "Her turn starts at the inline marker 'karen darricades 49:55'.",
+      "concepts": [
+        "media-literacy",
+        "digital-literacy",
+        "deepfake-detection",
+        "transparency"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "education"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "karen darricades (CC Canada)",
+      "links": [
+        {
+          "rel": "addresses",
+          "to": "2023-09-13_03_fair-remuneration#q-ai-amplifies-misinformation"
+        },
+        {
+          "rel": "agrees_with",
+          "to": "2023-09-13_03_fair-remuneration#canny-sensibility-train-film"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:47:59",
+          "kind": "speech",
+          "quote": "media literacy, media literacy, digital literacy"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:47:59",
+          "kind": "speech",
+          "quote": "these things become better and better and more difficult to detect. But they are, we can also get better and better at understanding."
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:47:59",
+          "kind": "speech",
+          "quote": "it's all about transparency, like understanding how these systems work, understanding how these media are constructs"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#older-people-share-more-fake-news",
+      "type": "claim",
+      "title": "People over 65 are more likely to share fake news",
+      "statement": "karen darricades said people over 65 are more likely to share fake news.",
+      "details": "No source given.",
+      "concepts": [
+        "misinformation",
+        "age",
+        "media-literacy"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "numbers": [
+        {
+          "value": "65",
+          "measures": "age above which people are more likely to share fake news",
+          "metric_type": "claimed"
+        }
+      ],
+      "maturity": "not_applicable",
+      "evidence_type": "not_stated",
+      "model_specificity": "not_applicable",
+      "speaker": "karen darricades (CC Canada)",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_03_fair-remuneration#media-literacy-defence"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:47:59",
+          "kind": "speech",
+          "quote": "people over 65 are more likely to share fake news"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#mother-musk-deepfakes",
+      "type": "example",
+      "title": "A parent fooled by obviously unsynced Elon Musk deepfake shopping videos",
+      "statement": "karen darricades said her mother had been worried that Elon Musk was trying to get her to shop online; karen's own phone then started showing her the same videos, which were obvious deepfakes that were not properly synced, yet her mother, though aware deepfakes exist, didn't seem to notice.",
+      "details": "She attributed the videos reaching her phone to 'the Internet of Things'.",
+      "concepts": [
+        "deepfakes",
+        "scams",
+        "media-literacy"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "anecdote",
+      "model_specificity": "not_applicable",
+      "speaker": "karen darricades (CC Canada)",
+      "links": [
+        {
+          "rel": "example_of",
+          "to": "2023-09-13_03_fair-remuneration#media-literacy-defence"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:47:59",
+          "kind": "speech",
+          "quote": "my mother's been worried lately that Elon Musk is trying to get her to do some shopping online"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:47:59",
+          "kind": "speech",
+          "quote": "my phone is now sending me the videos that she's been seeing"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:47:59",
+          "kind": "speech",
+          "quote": "doesn't seem to see that it's like it's not synced properly"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#traditional-art-authentication",
+      "type": "concept",
+      "title": "Traditional art authentication: paper contracts, stamps, seals and physical marks accompany the work",
+      "statement": "Wade Wallerstein said the traditional art world authenticates works with a paper contract that accompanies the artwork plus special stamps, seals and physical marks on paintings and prints.",
+      "details": "Answering karen darricades's question whether the audience question was about provenance of real artworks.",
+      "concepts": [
+        "provenance",
+        "authentication",
+        "art-market"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "art"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "production",
+      "evidence_type": "production_experience",
+      "model_specificity": "not_applicable",
+      "speaker": "Wade Wallerstein (Grey Area)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:51:11",
+          "kind": "speech",
+          "quote": "we write a paper contract that accompanies the work of art, there are special stamp seals, physical marks"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#blockchain-provenance-tokens",
+      "type": "tool",
+      "title": "Blockchain provenance and authenticity tokens for physical and digital artworks, independent of NFT sales",
+      "statement": "Wade Wallerstein said people such as 'Mario Quan card' (as transcribed) use blockchain for verification, provenance and authenticity tracking, creating provenance and authenticity tokens attached to physical objects or digital assets, independent of NFT sales or the crypto market. He said they are imperfect and there are ways around them, but many in the museological authentication space actively use them.",
+      "details": "Person's name as transcribed, not confirmed.",
+      "concepts": [
+        "blockchain",
+        "provenance",
+        "authentication",
+        "digital-assets"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "art",
+        "tools"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "medium",
+      "maturity": "production",
+      "evidence_type": "cited_research",
+      "model_specificity": "not_applicable",
+      "speaker": "Wade Wallerstein (Grey Area)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_03_fair-remuneration#traditional-art-authentication"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:51:11",
+          "kind": "speech",
+          "quote": "folks like Mario Quan card, who's one is working with Blockchain to do different kinds of verification and provenance and authenticity tracking"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:51:11",
+          "kind": "speech",
+          "quote": "creating a provenance tokens and authenticity tokens that are attached to physical objects or to digital assets"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:51:11",
+          "kind": "speech",
+          "quote": "Forget NFT sales or like crypto market"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:51:11",
+          "kind": "speech",
+          "quote": "they're imperfect. And there's ways around different systems"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#detection-arms-race",
+      "type": "limitation",
+      "title": "Any technology good enough to detect fakes will be met by technology that defeats detection",
+      "statement": "Wade Wallerstein said that if there are technologies good enough to detect fakes, there will also be technologies good enough to fool them, and he hopes tools of detection keep pace with tools of deception.",
+      "details": "He prefaced it by saying he is not a technologist; the transcript wording of the second half is garbled.",
+      "concepts": [
+        "deepfake-detection",
+        "adversarial-dynamics",
+        "arms-race"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "model_agnostic",
+      "speaker": "Wade Wallerstein (Grey Area)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:51:11",
+          "kind": "speech",
+          "quote": "if there are technologies that are good enough to determine those fakes, there are also going to be technologies that are good enough to read those ads fake too"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:51:11",
+          "kind": "speech",
+          "quote": "the tools of detecting that are at pace"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#imperceptible-watermarking",
+      "type": "pattern",
+      "title": "Responsible tool makers could build in watermarking imperceptible to the eye or ear",
+      "statement": "Justin Haan said that, ideally, responsible tool makers might build in watermarking functionality that is not perceptible to the human eye or audible, but is there nonetheless.",
+      "details": "'acceptable' is 'perceptible' from context.",
+      "concepts": [
+        "watermarking",
+        "provenance",
+        "ai-generated-content",
+        "responsible-ai"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy",
+        "product-design"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "idea",
+      "evidence_type": "opinion",
+      "model_specificity": "model_agnostic",
+      "speaker": "Justin Haan (Morrison Foerster)",
+      "links": [
+        {
+          "rel": "addresses",
+          "to": "2023-09-13_03_fair-remuneration#q-ai-amplifies-misinformation"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:52:33",
+          "kind": "speech",
+          "quote": "responsible tool makers might build some of that functionality in terms of watermarking that might not be acceptable to the human eye"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_03_fair-remuneration#metadata-and-locked-pdf-quips",
+      "type": "claim",
+      "title": "Closing remarks: metadata exists for authenticity, and protections like locked Adobe Acrobat files get circumvented",
+      "statement": "In the closing seconds, karen darricades said technology for authenticity, such as metadata, already exists, and Wade Wallerstein quipped about trying to open a locked Adobe Acrobat file, apparently a remark about how such protections are circumvented.",
+      "details": "Both lines are partly unintelligible; the reading of Wallerstein's quip is the extractor's. Speakers are labelled inline.",
+      "concepts": [
+        "metadata",
+        "authentication",
+        "watermarking"
+      ],
+      "tags": [
+        "creator-remuneration",
+        "generative-ai",
+        "creative-economy"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "low",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "karen darricades (CC Canada); Wade Wallerstein (Grey Area)",
+      "links": [
+        {
+          "rel": "refines",
+          "to": "2023-09-13_03_fair-remuneration#imperceptible-watermarking"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:52:33",
+          "kind": "speech",
+          "quote": "Technology exists authenticity and all application like metadata"
+        },
+        {
+          "source": "sources/talks/2023-09-13_03_fair-remuneration.md",
+          "ts": "00:52:33",
+          "kind": "speech",
+          "quote": "Have you ever tried to open a locked room Adobe Acrobat?"
+        }
+      ]
+    }
+  ]
+}

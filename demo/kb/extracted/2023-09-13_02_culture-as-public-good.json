@@ -1,0 +1,3666 @@
+{
+  "schema_version": 1,
+  "conference": "genai-creativity-cycle-2023",
+  "session": "2023-09-13_02_culture-as-public-good",
+  "extracted_at": "2026-12-18T12:00:00+11:00",
+  "extracted_by": "claude-opus-5-5",
+  "sources": [
+    {
+      "path": "summaries/2023-09-13_02_culture-as-public-good.md",
+      "sha256": "37d6bf0c43490586"
+    },
+    {
+      "path": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+      "sha256": "82440e30beed7aee"
+    }
+  ],
+  "coverage_notes": "Full ~46-minute panel transcript (publisher machine transcript, no slides, empty abstract), including two audience questions (00:33:02, 00:40:00) that sit unlabelled inside the moderator's turn; items from them use attribution 'audience'. Names corrected in statements: 'during night from Hudson face'/'hugging faith' -> Yacine Jernite, Hugging Face; 'sec land teams' -> Stacey Lantagne; 'big funds workshop'/'big science' -> BigScience; 'curation test' -> Curationist (corpus.json); 'the PDF' -> Wikipedia; 'Rumsey archive of our own'/'O TW' -> Archive of Our Own (AO3), Organization for Transformative Works (OTW). 'Abby' and 'Amanda' are read as Abbey Potter and Amanda Figueroa (earlier-panel speakers) from first names only. Left as transcribed and flagged: 'Manya cough declaration' (UNESCO 2022, Mexico City), 'seven key one' (number of SDGs), 'the cloud' (probably Claude), 'rage machine', the code-model project name. Garbled passages with confidence medium/low: Jernite 00:05:02 (code model), 00:16:13, 00:20:22, 00:23:38 (small models), 00:30:35, 00:44:02 (cut off). Moderator items use attribution 'mc'. The inline exchange at 00:24:25 (whether Lantagne was in law school when CC started) has no substance and no item.",
+  "source_attribution": {
+    "citation": "Engelberg Center Live!, *GenAI & the Creativity Cycle: Can AI help everyone enjoy culture as a global public good?* (Sept. 26, 2023), https://eclive.engelberg.center/episodes/genai-the-creativity-cycle-can-ai-help-everyone-enjoy-culture-as-a-global-public-good-LAWN38h6",
+    "source_url": "https://eclive.engelberg.center/episodes/genai-the-creativity-cycle-can-ai-help-everyone-enjoy-culture-as-a-global-public-good-LAWN38h6",
+    "licence": "CC BY 4.0 International",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Knowledge items extracted from the transcript by claude-opus-5-5 on 2026-12-18: statements paraphrase, evidence quotes are verbatim. Not endorsed by the speakers or the publisher."
+  },
+  "items": [
+    {
+      "id": "2023-09-13_02_culture-as-public-good#culture-as-global-public-good",
+      "type": "concept",
+      "title": "UNESCO's 2022 Mexico City declaration elevated culture to a global public good",
+      "statement": "The moderator said that in September 2022 UNESCO adopted a declaration in Mexico City (transcribed 'Manya cough declaration') that for the first time elevated culture to a global public good, and paved the way for culture to be recognised as a Sustainable Development Goal in its own right.",
+      "details": "Declaration name left as transcribed ('Manya cough'); not confirmed from the material.",
+      "concepts": [
+        "global-public-good",
+        "unesco",
+        "cultural-policy"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy",
+        "international-policy"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "high",
+      "numbers": [
+        {
+          "value": "last year in September",
+          "measures": "when UNESCO adopted the declaration (i.e. September 2022, relative to the Sept 2023 panel)",
+          "metric_type": "claimed"
+        }
+      ],
+      "maturity": "not_applicable",
+      "evidence_type": "cited_research",
+      "model_specificity": "not_applicable",
+      "speaker": "Brigitte Vézina (Creative Commons)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:00:54",
+          "kind": "speech",
+          "quote": "adopted the Manya cough declaration and Mexico City. And that declaration for the first time elevated culture as a global public good"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:00:54",
+          "kind": "speech",
+          "quote": "It also paved the way for culture to be recognized as a sustainable development goals in and of itself"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#culture-not-yet-an-sdg",
+      "type": "claim",
+      "title": "Culture is currently transversal across the Sustainable Development Goals, not a goal of its own",
+      "statement": "The moderator said culture is not currently a specific Sustainable Development Goal but runs across the goals ('transversal'), and that there is a huge movement to make culture a sustainable development goal in its own right.",
+      "details": "'seven key one' is garbled; presumably the 17 SDGs, not confirmed.",
+      "concepts": [
+        "sustainable-development-goals",
+        "cultural-policy"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy",
+        "international-policy"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "medium",
+      "maturity": "not_applicable",
+      "evidence_type": "cited_research",
+      "model_specificity": "not_applicable",
+      "speaker": "Brigitte Vézina (Creative Commons)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_02_culture-as-public-good#culture-as-global-public-good"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:00:54",
+          "kind": "speech",
+          "quote": "Currently, it's not a specific goals out of the seven key one, it's kind of transversal. But there are there's a huge movement to make culture a sustainable development goal"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#public-good-definition",
+      "type": "concept",
+      "title": "Public good: benefits all of society but needs public support to be sustainable",
+      "statement": "The moderator defined a public good as a good that benefits all members of society, society as a whole, but needs to be publicly supported in order to be sustainable.",
+      "concepts": [
+        "public-good",
+        "definitions",
+        "public-funding"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Brigitte Vézina (Creative Commons)",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_02_culture-as-public-good#culture-as-global-public-good"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:00:54",
+          "kind": "speech",
+          "quote": "a public good is a good that you know, benefits all members of society, society as a whole, but needs to be publicly supported in order to be sustainable"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#ai-lowers-barriers-vs-power-imbalances",
+      "type": "trade_off",
+      "title": "AI could lower barriers to enjoying culture but could also perpetuate cultural power imbalances",
+      "statement": "The moderator framed the panel around a tension: efforts suggest AI could reduce the barriers for everyone to enjoy culture as a global public good, but there is a risk, raised several times that morning, that it perpetuates cultural power imbalances.",
+      "concepts": [
+        "access-to-culture",
+        "power-imbalance",
+        "cultural-equity"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Brigitte Vézina (Creative Commons)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:00:54",
+          "kind": "speech",
+          "quote": "AI could reduce the barriers for everyone to be able to enjoy culture as a global public good, but at the same time, there is a risk"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:00:54",
+          "kind": "speech",
+          "quote": "it could perpetuate cultural power imbalances"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#ai-to-enable-cultural-participation-right",
+      "type": "open_question",
+      "title": "Can AI become a tool for the right to participate in cultural life beyond copyright and capitalist limits?",
+      "statement": "The moderator asked whether AI could become a tool furthering the fundamental right to participate in cultural life, enabling participation in ways that are probably not possible because of the current copyright system or the capitalist society we live in, and asked panellists for examples of AI as both enabler and hindrance.",
+      "concepts": [
+        "right-to-culture",
+        "access-to-culture",
+        "copyright"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy",
+        "human-rights"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Brigitte Vézina (Creative Commons)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:19:38",
+          "kind": "speech",
+          "quote": "it becomes a tool to further that important fundamental right? That enables people to participate in cultural life in ways that are probably not possible because of the current copyright system or the capitalist society"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#cc-licences-open-infrastructure",
+      "type": "concept",
+      "title": "Creative Commons licences are scaffolding for open sharing of culture on the web",
+      "statement": "The moderator said Creative Commons is at the foundation of the open infrastructure that enables open sharing today, and that its licences are essential scaffolding for exchanges of culture, knowledge and information on the open web.",
+      "details": "Creative Commons describing its own role (non-profit talking about itself), labelled per the schema's vendor-talking-about-itself rule.",
+      "concepts": [
+        "creative-commons",
+        "open-licensing",
+        "digital-public-infrastructure"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy",
+        "open-culture"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "production_experience",
+      "model_specificity": "not_applicable",
+      "speaker": "Brigitte Vézina (Creative Commons)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:24:40",
+          "kind": "speech",
+          "quote": "Creative Commons is at the foundation of this open infrastructure that enables open sharing today. And our licenses are essential to that scaffolding"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#can-ai-sustain-open-infrastructure",
+      "type": "open_question",
+      "title": "Can generative AI help sustain open-sharing infrastructure that is at risk, not only provide access?",
+      "statement": "The moderator asked whether generative AI could help realise not only access, use and remix, as the early internet promised, but also sustain the open-sharing infrastructure, which she said is at risk from other models threatening how public infrastructure should flourish.",
+      "concepts": [
+        "digital-public-infrastructure",
+        "open-licensing",
+        "sustainability"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy",
+        "open-culture"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Brigitte Vézina (Creative Commons)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_02_culture-as-public-good#cc-licences-open-infrastructure"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:24:40",
+          "kind": "speech",
+          "quote": "help realize not only access, use and remix and all the great things that, you know, the early days of the Internet promised us, but that it can sustain this infrastructure that is at risk"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#hugging-face-platform-role",
+      "type": "tool",
+      "title": "Hugging Face: a platform for sharing AI systems, with moderation and documentation/provenance tools",
+      "statement": "Yacine Jernite described Hugging Face as mostly a platform: it has a role in moderating AI systems that people share, and offers tools that help people document those systems and see where they come from, including provenance and who is represented in the data.",
+      "concepts": [
+        "model-hosting",
+        "documentation",
+        "provenance",
+        "content-moderation"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy",
+        "ml-platforms"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "production",
+      "evidence_type": "vendor_claim",
+      "model_specificity": "model_agnostic",
+      "speaker": "Yacine Jernite (Hugging Face)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:05:02",
+          "kind": "speech",
+          "quote": "huggingface is mostly a platform. So there's a role in moderating and creating AI systems that people are sharing"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:05:02",
+          "kind": "speech",
+          "quote": "offering tools that help people document them and see where they come from"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#bigscience-project",
+      "type": "example",
+      "title": "BigScience: over 1,000 researchers jointly trained one LLM to address consent, curation and governance",
+      "statement": "Yacine Jernite described the BigScience project, co-organised by Hugging Face after GPT-3's release, in which over 1,000 researchers worked together to train one large language model. The aim was to address issues of consent, data curation, governance and interaction with current and upcoming regulation, and to build systems in a way that hinges on consent.",
+      "concepts": [
+        "bigscience",
+        "collaborative-research",
+        "consent",
+        "data-governance",
+        "large-language-models"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy",
+        "open-science"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "numbers": [
+        {
+          "value": "over 1,000",
+          "measures": "researchers who worked together on training one large language model in BigScience",
+          "metric_type": "claimed"
+        }
+      ],
+      "maturity": "production",
+      "evidence_type": "production_experience",
+      "model_specificity": "not_stated",
+      "speaker": "Yacine Jernite (Hugging Face)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:05:02",
+          "kind": "speech",
+          "quote": "one of those examples was the big science project. very imaginative, very original name"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:05:02",
+          "kind": "speech",
+          "quote": "over 1000, researchers on training one large language model. So it was after GPT, three was released"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:05:02",
+          "kind": "speech",
+          "quote": "there are some issues we want to address with respect to consent, with respect to data curation with respect to governance"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#gpt-3-prompted-bigscience",
+      "type": "tool",
+      "title": "GPT-3: its release prompted the BigScience collaboration",
+      "statement": "Yacine Jernite said BigScience started after GPT-3 was released: the reaction was that this is cool technology, but there were issues of consent, data curation and governance the project wanted to address.",
+      "concepts": [
+        "large-language-models",
+        "gpt-3"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "production",
+      "evidence_type": "anecdote",
+      "model_specificity": "version_specific",
+      "speaker": "Yacine Jernite (Hugging Face)",
+      "models": [
+        "GPT-3"
+      ],
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_02_culture-as-public-good#bigscience-project"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:05:02",
+          "kind": "speech",
+          "quote": "So it was after GPT, three was released, like this is cool thing. And this can be cool technology. But there are some issues we want to address"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#multilingual-model-goal",
+      "type": "practice",
+      "title": "BigScience aimed for a multilingual model that let people control how they were represented",
+      "statement": "Yacine Jernite said BigScience wanted a multilingual model, which did not exist at the time, while letting people control how they were represented; to manage this the team chose a fixed set of languages to focus on.",
+      "concepts": [
+        "multilinguality",
+        "representation",
+        "data-curation"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy",
+        "nlp"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "production",
+      "evidence_type": "production_experience",
+      "model_specificity": "not_stated",
+      "speaker": "Yacine Jernite (Hugging Face)",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_02_culture-as-public-good#bigscience-project"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:05:02",
+          "kind": "speech",
+          "quote": "we wanted a model that was multilingual, which wasn't the thing that existed at the time. But we wanted people to be able to control how they were presented"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:05:02",
+          "kind": "speech",
+          "quote": "we chose a set of languages that we're going to focus in"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#community-curated-language-data",
+      "type": "practice",
+      "title": "Include a community's data only if members of that community take part in curating it",
+      "statement": "Representation in training data can be made conditional on the represented community's participation. In BigScience, the policy was that a language was only represented in the training data if first-language speakers of it were involved in curating that data (transcribed 'data correction').",
+      "details": "General principle restated from Jernite's description of BigScience's language policy; 'data correction' is likely 'data curation'.",
+      "concepts": [
+        "community-participation",
+        "consent",
+        "data-curation",
+        "training-data",
+        "representation"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy",
+        "data-governance"
+      ],
+      "stance": "recommended",
+      "framing": "generalised",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "production",
+      "evidence_type": "production_experience",
+      "model_specificity": "model_agnostic",
+      "speaker": "Yacine Jernite (Hugging Face)",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_02_culture-as-public-good#bigscience-project"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:05:02",
+          "kind": "speech",
+          "quote": "we had a policy that if we were going to represent the language in the training data, we needed to have first speakers of the language involved in the data correction"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#no-german-in-bigscience",
+      "type": "trade_off",
+      "title": "Requiring native-speaker curation cost BigScience German, a high-resource language",
+      "statement": "Yacine Jernite said the native-speaker curation policy meant the BigScience model had no exposure to German, a relatively high-resource language. When asked why, the team answered that they had no German speakers available to check the work. Coverage was traded for community oversight.",
+      "concepts": [
+        "language-coverage",
+        "community-participation",
+        "data-curation"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy",
+        "nlp"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "production",
+      "evidence_type": "production_experience",
+      "model_specificity": "not_stated",
+      "speaker": "Yacine Jernite (Hugging Face)",
+      "links": [
+        {
+          "rel": "example_of",
+          "to": "2023-09-13_02_culture-as-public-good#community-curated-language-data"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:05:02",
+          "kind": "speech",
+          "quote": "we ended up with a model that didn't have any exposure to German, which is a somewhat high resource language"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:05:02",
+          "kind": "speech",
+          "quote": "because we didn't have German speakers are able to do the work of checking that the work was done"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#permissive-code-model-opt-out",
+      "type": "example",
+      "title": "A code-model project trained only on permissively licensed content and gave people a level of control",
+      "statement": "Yacine Jernite described a second Hugging Face-co-organised project, a code model comparable to Codex or Copilot, that chose to train only on permissively licensed content and then gave people a level of control (an opt-out, per the summary's reading). The project name is garbled in the transcript.",
+      "details": "Passage garbled: 'content of two or three promises' read as permissively licensed content and 'a level of talent' as a level of control, from context. Project name not recoverable from the material. Codex and Copilot ('codecs', 'copilot') are named only as comparisons.",
+      "concepts": [
+        "code-models",
+        "permissive-licences",
+        "opt-out",
+        "consent",
+        "training-data"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy",
+        "software"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "medium",
+      "maturity": "not_stated",
+      "evidence_type": "production_experience",
+      "model_specificity": "not_stated",
+      "speaker": "Yacine Jernite (Hugging Face)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:05:02",
+          "kind": "speech",
+          "quote": "the code that needed for ENCODE projects in something like codecs, or different copilot"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:05:02",
+          "kind": "speech",
+          "quote": "making some choices to train only on content of two or three promises to make sense. And then giving people a level of talent"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#consent-beyond-regulation",
+      "type": "concept",
+      "title": "Consent can be addressed beyond what copyright and regulation currently require",
+      "statement": "Yacine Jernite said that training on openly licensed code is not necessarily a copyright issue, since people published it under licences allowing use, but that there is a place to address consent beyond what regulation currently provides, or to figure out how it will come into regulation.",
+      "concepts": [
+        "consent",
+        "data-ethics",
+        "regulation",
+        "copyright"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy",
+        "data-governance"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Yacine Jernite (Hugging Face)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_02_culture-as-public-good#permissive-code-model-opt-out"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:05:02",
+          "kind": "speech",
+          "quote": "So that's not necessarily a copyright issue, right?"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:05:02",
+          "kind": "speech",
+          "quote": "we understand that there's a place to address consent beyond what regulation is currently providing"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#ai-not-inevitable-development-choices",
+      "type": "claim",
+      "title": "AI is not a given: it is the result of many development choices, not an inevitability",
+      "statement": "Yacine Jernite said one important thing to remember about AI is that it is not a given; tons of development choices balance the issues involved. Part of his work is fighting narratives of inevitability: AI is the way it is only because that is how people have built it so far.",
+      "concepts": [
+        "technological-determinism",
+        "design-choices",
+        "ai-development"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Yacine Jernite (Hugging Face)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:05:02",
+          "kind": "speech",
+          "quote": "it's not a given, it's not the choice, there's tons of development choices that occurred that kind of balance all of these issues"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:05:02",
+          "kind": "speech",
+          "quote": "fighting those narratives of inevitability of the madness is what AI is like it is what AI is because that's how people have done so far"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#lantagne-fan-creators-background",
+      "type": "concept",
+      "title": "An IP lawyer representing fan creators, not a technologist, frames AI from fandom's perspective",
+      "statement": "Stacey Lantagne said she does not work on the tech side, was an English major, and is an intellectual property lawyer who does a lot of work on behalf of fan creators. The moderator introduced her as a member of the legal committee of the Organization for Transformative Works.",
+      "concepts": [
+        "fan-works",
+        "intellectual-property"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy",
+        "fandom"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Stacey Lantagne (Western New England University)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:08:01",
+          "kind": "speech",
+          "quote": "I was an English major. So I have no idea about all of that stuff. But I do I am an intellectual property lawyer"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:08:01",
+          "kind": "speech",
+          "quote": "I do a lot of work on behalf of fan creators"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#otw-and-ao3",
+      "type": "resource",
+      "title": "Organization for Transformative Works and Archive of Our Own (AO3): fan-work archive with 6M+ users, ~12M works",
+      "statement": "The moderator described the Organization for Transformative Works (OTW) as a non-profit dedicated to providing access to and preserving the history of fan works and fan culture, which runs Archive of Our Own (AO3), a website with over 6 million registered users hosting almost 12 million works of fan fiction.",
+      "details": "Transcript renders AO3 as 'Rumsey archive of our own' and OTW as 'O TW'.",
+      "concepts": [
+        "fan-works",
+        "archives",
+        "online-communities"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy",
+        "fandom"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "high",
+      "numbers": [
+        {
+          "value": "over 6 million",
+          "measures": "registered users of Archive of Our Own",
+          "metric_type": "claimed"
+        },
+        {
+          "value": "almost 12 million",
+          "measures": "works of fan fiction hosted on Archive of Our Own",
+          "metric_type": "claimed"
+        }
+      ],
+      "maturity": "not_applicable",
+      "evidence_type": "cited_research",
+      "model_specificity": "not_applicable",
+      "speaker": "Brigitte Vézina (Creative Commons)",
+      "url_source": "not_captured",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:00:54",
+          "kind": "speech",
+          "quote": "the organization for transformative works, a nonprofit dedicated to providing access to and preserving the history of fan works and fan culture"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:00:54",
+          "kind": "speech",
+          "quote": "archive of our own, which is a website with over 6 million registered users, users hosting almost 12 million works of fanfiction"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#search-engines-promise-failed",
+      "type": "anti_pattern",
+      "title": "Search engines promised access to all human information but 20 years later more is locked away",
+      "statement": "Stacey Lantagne said that when search engines arrived while she was in law school they promised access to all human information, but 20 years later we had put more stuff behind more locked doors and made everything as inaccessible as possible. She feels 'very old digitally' because she has been through such promises several times.",
+      "concepts": [
+        "technology-promises",
+        "access-to-information",
+        "enclosure"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy",
+        "tech-history"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "numbers": [
+        {
+          "value": "20 years",
+          "measures": "time from search engines' arrival to the locked-down outcome Lantagne describes",
+          "metric_type": "estimate"
+        }
+      ],
+      "maturity": "not_applicable",
+      "evidence_type": "anecdote",
+      "model_specificity": "not_applicable",
+      "speaker": "Stacey Lantagne (Western New England University)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:08:01",
+          "kind": "speech",
+          "quote": "we were going to be able to access all of human information. That's not where we ended up. We just put more stuff behind more locked doors"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:08:01",
+          "kind": "speech",
+          "quote": "I feel very old digitally. Because I feel like I've been through this before now several times"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#facebook-connection-to-democracy-collapse",
+      "type": "anti_pattern",
+      "title": "Facebook promised to connect everyone; it was a short road to the collapse of democracy",
+      "statement": "Stacey Lantagne said Facebook also arrived while she was in law school with the promise that everyone would be connected and talk to each other, and that it was a very short road from there to the collapse of democracy: these technologies did not end up where people thought.",
+      "concepts": [
+        "technology-promises",
+        "social-media",
+        "democracy"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy",
+        "tech-history"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "anecdote",
+      "model_specificity": "not_applicable",
+      "speaker": "Stacey Lantagne (Western New England University)",
+      "links": [
+        {
+          "rel": "agrees_with",
+          "to": "2023-09-13_02_culture-as-public-good#search-engines-promise-failed"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:08:01",
+          "kind": "speech",
+          "quote": "We were all going to be connected. And we're all going to talk to each other. And it was a very, very short road from there to the collapse of democracy"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#worry-ai-same-path",
+      "type": "prediction",
+      "title": "AI risks repeating the path of earlier technologies: appropriating culture and making it less accessible",
+      "statement": "Stacey Lantagne said she wants to be excited and hopeful about AI but is really nervous it will go down the same path as search engines and Facebook, and concerned that it will be used to appropriate culture from people and then render it more inaccessible than it already is.",
+      "concepts": [
+        "cultural-appropriation",
+        "access-to-culture",
+        "technology-promises"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Stacey Lantagne (Western New England University)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_02_culture-as-public-good#search-engines-promise-failed"
+        },
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_02_culture-as-public-good#facebook-connection-to-democracy-collapse"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:08:01",
+          "kind": "speech",
+          "quote": "I want to be really excited and happy and hopeful about AI. And I'm really nervous that we're just gonna go down the same path"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:08:01",
+          "kind": "speech",
+          "quote": "we're just going to use it to appropriate culture from people and then render it more inaccessible than it been it already is"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#sound-of-music-scarcity",
+      "type": "example",
+      "title": "The Sound of Music was unavailable on any legal streaming platform, though it was rentable at Blockbuster",
+      "statement": "Stacey Lantagne said her sister could not find a copy of The Sound of Music to legally access on any streaming platform to show her children, whereas when they were children they simply rented it at Blockbuster. Digital distribution should have made access easier, yet the films are not there even if you want to pay.",
+      "concepts": [
+        "streaming",
+        "availability",
+        "access-to-culture"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy",
+        "media-distribution"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "anecdote",
+      "model_specificity": "not_applicable",
+      "speaker": "Stacey Lantagne (Western New England University)",
+      "links": [
+        {
+          "rel": "example_of",
+          "to": "2023-09-13_02_culture-as-public-good#digital-created-scarcity"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:08:01",
+          "kind": "speech",
+          "quote": "she could not find a copy of The Sound of Music for her to legally access on any streaming platform"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:08:01",
+          "kind": "speech",
+          "quote": "We went to Blockbuster. And we rented the sound of music"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:08:01",
+          "kind": "speech",
+          "quote": "They're not there even if you want to pay for that"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#digital-created-scarcity",
+      "type": "concept",
+      "title": "Digital distribution has created artificial scarcity instead of abundance",
+      "statement": "Stacey Lantagne said that, contrary to the expectation that the internet would give access to much more, 'we have literally created all of the scarcity': people would expect to be able to access films digitally, but they are not available.",
+      "concepts": [
+        "artificial-scarcity",
+        "access-to-culture",
+        "digital-distribution"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy",
+        "media-distribution"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Stacey Lantagne (Western New England University)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:08:01",
+          "kind": "speech",
+          "quote": "we have literally created all of the scarcity. That is the opposite of what I think we thought the internet was going to bring about"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#library-digital-restrictions",
+      "type": "problem",
+      "title": "Digital collections carry legal restrictions that physical copies don't (resale vs locked-down digital)",
+      "statement": "Stacey Lantagne said libraries find it much harder to deal with digital collections because they come with legal boundaries that don't exist with physical copies: you can resell a physical book you bought, but digital music you buy is locked down so you can't do anything else with it.",
+      "concepts": [
+        "libraries",
+        "digital-lending",
+        "first-sale-doctrine",
+        "drm"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy",
+        "libraries"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Stacey Lantagne (Western New England University)",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_02_culture-as-public-good#digital-created-scarcity"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:08:01",
+          "kind": "speech",
+          "quote": "think about how much more difficult it is for libraries to deal with their digital collections, because they are coming with all sorts of, of legal boundaries around them that actually don't exist with physical copies"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:08:01",
+          "kind": "speech",
+          "quote": "when you buy a copy of a book, you can sell the copy of that book"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#public-knowledge-org",
+      "type": "resource",
+      "title": "Public Knowledge: DC public-interest group for open internet and affordable access to creative works",
+      "statement": "Nicholas Garcia described Public Knowledge as a DC-based public-interest organisation that has fought for many years for the open internet and for more affordable access to creative works and tools; the moderator added that it promotes freedom of expression and that his work covers emerging technology, IP and closing the digital divide.",
+      "details": "Second quote is the moderator's introduction.",
+      "concepts": [
+        "public-interest-advocacy",
+        "open-internet"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy",
+        "organisations"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "not_applicable",
+      "model_specificity": "not_applicable",
+      "speaker": "Nicholas Garcia (Public Knowledge)",
+      "url_source": "not_captured",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:10:56",
+          "kind": "speech",
+          "quote": "we are a DC based public interest organization that has been fighting for many years for the open internet"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:00:54",
+          "kind": "speech",
+          "quote": "Nicholas work at public knowledge is focused on emerging technologies intellectual property and closing the digital divide"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#open-internet-fights-lessons",
+      "type": "claim",
+      "title": "Fights for the open internet (universal service, digital discrimination, enclosure of the web) carry over to AI",
+      "statement": "Nicholas Garcia linked the AI debate to long-running fights to close the digital divide, achieve universal service, fight digital discrimination in how broadband is deployed, and push back against the enclosure of the web as platforms centralised more and more value for themselves.",
+      "concepts": [
+        "open-internet",
+        "digital-divide",
+        "enclosure",
+        "platform-centralisation"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy",
+        "telecom-policy"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Nicholas Garcia (Public Knowledge)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:10:56",
+          "kind": "speech",
+          "quote": "fights for the open Internet fights to close the digital divide, to make internet accessible to everyone to achieve universal service fight against digital discrimination"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:10:56",
+          "kind": "speech",
+          "quote": "the like enclosure of the web, as we moved from that early promise and potential of the internet into platforms, centralizing more and more value for themselves"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#two-needs-for-ai-public-good",
+      "type": "concept",
+      "title": "Two prerequisites for AI to serve culture as a public good: accessible AI, and supportive cultural and legal systems",
+      "statement": "Nicholas Garcia said that for AI to be a force for developing culture as a global public good, two big things are needed: AI must become an accessible technology everyone can enjoy, and cultural and legal systems (data policies, intellectual property) must support AI development towards an open, shared culture.",
+      "concepts": [
+        "access-to-ai",
+        "ai-governance",
+        "open-culture"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Nicholas Garcia (Public Knowledge)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:10:56",
+          "kind": "speech",
+          "quote": "we need two really big things, the first thing that we need is we need to make sure that AI becomes an accessible technology that everyone is able to enjoy"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:10:56",
+          "kind": "speech",
+          "quote": "the second thing that is related to this that we need is to build systems, both culturally and legally, that support AI development data policies, intellectual property"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#access-affordability-adoption",
+      "type": "concept",
+      "title": "Accessible AI means access, affordability and adoption",
+      "statement": "Nicholas Garcia broke accessible AI into three parts: access (people can literally connect, which means solving the digital divide), affordability (monetary cost and wider costs to society), and adoption (people understand and see real benefits, and trust is built between communities and AI).",
+      "details": "'Access, affordability, adoption' as a three-part label is assembled from Garcia's sequence of points.",
+      "concepts": [
+        "access-to-ai",
+        "digital-divide",
+        "affordability",
+        "technology-adoption",
+        "trust"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy"
+      ],
+      "stance": "recommended",
+      "framing": "generalised",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Nicholas Garcia (Public Knowledge)",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_02_culture-as-public-good#two-needs-for-ai-public-good"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:10:56",
+          "kind": "speech",
+          "quote": "we need to make sure that it's accessible, that people have the ability to literally connect, that means solving things like the digital divide"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:10:56",
+          "kind": "speech",
+          "quote": "It means making sure that it's affordable"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:10:56",
+          "kind": "speech",
+          "quote": "we need to boost adoption, which is that people need to understand why this technology is going to benefit them"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#free-products-hidden-costs",
+      "type": "anti_pattern",
+      "title": "Free AI products may follow Google and social media: hidden costs in privacy and surveillance, declining quality",
+      "statement": "Nicholas Garcia said many AI things are offered free online now, as Google and social media were, and those turned out to come at growing costs in privacy and surveillance while their quality slowly degraded. Affordability must be maintained in monetary terms and in wider costs to society; some AI products also sit inside things that need expensive licences.",
+      "concepts": [
+        "free-services",
+        "privacy",
+        "surveillance",
+        "platform-decay",
+        "affordability"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy",
+        "tech-history"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Nicholas Garcia (Public Knowledge)",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_02_culture-as-public-good#access-affordability-adoption"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:10:56",
+          "kind": "speech",
+          "quote": "a lot of things are offered for free online in the same way that Google was free and social media was free"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:10:56",
+          "kind": "speech",
+          "quote": "these things came at a greater and greater cost to us in terms of privacy in terms of surveillance, and slowly the quality of those things degraded over time"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:10:56",
+          "kind": "speech",
+          "quote": "maybe some of those things you need expensive licenses for"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#trust-needed-for-adoption",
+      "type": "claim",
+      "title": "Adoption of AI requires trust between communities and AI, built through supportive data and IP systems",
+      "statement": "Nicholas Garcia said trust needs to be built between people, communities and AI for them to want to engage with it and see it as positive for culture, and that cultural and legal systems should build towards an open shared culture that creates that trust and makes AI inclusive and equitable in its data practices, representing global public culture more fully.",
+      "concepts": [
+        "trust",
+        "technology-adoption",
+        "data-practices",
+        "representation"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Nicholas Garcia (Public Knowledge)",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_02_culture-as-public-good#two-needs-for-ai-public-good"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:10:56",
+          "kind": "speech",
+          "quote": "the trust needs to be built between people and communities and AI as a technology for them to wants to engage with it"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:10:56",
+          "kind": "speech",
+          "quote": "create that trust for people to adopt and create AI systems that are inclusive and equitable in their in their data practices"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#fix-foundations-first",
+      "type": "practice",
+      "title": "Address the underlying foundations (digital divide, open internet) alongside AI-specific solutions",
+      "statement": "Asked for milestones, Nicholas Garcia said that while it is exciting to think about problems and solutions within AI, it is critically important to keep addressing the fundamental underlying issues, such as closing the digital divide and ensuring robust access to an open internet.",
+      "concepts": [
+        "digital-divide",
+        "open-internet",
+        "infrastructure"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy",
+        "telecom-policy"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Nicholas Garcia (Public Knowledge)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:14:38",
+          "kind": "speech",
+          "quote": "it is critically important to begin thinking as well about the fundamental and Lying things that we still need to address like closing the digital divide"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#zero-rating-gatekeepers",
+      "type": "problem",
+      "title": "Zero-rating limits people's internet to social media platforms, routing AI through gatekeepers",
+      "statement": "Nicholas Garcia said that in many places, including outside the US, zero-rating and non-net-neutral policies limit people's internet to the social media platforms that zero-rate themselves in data plans. That does not build an open future for global culture through AI, because everything will move through these gatekeepers.",
+      "concepts": [
+        "zero-rating",
+        "net-neutrality",
+        "gatekeepers",
+        "platform-power"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy",
+        "telecom-policy"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Nicholas Garcia (Public Knowledge)",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_02_culture-as-public-good#fix-foundations-first"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:14:38",
+          "kind": "speech",
+          "quote": "There are many places including outside of the United States, where practices like zero rating, and non bad non net neutral policies exist"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:14:38",
+          "kind": "speech",
+          "quote": "limited to the social media platforms that zero rip themselves in terms of their data plans"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:14:38",
+          "kind": "speech",
+          "quote": "because everything is going to move through these kinds of gatekeepers"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#net-neutrality-and-anti-redlining",
+      "type": "solution",
+      "title": "Net neutrality and ending digital redlining build more inclusive data environments for AI",
+      "statement": "Nicholas Garcia said that, in the US and elsewhere, laying good foundations in net neutrality and eliminating digital discrimination and redlining in how internet is distributed will go into building more inclusive data environments for people to engage with AI.",
+      "concepts": [
+        "net-neutrality",
+        "digital-redlining",
+        "inclusive-data",
+        "digital-divide"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy",
+        "telecom-policy"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Nicholas Garcia (Public Knowledge)",
+      "links": [
+        {
+          "rel": "addresses",
+          "to": "2023-09-13_02_culture-as-public-good#zero-rating-gatekeepers"
+        },
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_02_culture-as-public-good#fix-foundations-first"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:14:38",
+          "kind": "speech",
+          "quote": "we need to ensure that we're like laying good foundations in terms of net neutrality of an internet, cutting down on digital, eliminating digital discrimination, and redlining"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:14:38",
+          "kind": "speech",
+          "quote": "all of those fundamental things are going to go into building like more inclusive data environments"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#progress-on-all-fronts",
+      "type": "concept",
+      "title": "Multi-pronged approach: progress requires moving on all fronts together",
+      "statement": "Yacine Jernite agreed that resources should not be diverted from existing efforts, but said the frustrating answer is that it is a multi-pronged approach: progress only happens if made on all fronts together, one of which is looking at where AI is exacerbating existing power positions.",
+      "details": "'cons' is likely 'fronts' and 'moral positions' likely 'power positions'; read from context.",
+      "concepts": [
+        "multi-pronged-approach",
+        "power-imbalance",
+        "ai-governance"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "medium",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Yacine Jernite (Hugging Face)",
+      "links": [
+        {
+          "rel": "refines",
+          "to": "2023-09-13_02_culture-as-public-good#fix-foundations-first"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:16:13",
+          "kind": "speech",
+          "quote": "I absolutely agree with that diverting resources"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:16:13",
+          "kind": "speech",
+          "quote": "it's a very multi pronged approach, like the only way we make progress is if we make progress on all of the cons together"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:16:13",
+          "kind": "speech",
+          "quote": "where AI is exacerbating moral positions that already exist"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#training-data-transparency",
+      "type": "practice",
+      "title": "Regulating AI without access to its training data is 'shooting ourselves in the foot': require transparency and disclosure",
+      "statement": "Yacine Jernite said he is very bullish on more transparency and disclosure requirements: to answer questions about what AI systems do, we need to know how they function, and since his heart is in data governance he argued that trying to regulate what AI systems do without access to the training data is like shooting ourselves in the foot.",
+      "concepts": [
+        "transparency",
+        "disclosure-requirements",
+        "training-data",
+        "data-governance",
+        "ai-regulation"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "model_agnostic",
+      "speaker": "Yacine Jernite (Hugging Face)",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_02_culture-as-public-good#progress-on-all-fronts"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:16:13",
+          "kind": "speech",
+          "quote": "One of the things that I'm very bullish on towards in that space is more transparency, more disclosure requirements"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:16:13",
+          "kind": "speech",
+          "quote": "to regulate what they do without having access to the training data is like shooting ourselves in the foot"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#ai-behaviour-reflects-human-labour",
+      "type": "claim",
+      "title": "Impressive AI behaviour is a reflection of human labour, which should be more in the public eye",
+      "statement": "Yacine Jernite said the impressive interactions people have with a GPT or 'the cloud' (probably Claude) are a reflection of human labour, of something someone has done in the past, and that this needs to be more in the public eye.",
+      "details": "'the cloud' is probably Claude; not confirmed.",
+      "concepts": [
+        "human-labour",
+        "training-data",
+        "transparency"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Yacine Jernite (Hugging Face)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_02_culture-as-public-good#training-data-transparency"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:16:13",
+          "kind": "speech",
+          "quote": "those wonderful behaviors are super impressive interactions that you have with a GPT or with the cloud or whatever else is a reflection of human labor"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#transparency-vs-trade-secrets",
+      "type": "trade_off",
+      "title": "Need for transparency versus a legal and capitalist incentive to keep algorithms secret",
+      "statement": "Stacey Lantagne said, with her lawyer hat on, that transparency is a real challenge because the law rewards companies for not being transparent, for example by protecting algorithms as trade secrets. There is a real need for transparency and a capitalist instinct against it, and the two are kind of at war.",
+      "concepts": [
+        "transparency",
+        "trade-secrets",
+        "incentives"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy",
+        "law"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Stacey Lantagne (Western New England University)",
+      "links": [
+        {
+          "rel": "refines",
+          "to": "2023-09-13_02_culture-as-public-good#training-data-transparency"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:17:32",
+          "kind": "speech",
+          "quote": "we reward companies not being transparent, keeping their algorithms, trade secrets"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:17:32",
+          "kind": "speech",
+          "quote": "there's a real need for transparency and a capitalist instinct against transparency, right. And so I think that those two things are kind of at war"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#decouple-information-from-capitalism",
+      "type": "claim",
+      "title": "Decouple access to information from capitalism: tools are built to maximise profit, not access",
+      "statement": "Stacey Lantagne offered what she called a maybe ridiculous statement: we need to decouple access to information from capitalism. She said the heart of many problems is that our tools are made to maximise profit instead of access to information, transparency or connecting humans; Facebook was supposed to connect humans but is a company making money selling all of us.",
+      "concepts": [
+        "access-to-information",
+        "profit-incentives",
+        "platform-business-models"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Stacey Lantagne (Western New England University)",
+      "caveats": [
+        "Speaker said she doesn't know how to achieve it and has no solution"
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:17:32",
+          "kind": "speech",
+          "quote": "I think we need to decouple access to information from capitalism. I don't know how we're doing that"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:17:32",
+          "kind": "speech",
+          "quote": "all of our tools are made to maximize profit instead of made to maximize access to information or transparency or connecting humans"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:17:32",
+          "kind": "speech",
+          "quote": "it's a company making people a lot of money selling all of us"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#community-buy-in-fallback",
+      "type": "practice",
+      "title": "If transparency isn't achievable, communicate with target communities and earn buy-in by showing concrete benefits",
+      "statement": "Stacey Lantagne said transparency is a good start, but if it can't be achieved, AI builders should at least communicate with the communities they are reaching out to and get their buy-in about how their material will be used, so they can see the concrete benefit to them rather than feeling it is another instance of people coming with promises and taking from them.",
+      "concepts": [
+        "community-engagement",
+        "buy-in",
+        "trust",
+        "consent",
+        "training-data"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Stacey Lantagne (Western New England University)",
+      "links": [
+        {
+          "rel": "alternative_to",
+          "to": "2023-09-13_02_culture-as-public-good#training-data-transparency"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:17:32",
+          "kind": "speech",
+          "quote": "if we can't get to transparency, at least thinking about communicating with the communities that we're trying to reach out to, to get buy in from them"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:17:32",
+          "kind": "speech",
+          "quote": "they can see the concrete sort of benefit to them, rather than feeling like this is just another instance where people are going to come in with promise but take from us"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#distrust-means-data-fights",
+      "type": "prediction",
+      "title": "Until distrust is addressed, there will be many fights over training datasets",
+      "statement": "Stacey Lantagne said the distrust around some AI systems needs to be addressed, and until it is, there is a long road to the AI we want because there will be a lot of fights over training data sets.",
+      "concepts": [
+        "trust",
+        "training-data",
+        "conflict"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Stacey Lantagne (Western New England University)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_02_culture-as-public-good#community-buy-in-fallback"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:17:32",
+          "kind": "speech",
+          "quote": "until we address that distrust, I think it's like a long road to get the sort of AI that we want because you're going to have a lot of fights over the data training sets"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#ruins-reconstruction-application",
+      "type": "example",
+      "title": "Reconstructing what ruins looked like from scans: a fantastic generative-AI application",
+      "statement": "Yacine Jernite said that even with current technology good tools can be made: given a scan of ruins (transcribed 'hearings'), generative AI could give a sense of what the site looked like, which he called a fantastic application.",
+      "details": "'hearings' is read as 'ruins' from his later mention of 'your ruins'.",
+      "concepts": [
+        "cultural-heritage",
+        "reconstruction",
+        "generative-ai-applications"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy",
+        "heritage",
+        "archaeology"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "medium",
+      "maturity": "idea",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Yacine Jernite (Hugging Face)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:20:22",
+          "kind": "speech",
+          "quote": "imagine you have a scan of hearings, and you want to get a sense of what it looks like, like this is fantastic application for generative AI"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#indiscriminate-data-bakes-in-bias",
+      "type": "limitation",
+      "title": "Training on whatever data is available without examining its biases subtly distorts outputs such as historical reconstructions",
+      "statement": "Yacine Jernite said that because builders instinctively gather all the data they can access without thinking about its biases, a generated reconstruction of ruins will probably reflect current cultural beliefs about how things worked (e.g. at the baths), adding strong bias. This could move us further away from good science or history in a very subtle way that needs better understanding.",
+      "concepts": [
+        "bias",
+        "training-data",
+        "historical-accuracy",
+        "data-curation"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy",
+        "heritage"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "model_agnostic",
+      "speaker": "Yacine Jernite (Hugging Face)",
+      "links": [
+        {
+          "rel": "refines",
+          "to": "2023-09-13_02_culture-as-public-good#ruins-reconstruction-application"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:20:22",
+          "kind": "speech",
+          "quote": "there's this instinct for anyone who's going to want to build a good system to get all of this data that they have access to, without thinking about what biases it has"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:20:22",
+          "kind": "speech",
+          "quote": "a reconstruction, probably of your ruins that correspond to come on current cultural beliefs about how things work at the baths"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:20:22",
+          "kind": "speech",
+          "quote": "something that's going to move us further away from indices, doing good science or doing good historical ways in a way that's very subtle"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#ai-rage-machine-remark",
+      "type": "claim",
+      "title": "Someone described AI today as a 'rage machine' because of how it is trained",
+      "statement": "Yacine Jernite mentioned that someone that day had described AI as a 'rage machine' (possibly a mis-transcription, e.g. 'average machine') because of the way it is trained.",
+      "details": "Phrase likely garbled; meaning uncertain. Relayed remark from another (unnamed) person.",
+      "concepts": [
+        "training-data",
+        "ai-criticism"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "low",
+      "maturity": "not_applicable",
+      "evidence_type": "anecdote",
+      "model_specificity": "not_applicable",
+      "speaker": "Yacine Jernite (Hugging Face)",
+      "links": [
+        {
+          "rel": "part_of",
+          "to": "2023-09-13_02_culture-as-public-good#indiscriminate-data-bakes-in-bias"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:20:22",
+          "kind": "speech",
+          "quote": "I mentioned that some people today is a rage machine, the way it's trained"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#ai-tool-basically-neutral",
+      "type": "claim",
+      "title": "AI as a tool is basically neutral; outcomes depend on how we use it",
+      "statement": "Stacey Lantagne said she thinks AI as a tool is basically neutral and it is just how we use it; she can see many ways it enables fantastic access that is otherwise impossible, and acknowledged she had said a lot of negative things.",
+      "concepts": [
+        "technology-neutrality",
+        "access-to-culture"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Stacey Lantagne (Western New England University)",
+      "links": [
+        {
+          "rel": "contradicts",
+          "to": "2023-09-13_02_culture-as-public-good#ai-not-inevitable-development-choices",
+          "note": "Jernite stresses that design choices shape AI; Lantagne calls the tool itself neutral"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:21:28",
+          "kind": "speech",
+          "quote": "I think AI is a tool is basically neutral, right? It's just how we use it"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:21:28",
+          "kind": "speech",
+          "quote": "I can see many ways that it can enable fantastic access to things that we can't do otherwise"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#lift-up-algorithmic-accountability-work",
+      "type": "practice",
+      "title": "Build on existing algorithmic-accountability work, much of it by women and people of colour, rather than starting over",
+      "statement": "Nicholas Garcia said there is a long way to go on bias and discrimination, and wanted to lift up the women and people of colour in the US who worked on algorithmic accountability long before the current wave of AI hype. We should look to people who have thought about this work for a long time and embrace solutions they already developed.",
+      "concepts": [
+        "algorithmic-accountability",
+        "bias",
+        "discrimination",
+        "prior-work"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Nicholas Garcia (Public Knowledge)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:22:03",
+          "kind": "speech",
+          "quote": "there are women and people of color. In the United States, we've been working on algorithmic accountability long before this current wave of AI hype"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:22:03",
+          "kind": "speech",
+          "quote": "we should look to people that have been thinking about how to do that work for a long time in terms of embracing solutions that people are already"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#machine-translation-progress",
+      "type": "example",
+      "title": "Machine translation has leapt forward; a cheap on-demand 'universal translator' could change global culture",
+      "statement": "Nicholas Garcia said language translation has seen huge leaps thanks to AI, and that getting close to a robust, very inexpensive, on-demand 'Star Trek style universal translator' is a potential game changer for society and for global culture.",
+      "concepts": [
+        "machine-translation",
+        "access-to-culture",
+        "multilinguality"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy",
+        "nlp"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "production",
+      "evidence_type": "opinion",
+      "model_specificity": "not_stated",
+      "speaker": "Nicholas Garcia (Public Knowledge)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:22:03",
+          "kind": "speech",
+          "quote": "language translation, that has seen huge leaps and bounds forward, thanks to AI technology"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:22:03",
+          "kind": "speech",
+          "quote": "really robust the ability to do like Star Trek style universal translator, on demand, very inexpensive"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#stay-excited-while-acknowledging-work",
+      "type": "claim",
+      "title": "Stay excited about AI's potential while acknowledging the work still to do",
+      "statement": "Nicholas Garcia said there is a lot to get excited about in AI and we should stay excited, even while acknowledging there is a lot of work to do.",
+      "concepts": [
+        "optimism",
+        "ai-discourse"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Nicholas Garcia (Public Knowledge)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:22:03",
+          "kind": "speech",
+          "quote": "I think there's a lot to get excited about. And we should stay excited, even while acknowledging that there's a lot of work to do"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#one-model-for-everything-anti-pattern",
+      "type": "anti_pattern",
+      "title": "'One model to do everything', and using generative AI for reliability-critical tasks because it's impressive",
+      "statement": "Yacine Jernite called one of the most damaging trends in AI the idea of one model to do everything, along with using generative AI, because it is impressive, for many tasks that need reliability.",
+      "concepts": [
+        "general-purpose-models",
+        "reliability",
+        "model-selection"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy",
+        "ml-practice"
+      ],
+      "stance": "rejected",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "model_agnostic",
+      "speaker": "Yacine Jernite (Hugging Face)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:23:38",
+          "kind": "speech",
+          "quote": "one of the most damaging trends we have in AI is this idea of like one model with about one model to do everything"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:23:38",
+          "kind": "speech",
+          "quote": "using generative AI because it's impressive to do some of things, lots of things that need reliability"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#small-task-specific-models-own-data",
+      "type": "pattern",
+      "title": "Make it easy for data holders with known inputs and outputs to build their own small AI system and keep control of their data",
+      "statement": "Yacine Jernite said much value can come from making it easy for someone who has a dataset and knows their inputs and outputs to build an AI system; it may not be the most efficient way and needs some in-house competency, but it lets them keep control of their data. Part of the passage is unintelligible.",
+      "details": "Passage partly garbled ('good for America', 'keeping control of our European').",
+      "concepts": [
+        "task-specific-models",
+        "data-sovereignty",
+        "small-models",
+        "democratisation"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy",
+        "ml-practice"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "medium",
+      "maturity": "idea",
+      "evidence_type": "opinion",
+      "model_specificity": "model_agnostic",
+      "speaker": "Yacine Jernite (Hugging Face)",
+      "caveats": [
+        "Not the most efficient way; needs some in-house competency"
+      ],
+      "links": [
+        {
+          "rel": "alternative_to",
+          "to": "2023-09-13_02_culture-as-public-good#one-model-for-everything-anti-pattern"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:23:38",
+          "kind": "speech",
+          "quote": "There's so much we can get by making it easy for someone who has a data set and knows what their inputs and outputs is to be an AI system"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:23:38",
+          "kind": "speech",
+          "quote": "keeping control of your data"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#ai-helps-pick-cc-licences",
+      "type": "solution",
+      "title": "Use AI to help people understand and pick Creative Commons licences",
+      "statement": "Nicholas Garcia suggested that AI could help people understand and pick CC licences and their use cases, as an example of using the technology itself to promote open-sharing infrastructure, in a virtuous cycle where well-trained, responsibly designed models enable better infrastructure.",
+      "concepts": [
+        "creative-commons",
+        "licence-selection",
+        "open-licensing",
+        "virtuous-cycle"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy",
+        "open-culture"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "idea",
+      "evidence_type": "opinion",
+      "model_specificity": "not_stated",
+      "speaker": "Nicholas Garcia (Public Knowledge)",
+      "links": [
+        {
+          "rel": "addresses",
+          "to": "2023-09-13_02_culture-as-public-good#can-ai-sustain-open-infrastructure"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:25:48",
+          "kind": "speech",
+          "quote": "helping people understand pick CC licenses, using AI, for example, would be like a great example"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:25:48",
+          "kind": "speech",
+          "quote": "there will be this virtuous cycle that goes into AI models that are well trained and responsibly designed, that then are able to use and enable better infrastructure"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#opt-outs-responsible-data-practices",
+      "type": "claim",
+      "title": "Opt-outs and responsible data practices are critical as data aggregation for training unsettles IP thinking",
+      "statement": "Nicholas Garcia said aggregating data into datasets to train models is a big change sending people spinning in the IP system, and that talking about opt-outs and responsible data practices is a critical component of building the needed digital infrastructure.",
+      "concepts": [
+        "opt-out",
+        "responsible-data-practices",
+        "training-data",
+        "intellectual-property"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Nicholas Garcia (Public Knowledge)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:25:48",
+          "kind": "speech",
+          "quote": "aggregating data together into datasets in order to do this training of models is, you know, sending people spinning"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:25:48",
+          "kind": "speech",
+          "quote": "talking about opt outs in this, the responsible data practices is like a critical component of all of this"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#ai-revives-commons-excitement",
+      "type": "prediction",
+      "title": "AI's evident value in aggregated shared data is a chance to revive excitement for openness and public goods",
+      "statement": "Nicholas Garcia said that as people see value in aggregated shared cultural data, this is an opportunity to revitalise excitement for the original principles of openness, sharing and digital public infrastructure, and to show people we can build things together that are better than anything built alone, instead of shrinking away from that.",
+      "concepts": [
+        "commons",
+        "openness",
+        "digital-public-infrastructure",
+        "collective-building"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy",
+        "open-culture"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Nicholas Garcia (Public Knowledge)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:25:48",
+          "kind": "speech",
+          "quote": "as people are seeing that there's a value in aggregated shared cultural data and information"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:25:48",
+          "kind": "speech",
+          "quote": "This is an opportunity to revitalize excitement in these original principles of openness and sharing, and digital public infrastructure"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:25:48",
+          "kind": "speech",
+          "quote": "show them that we can build things together that are way better than anything we can build and deploy"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#curationist-art-search",
+      "type": "tool",
+      "title": "Curationist: a project helping people search art better and more accurately",
+      "statement": "Stacey Lantagne cited the Curationist project (transcribed 'curation test project'), discussed in earlier panels, as helping people search art better and more accurately, which she called great.",
+      "details": "Name corrected from 'curation test' using corpus.json, which lists Curationist as an organisation in this corpus.",
+      "concepts": [
+        "art-search",
+        "cultural-heritage",
+        "discovery"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy",
+        "heritage"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "medium",
+      "maturity": "not_stated",
+      "evidence_type": "not_stated",
+      "model_specificity": "not_stated",
+      "speaker": "Stacey Lantagne (Western New England University)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:27:54",
+          "kind": "speech",
+          "quote": "projects, like the curation test project that we've heard a lot about, were helping people being able to search art better and more accurately"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#ai-for-copyright-status",
+      "type": "solution",
+      "title": "Use AI to work out whether a work is public domain or which Creative Commons licence applies",
+      "statement": "Stacey Lantagne said she had heard of efforts to make it easy to figure out if something is in the public domain or what CC licence applies; many barriers arise when people can't figure out the copyright status of works, so it would be wonderful if AI could help with that.",
+      "concepts": [
+        "copyright-status",
+        "public-domain",
+        "rights-clearance",
+        "creative-commons"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy",
+        "open-culture"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "idea",
+      "evidence_type": "opinion",
+      "model_specificity": "not_stated",
+      "speaker": "Stacey Lantagne (Western New England University)",
+      "links": [
+        {
+          "rel": "agrees_with",
+          "to": "2023-09-13_02_culture-as-public-good#ai-helps-pick-cc-licences"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:27:54",
+          "kind": "speech",
+          "quote": "trying to make it easy to figure out if something you want to use is in the public domain, or what kind of Creative Commons licenses around it"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:27:54",
+          "kind": "speech",
+          "quote": "We have a lot of barriers that are set up when people can't figure out the copyright status of things"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#best-dataset-vs-taking-work",
+      "type": "trade_off",
+      "title": "AI is only as good as its training data: the best possible dataset versus not taking people's work",
+      "statement": "Stacey Lantagne said AI is as good as its dataset, and there is a tension between wanting the best dataset you can get for training and not wanting to steal people's stuff to make it. She suggested a lot of the balance is outreach.",
+      "concepts": [
+        "training-data",
+        "consent",
+        "data-quality",
+        "outreach"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Stacey Lantagne (Western New England University)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_02_culture-as-public-good#community-buy-in-fallback"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:27:54",
+          "kind": "speech",
+          "quote": "there's a tension between. You want to have the best data set that you can get for the training materials, but also not wanting to steal people's stuff"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:27:54",
+          "kind": "speech",
+          "quote": "I think a lot of that is, is outreach"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#ao3-scraping-reaction",
+      "type": "example",
+      "title": "AO3 fan works were scraped; creators felt personally victimised despite the work being public",
+      "statement": "Stacey Lantagne said AO3 fan creators' data was scraped (crediting 'Abby', likely Abbey Potter from an earlier panel, with saying that data online has been scraped). There was a big outcry; many felt personally victimised because although the community is public, they felt their work belonged to a community that understood its context and supported their creativity, and now it had moved into a context where they had lost all control.",
+      "details": "'Abby' is likely Abbey Potter (Library of Congress, panel 01); identified from first name only.",
+      "concepts": [
+        "web-scraping",
+        "fan-works",
+        "online-communities",
+        "consent"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy",
+        "fandom"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "anecdote",
+      "model_specificity": "not_applicable",
+      "speaker": "Stacey Lantagne (Western New England University)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:27:54",
+          "kind": "speech",
+          "quote": "I work with fan creators and our data got scraped"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:27:54",
+          "kind": "speech",
+          "quote": "a lot of them felt very personally victimized because this was work that they had put up"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:27:54",
+          "kind": "speech",
+          "quote": "they felt it was part of a community that understood the context of it that lifted it up that celebrated it that supported their creativity"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#context-collapse-from-scraping",
+      "type": "problem",
+      "title": "Crawling niche corners of the internet into one dataset strips works of context and intended audience",
+      "statement": "Stacey Lantagne said some corners of the internet still feel isolated and niche; crawling all of them into a centralised place removes things from their context and from the audience they were intended for. She acknowledged creators never really had control once work was online. She also cited 'Amanda' (likely Amanda Figueroa, earlier panel) on taking works out of their intended audience.",
+      "details": "'Context collapse' is the extractor's label; Lantagne spoke of 'removing things from context'.",
+      "concepts": [
+        "context-collapse",
+        "web-scraping",
+        "intended-audience",
+        "training-data"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy",
+        "fandom"
+      ],
+      "stance": "cautioned",
+      "framing": "generalised",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Stacey Lantagne (Western New England University)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_02_culture-as-public-good#ao3-scraping-reaction"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:27:54",
+          "kind": "speech",
+          "quote": "when you're just crawling all corners of the internet and bringing it into a centralized place, that's something to think about, too, is that you're removing things from context"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:27:54",
+          "kind": "speech",
+          "quote": "the truth is, they always had no control because they had it on the internet"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:27:54",
+          "kind": "speech",
+          "quote": "taking things out of their original intended audience is something to really consider"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#distrust-snowball",
+      "type": "problem",
+      "title": "Scraping causes a distrust snowball: people lock up their work and datasets get worse",
+      "statement": "Stacey Lantagne said that removing works from context causes a lack of trust, so builders don't get buy-in; people start locking up their work, which makes things worse and worse, a snowball effect.",
+      "concepts": [
+        "trust",
+        "data-availability",
+        "feedback-loop",
+        "web-scraping"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Stacey Lantagne (Western New England University)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_02_culture-as-public-good#context-collapse-from-scraping"
+        },
+        {
+          "rel": "refines",
+          "to": "2023-09-13_02_culture-as-public-good#best-dataset-vs-taking-work"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:27:54",
+          "kind": "speech",
+          "quote": "it causes like that lack of trust that then you don't get the buy in, and then you get worse and worse, because then people start locking up their stuff"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:27:54",
+          "kind": "speech",
+          "quote": "it becomes a snowball effect"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#dataset-reuse-responsibility-gap",
+      "type": "problem",
+      "title": "Generalisation breaks the link between data and intent: who is responsible when reused data violates its creator's wishes?",
+      "statement": "Yacine Jernite said AI's level of generalisation means people make a dataset with one intent and others then use it for a different purpose; the dataset maker may have done nothing wrong with respect to what the originator wanted, but it is unclear who is responsible when someone else misuses it, since the dataset already facilitated that use.",
+      "concepts": [
+        "dataset-reuse",
+        "accountability",
+        "purpose-limitation",
+        "data-governance"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "medium",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Yacine Jernite (Hugging Face)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:30:35",
+          "kind": "speech",
+          "quote": "Where I think is touching a lot of how we think about those questions is by that level of generalization"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:30:35",
+          "kind": "speech",
+          "quote": "there's a reason for the person making the data sets that maybe didn't do anything wrong with respect to what the originator wanted. But then who's responsible when someone else does it"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#teen-data-governance-session",
+      "type": "example",
+      "title": "Teenagers in a data-governance session split by gender on whether posted content is free to use",
+      "statement": "Yacine Jernite said that about a year earlier he ran a 1.5-hour data-governance session with teenagers, who had more to say than some of his colleagues. Asked 'if you put something on the internet, is it free for anyone to use?', answers were strongly gendered: many boys said yes, it's your problem now; the girls said no, they posted it for a purpose, to share with friends.",
+      "concepts": [
+        "data-governance",
+        "consent",
+        "gender-differences",
+        "public-perception"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy",
+        "education"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "numbers": [
+        {
+          "value": "an hour and a half",
+          "measures": "length of the data-governance session with teenagers",
+          "metric_type": "claimed"
+        },
+        {
+          "value": "about a year before the panel",
+          "measures": "when the teen session took place",
+          "metric_type": "claimed"
+        }
+      ],
+      "maturity": "not_applicable",
+      "evidence_type": "anecdote",
+      "model_specificity": "not_applicable",
+      "speaker": "Yacine Jernite (Hugging Face)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:30:35",
+          "kind": "speech",
+          "quote": "like a year ago, I did an hour and a half session on data governance with teenagers. And who had a lot more to say about it than some of my colleagues"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:30:35",
+          "kind": "speech",
+          "quote": "if you put something in the internet, is it free for anyone to use?"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:30:35",
+          "kind": "speech",
+          "quote": "a lot of the boys were saying, yes, of course, you did it like it. Now it's your problem. And the rest of the girls were like, No, I put it like for that purpose and to share with my friends"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#industry-rough-fair-use",
+      "type": "claim",
+      "title": "AI developers tend to assume everything online is free to use under a very rough definition of fair use",
+      "statement": "Yacine Jernite linked the teenagers' split to the AI industry, saying the people developing it tend to agree that online content is free to use as fair use, under a very, very rough definition of fair use. The passage is partly garbled.",
+      "details": "Garbled passage; reading follows the summary's interpretation.",
+      "concepts": [
+        "fair-use",
+        "training-data",
+        "industry-norms"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy",
+        "copyright"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "medium",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Yacine Jernite (Hugging Face)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_02_culture-as-public-good#teen-data-governance-session"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:30:35",
+          "kind": "speech",
+          "quote": "everybody agrees that it's free to use that it's fair use with a very, very rough definition of fair use, tends to be because like, the people developing our industry"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#licences-with-purpose",
+      "type": "open_question",
+      "title": "Licensing that allows openness but encodes purpose is still to be figured out",
+      "statement": "Yacine Jernite said much remains to be figured out about licensing that allows openness but still has purpose (transcribed 'proposed') encoded in it, and that Creative Commons is one of the organisations that started from analysing that question.",
+      "details": "'proposed' read as 'purpose' from context.",
+      "concepts": [
+        "open-licensing",
+        "purpose-limitation",
+        "responsible-ai-licences",
+        "creative-commons"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy",
+        "licensing"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "medium",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Yacine Jernite (Hugging Face)",
+      "links": [
+        {
+          "rel": "addresses",
+          "to": "2023-09-13_02_culture-as-public-good#dataset-reuse-responsibility-gap"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:30:35",
+          "kind": "speech",
+          "quote": "there's a lot need to figure out in terms of licensing that arose for openness, but still has proposed encoded in it. And we're still figuring out what that is"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#q-govern-ai-for-culture",
+      "type": "open_question",
+      "title": "How should AI be governed to get the culture we want, using lessons from commons and public-interest governance?",
+      "statement": "An audience member asked how AI should be governed so we have the culture we want, and what lessons from data governance, commons governance and other digital public infrastructure (licensing, well-governed public-interest projects) apply now, including the 'strange new conversation' about red teaming as public oversight.",
+      "concepts": [
+        "ai-governance",
+        "commons-governance",
+        "red-teaming",
+        "public-oversight"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "audience",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Audience member",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:33:02",
+          "kind": "speech",
+          "quote": "how can we govern AI such that we can have the culture that we want?"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:33:02",
+          "kind": "speech",
+          "quote": "this strange new conversation about red teaming as a public oversight thing"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#telecom-public-interest-standards",
+      "type": "solution",
+      "title": "Borrow public-interest regulatory standards from telecom (broadcasters, cable) for AI companies",
+      "statement": "Nicholas Garcia said concrete governance lessons come from telecom, where the US has long imposed public-interest requirements on broadcasters and different public-interest requirements on cable operators, and that it is worth considering how such regulatory structures could exist for AI companies.",
+      "concepts": [
+        "public-interest-regulation",
+        "telecom-regulation",
+        "ai-regulation",
+        "regulatory-analogy"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy",
+        "telecom-policy"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "idea",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Nicholas Garcia (Public Knowledge)",
+      "links": [
+        {
+          "rel": "addresses",
+          "to": "2023-09-13_02_culture-as-public-good#q-govern-ai-for-culture"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:34:13",
+          "kind": "speech",
+          "quote": "comes from other areas of telecom, where there have been things like public interest regulatory standards"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:34:13",
+          "kind": "speech",
+          "quote": "For broadcasters in the United States, there have been different kinds of public interest requirements for cable operators"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:34:13",
+          "kind": "speech",
+          "quote": "how those kinds of regulatory structures could exist for AI companies"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#public-sector-builds-ai",
+      "type": "claim",
+      "title": "It is not a done deal that AI belongs purely to private actors; the public sector can develop AI",
+      "statement": "Nicholas Garcia said it is not a done deal that AI must be purely the domain of private actors; there is room for public institutions to take part, and if AI is a critical piece of future digital public infrastructure, the public sector's role in developing it, in big or small ways, would help build governance and protect our values.",
+      "concepts": [
+        "public-ai",
+        "digital-public-infrastructure",
+        "public-sector"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Nicholas Garcia (Public Knowledge)",
+      "links": [
+        {
+          "rel": "addresses",
+          "to": "2023-09-13_02_culture-as-public-good#q-govern-ai-for-culture"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:34:13",
+          "kind": "speech",
+          "quote": "it's not a done deal that AI must be the domain purely of private actors that there is room for public institutions still to get in on this technology"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:34:13",
+          "kind": "speech",
+          "quote": "what role the public sector plays in developing AI and playing into the ecosystem in big or small ways"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#nairr",
+      "type": "resource",
+      "title": "US National AI Research Resource (proposed): public compute for research, preferring civil-rights and bias projects",
+      "statement": "Nicholas Garcia described the proposed US National AI Research Resource, which would extend public resource pools of computing and other resources to public institutions for research, with a built-in preference for projects addressing civil rights, bias and discrimination, and accountability and oversight of AI.",
+      "concepts": [
+        "nairr",
+        "public-compute",
+        "research-funding",
+        "public-ai"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy",
+        "us-policy"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "idea",
+      "evidence_type": "cited_research",
+      "model_specificity": "not_applicable",
+      "speaker": "Nicholas Garcia (Public Knowledge)",
+      "url_source": "not_captured",
+      "links": [
+        {
+          "rel": "example_of",
+          "to": "2023-09-13_02_culture-as-public-good#public-sector-builds-ai"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:34:13",
+          "kind": "speech",
+          "quote": "the United States is thinking about creating a national AI research resource, which would extend United States is like public resource pools in terms of computing"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:34:13",
+          "kind": "speech",
+          "quote": "a preference for projects that address issues like civil rights issues, like bias and discrimination issues"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#values-in-funding-criteria",
+      "type": "practice",
+      "title": "Build governance values into the criteria for funding AI research",
+      "statement": "Nicholas Garcia said building priorities such as civil rights, bias and accountability into the structure of how research is funded is a valuable way to put the principles and values we care about directly into the AI ecosystem, and that more such mechanisms are needed.",
+      "details": "General practice stated from Garcia's NAIRR example.",
+      "concepts": [
+        "research-funding",
+        "value-alignment",
+        "ai-governance",
+        "funding-criteria"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy"
+      ],
+      "stance": "recommended",
+      "framing": "generalised",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Nicholas Garcia (Public Knowledge)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_02_culture-as-public-good#nairr"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:34:13",
+          "kind": "speech",
+          "quote": "building those things into the structure of how you even do the funding of research is a valuable way to like build in the principles and values that we care about"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:34:13",
+          "kind": "speech",
+          "quote": "We need to think more about ways that we can do things like that."
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#perfect-enemy-of-good-governance",
+      "type": "practice",
+      "title": "Public-interest governance is never done perfectly: act when good enough and adjust as you go",
+      "statement": "Stacey Lantagne said she has never seen public-interest governance done perfectly because it is really difficult, so we shouldn't let the perfect be the enemy of the good: if it's good enough, make a move, even though that is scary because you don't want to make the wrong move, and keep adjusting as you go.",
+      "concepts": [
+        "iterative-governance",
+        "policy-making",
+        "decision-making"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Stacey Lantagne (Western New England University)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:36:12",
+          "kind": "speech",
+          "quote": "I've never seen it done perfectly. And I think that's because it's really difficult to do"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:36:12",
+          "kind": "speech",
+          "quote": "we don't want to let the perfect be the enemy of the good. Like, if it's good enough, let's do it"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:36:12",
+          "kind": "speech",
+          "quote": "you just got to keep doing, you know, adjusting I think as you go along"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#government-as-steward-balanced",
+      "type": "trade_off",
+      "title": "Government as steward of public goods, balanced against private interests",
+      "statement": "Stacey Lantagne said that if culture is a public good, government is in theory its steward and should be involved, but it must be balanced with private interests, despite her earlier arguments against capitalism. Hitting that middle-of-the-road balance is hard for humans, who are bad at maintaining balance.",
+      "concepts": [
+        "public-good",
+        "government-role",
+        "private-sector",
+        "balance"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Stacey Lantagne (Western New England University)",
+      "links": [
+        {
+          "rel": "refines",
+          "to": "2023-09-13_02_culture-as-public-good#public-sector-builds-ai"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:36:12",
+          "kind": "speech",
+          "quote": "if this is a public good, then the government is in theory, our steward of public goods"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:36:12",
+          "kind": "speech",
+          "quote": "we really need to balance the government with also the private interests, which I know I've been like fighting against capitalism"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:36:12",
+          "kind": "speech",
+          "quote": "you have to hit this like weird middle of the road balance, which is hard for humans to do"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#cable-competition-example",
+      "type": "example",
+      "title": "Cable competition: government long kept phone companies out of cable; when it stepped aside, prices moved",
+      "statement": "Stacey Lantagne recalled how long cable competition took: the government kept phone companies from competing on cable for a very long time, and when it got out of the way there was suddenly a lot of movement on cable prices. She used it to argue government involvement must be balanced with private interests.",
+      "concepts": [
+        "competition-policy",
+        "telecom-regulation",
+        "government-role"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy",
+        "telecom-policy",
+        "tech-history"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "anecdote",
+      "model_specificity": "not_applicable",
+      "speaker": "Stacey Lantagne (Western New England University)",
+      "links": [
+        {
+          "rel": "example_of",
+          "to": "2023-09-13_02_culture-as-public-good#government-as-steward-balanced"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:36:12",
+          "kind": "speech",
+          "quote": "how long it took cable competition to happen, right? The government was like, no, no, no, like, the phone companies can't be competing on cable"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:36:12",
+          "kind": "speech",
+          "quote": "they get out of the way, and all of a sudden had all this movement, on on on cable prices"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#ml-humility-learn-from-security",
+      "type": "practice",
+      "title": "Machine-learning practitioners need humility: learn from decades of security work instead of reinventing the wheel",
+      "statement": "Yacine Jernite said machine-learning people need more humility: people who have worked on security for decades say they have studied how to make things safe and secure, so ML should not reinvent the wheel and should practise more multidisciplinary work.",
+      "concepts": [
+        "multidisciplinary-practice",
+        "security",
+        "ai-safety",
+        "humility"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy",
+        "ml-practice"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Yacine Jernite (Hugging Face)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:37:48",
+          "kind": "speech",
+          "quote": "that would be more humility for machine learning people"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:37:48",
+          "kind": "speech",
+          "quote": "If you talk to anyone who has been working on security for the last few decades"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:37:48",
+          "kind": "speech",
+          "quote": "we have studied how to make things safe and secure. Don't reinvent the wheel"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#copyright-blunt-governance-tool",
+      "type": "claim",
+      "title": "Copyright has been the reflex AI governance model, but it is a very blunt tool",
+      "statement": "Brigitte Vézina said the reflex so far has been to look at copyright, almost exclusively, as the governance model for AI, and Creative Commons is often asked whether it could build that model (for access to works for training and the copyright status of AI outputs). But copyright is only one lens and a very blunt tool that doesn't reach the subtle nuances needed to regulate properly.",
+      "concepts": [
+        "copyright",
+        "ai-governance",
+        "governance-models"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy",
+        "copyright"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Brigitte Vézina (Creative Commons)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:38:09",
+          "kind": "speech",
+          "quote": "the reflex so far has been to look at copyright as the governance model, and almost exclusively copyright"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:38:09",
+          "kind": "speech",
+          "quote": "could Creative Commons build that new governance model, around access to works to train AI about around defining the copyright status of AI outputs"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:38:09",
+          "kind": "speech",
+          "quote": "copyright is only one lens to look at these issues. And it's a very blunt tool"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#multi-pronged-governance",
+      "type": "concept",
+      "title": "Multi-pronged AI governance: copyright plus a social safety net for artists, ethics and community norms",
+      "statement": "Brigitte Vézina said governance should take in concerns outside copyright's scope: a social safety net for artists, an ethical framework beyond copyright rules so decisions are 'good and not evil', and community norms worked out through practice and experience, with Creative Commons' community discussing solutions that reflect problems on the ground.",
+      "concepts": [
+        "ai-governance",
+        "social-safety-net",
+        "ethics",
+        "community-norms"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy",
+        "creative-economy"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "mc",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Brigitte Vézina (Creative Commons)",
+      "links": [
+        {
+          "rel": "alternative_to",
+          "to": "2023-09-13_02_culture-as-public-good#copyright-blunt-governance-tool"
+        },
+        {
+          "rel": "agrees_with",
+          "to": "2023-09-13_02_culture-as-public-good#progress-on-all-fronts"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:38:09",
+          "kind": "speech",
+          "quote": "we need the social net for, for artists, we need, you know, an ethical framework that goes beyond the rules of copyright"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:38:09",
+          "kind": "speech",
+          "quote": "we also want to foster community norms"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:38:09",
+          "kind": "speech",
+          "quote": "We want to see how the community can sort these issues through practice and through experience"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#q-fandom-counterculture-ai",
+      "type": "open_question",
+      "title": "What genuinely countercultural opportunities might generative AI create that we aren't seeing?",
+      "statement": "An audience member described fandom spaces like Archive of Our Own as one of the purest examples of counterculture to come out of the internet, with copyright architecture central to it, noting fan fiction predates the internet (photocopied, stapled Kirk/Spock zines swapped at 1970s conventions) but the internet made it a radical culture outsiders barely noticed. They asked what countercultural opportunities generative AI might create.",
+      "concepts": [
+        "counterculture",
+        "fan-works",
+        "online-communities"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy",
+        "fandom"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "audience",
+      "confidence": "high",
+      "numbers": [
+        {
+          "value": "the 70s",
+          "measures": "when Kirk/Spock fan zines were exchanged at conventions",
+          "metric_type": "claimed"
+        }
+      ],
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Audience member",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:40:00",
+          "kind": "speech",
+          "quote": "places like archive of our own as a response to media that is that is produced for public consumption are, to my mind was the one of the purest examples of counterculture"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:40:00",
+          "kind": "speech",
+          "quote": "photocopy and stapling, zines, the Kirk Spock fanfic, we would go to conventions to, you know, to exchange these in the 70s"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:40:00",
+          "kind": "speech",
+          "quote": "what kind of countercultural opportunities genuinely countercultural opportunities we might not be seen"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#cultivated-space-for-counterculture",
+      "type": "practice",
+      "title": "Countercultures thrive when given carefully cultivated, safe space to grow",
+      "statement": "Stacey Lantagne said fandom has always been pushed forward by groups facing resistance, and AO3 and OTW succeeded (though it is always an uphill battle) because space was carefully cultivated for a counterculture that had nowhere safe to grow and kept being thrown off other places. Such things happen anyway, but happen better when given space.",
+      "concepts": [
+        "counterculture",
+        "community-building",
+        "safe-spaces"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy",
+        "fandom"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "production",
+      "evidence_type": "production_experience",
+      "model_specificity": "not_applicable",
+      "speaker": "Stacey Lantagne (Western New England University)",
+      "links": [
+        {
+          "rel": "addresses",
+          "to": "2023-09-13_02_culture-as-public-good#q-fandom-counterculture-ai"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:42:00",
+          "kind": "speech",
+          "quote": "it was very carefully cultivated to, to encourage this sort of counter culture that didn't have a place to grow"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:42:00",
+          "kind": "speech",
+          "quote": "if you allow them space to grow, they happen better"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#many-tiny-cultures",
+      "type": "concept",
+      "title": "We all belong to many tiny cultures, not one behemoth 'culture'",
+      "statement": "Stacey Lantagne said we talk about culture as one behemoth everyone agrees on, but we actually belong to many tiny cultures; even within fandom two fans might not overlap at a convention. Talking about culture raises the question of whose culture is meant.",
+      "concepts": [
+        "cultural-diversity",
+        "subcultures",
+        "representation"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy"
+      ],
+      "stance": "neutral",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Stacey Lantagne (Western New England University)",
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:42:00",
+          "kind": "speech",
+          "quote": "we keep talking about culture. Like it's this like behemoth thing"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:42:00",
+          "kind": "speech",
+          "quote": "we all belong to many married tiny cultures"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:42:00",
+          "kind": "speech",
+          "quote": "talking about culture, I think opens question of like, what culture who is culture?"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#ai-flattens-culture",
+      "type": "prediction",
+      "title": "AI trained on niche communities could pull them back into the mainstream and flatten culture",
+      "statement": "Stacey Lantagne said part of fans' outcry against their works being used in a ChatGPT dataset was the feeling that a maligned, belittled and mocked culture had found a place to grow, and AI would steal it, bring it back into the bigger culture and flatten it, leaving a flatter version of culture. She said she doesn't know whether that will happen.",
+      "concepts": [
+        "cultural-homogenisation",
+        "fan-works",
+        "training-data",
+        "subcultures"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy",
+        "fandom"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Stacey Lantagne (Western New England University)",
+      "caveats": [
+        "Speaker unsure whether it will happen"
+      ],
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_02_culture-as-public-good#many-tiny-cultures"
+        },
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_02_culture-as-public-good#ao3-scraping-reaction"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:42:00",
+          "kind": "speech",
+          "quote": "there was a lot of outcry against their works being used for a dataset for a chat GPT"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:42:00",
+          "kind": "speech",
+          "quote": "we feel like a culture that has been maligned and belittled and mocked and we found a place where we can grow"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:42:00",
+          "kind": "speech",
+          "quote": "bring us right back to the to the bigger culture and flatten this out, right that at the end, what we end up with is like a flatter version of culture"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#make-space-not-predict",
+      "type": "practice",
+      "title": "Don't try to predict where counterculture will come from; make space for people's projects",
+      "statement": "Yacine Jernite said we don't need to predict where things will go as long as we make space for people to build projects.",
+      "details": "Phrase partly garbled ('where to go from home to go to bed').",
+      "concepts": [
+        "counterculture",
+        "openness",
+        "innovation-space"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "medium",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Yacine Jernite (Hugging Face)",
+      "links": [
+        {
+          "rel": "addresses",
+          "to": "2023-09-13_02_culture-as-public-good#q-fandom-counterculture-ai"
+        },
+        {
+          "rel": "agrees_with",
+          "to": "2023-09-13_02_culture-as-public-good#cultivated-space-for-counterculture"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:44:02",
+          "kind": "speech",
+          "quote": "we don't need to predict where to go from home to go to bed as long as we make space for people to be on projects"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#wikipedia-could-not-start-today",
+      "type": "claim",
+      "title": "Wikipedia probably couldn't start today, because a few players control the whole AI development chain",
+      "statement": "Yacine Jernite said Wikipedia is an amazing resource but he doesn't think it would happen if started now, because of the concentration of control: a few actors control the whole development chain of AI systems and have the power to decide what comes in at each stage, making it hard to leave room for such projects to emerge.",
+      "details": "Turn cut off mid-sentence ('within if').",
+      "concepts": [
+        "wikipedia",
+        "market-concentration",
+        "commons",
+        "ai-value-chain"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy"
+      ],
+      "stance": "cautioned",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "medium",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Yacine Jernite (Hugging Face)",
+      "links": [
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_02_culture-as-public-good#make-space-not-predict"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:44:02",
+          "kind": "speech",
+          "quote": "One example I keep going back to is Wikipedia is that amazing resource that people are using right now. I don't think it would happen right now"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:44:02",
+          "kind": "speech",
+          "quote": "controlling the whole development chains and having the power to decide what's going to come in at each of those stages"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#wikipedia-hopeful-example",
+      "type": "example",
+      "title": "Wikipedia turned out better than expected: once avoided, now 'the only place on the internet I trust'",
+      "statement": "Stacey Lantagne said she had written down Wikipedia (transcribed 'the PDF') as her one example of something that turned out better than she expected, giving her hope: in the early days everyone said not to use it, and now it is the only place on the internet she trusts.",
+      "details": "'the PDF' read as Wikipedia following Jernite's preceding mention.",
+      "concepts": [
+        "wikipedia",
+        "commons",
+        "trust"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy"
+      ],
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "medium",
+      "maturity": "not_applicable",
+      "evidence_type": "anecdote",
+      "model_specificity": "not_applicable",
+      "speaker": "Stacey Lantagne (Western New England University)",
+      "links": [
+        {
+          "rel": "contradicts",
+          "to": "2023-09-13_02_culture-as-public-good#search-engines-promise-failed",
+          "note": "A technology promise that turned out better than expected"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:44:47",
+          "kind": "speech",
+          "quote": "I literally wrote down with the PDF is my one my one example of something I thought turned out better than I thought it was going to turn out"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:44:47",
+          "kind": "speech",
+          "quote": "in the early days everyone's like don't go to PDFs the only place on the internet I trust"
+        }
+      ]
+    },
+    {
+      "id": "2023-09-13_02_culture-as-public-good#ai-lays-bare-culture-builds-on-culture",
+      "type": "prediction",
+      "title": "AI as counterculture: it lays bare that all culture builds on other culture",
+      "statement": "Nicholas Garcia said a countercultural opportunity with AI, related to fandom, is that it lays bare in a radical way that all culture and creativity is built on other culture, a core idea of the sharing and openness community, offering a chance to stop pretending that works spring fully formed out of individuals' heads or movie studios. AI can also promote openness as people see the collective benefit of sharing.",
+      "concepts": [
+        "remix-culture",
+        "counterculture",
+        "authorship",
+        "openness"
+      ],
+      "tags": [
+        "generative-ai",
+        "culture",
+        "ai-policy",
+        "open-culture"
+      ],
+      "stance": "recommended",
+      "framing": "speaker",
+      "provenance": "said",
+      "attribution": "speaker",
+      "confidence": "high",
+      "maturity": "not_applicable",
+      "evidence_type": "opinion",
+      "model_specificity": "not_applicable",
+      "speaker": "Nicholas Garcia (Public Knowledge)",
+      "links": [
+        {
+          "rel": "addresses",
+          "to": "2023-09-13_02_culture-as-public-good#q-fandom-counterculture-ai"
+        },
+        {
+          "rel": "builds_on",
+          "to": "2023-09-13_02_culture-as-public-good#ai-revives-commons-excitement"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:45:07",
+          "kind": "speech",
+          "quote": "this idea of people really coming to terms with the fact that all culture is built on other culture"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:45:07",
+          "kind": "speech",
+          "quote": "AI is maybe like laying bare some of this in a really radical way"
+        },
+        {
+          "source": "sources/talks/2023-09-13_02_culture-as-public-good.md",
+          "ts": "00:45:07",
+          "kind": "speech",
+          "quote": "stop pretending like stuff just springs out of people's heads or more accurately like movie studios fully formed"
+        }
+      ]
+    }
+  ]
+}

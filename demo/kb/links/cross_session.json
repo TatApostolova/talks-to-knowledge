@@ -1,0 +1,203 @@
+{
+  "note": "Reviewed cross-panel links (Pass 2). Labels are the reviewer's interpretation from item statements, not something the speakers said. Reviewed by claude-opus-5-5 on 2026-12-18 from kb/links/candidates.json.",
+  "links": [
+    {
+      "src": "2023-09-13_05_creativity-and-collaboration#existing-power-structures-carry-into-ai-tools",
+      "rel": "agrees_with",
+      "dst": "2023-09-13_06_users-as-creators#use-genai-norm-bias-to-interrogate-structures",
+      "note": "Both see existing power structures carried into or exposed by generative AI."
+    },
+    {
+      "src": "2023-09-13_03_fair-remuneration#source-data-breakdown-for-outputs",
+      "rel": "contradicts",
+      "dst": "2023-09-13_04_copyright-and-open-data#true-attribution-technically-impossible",
+      "note": "Feasibility tension: a per-output source breakdown is proposed in one panel; another panellist says outputs cannot currently be tied back to their inputs."
+    },
+    {
+      "src": "2023-09-13_03_fair-remuneration#map-the-roots-transparency",
+      "rel": "contradicts",
+      "dst": "2023-09-13_04_copyright-and-open-data#true-attribution-technically-impossible",
+      "note": "Same tension: a 'map of the roots' is asked for; another panellist says technical attribution is not currently possible."
+    },
+    {
+      "src": "2023-09-13_01_digital-transformation#funders-should-fund-open-ai-infrastructure",
+      "rel": "agrees_with",
+      "dst": "2023-09-13_07_diversity-and-cultural-identity#cultural-dataset-building-needs-systematic-funding",
+      "note": "Both say cultural AI work needs systematic, public or philanthropic funding."
+    },
+    {
+      "src": "2023-09-13_02_culture-as-public-good#stay-excited-while-acknowledging-work",
+      "rel": "agrees_with",
+      "dst": "2023-09-13_03_fair-remuneration#reject-dystopic-lens",
+      "note": "Both argue for staying hopeful about AI rather than adopting a dystopian frame."
+    },
+    {
+      "src": "2023-09-13_01_digital-transformation#access-mission-so-ai-is-good-undercooked",
+      "rel": "agrees_with",
+      "dst": "2023-09-13_02_culture-as-public-good#worry-ai-same-path",
+      "note": "Both are sceptical that wider access automatically makes AI good for culture."
+    },
+    {
+      "src": "2023-09-13_01_digital-transformation#access-mission-so-ai-is-good-undercooked",
+      "rel": "agrees_with",
+      "dst": "2023-09-13_02_culture-as-public-good#search-engines-promise-failed",
+      "note": "Both cite the gap between promised access and what earlier technologies delivered."
+    },
+    {
+      "src": "2023-09-13_04_copyright-and-open-data#collective-creative-livelihoods-at-stake",
+      "rel": "agrees_with",
+      "dst": "2023-09-13_06_users-as-creators#fair-use-versus-caring-for-artists",
+      "note": "Both frame the AI and copyright debate as a question of creative labour and livelihoods."
+    },
+    {
+      "src": "2023-09-13_04_copyright-and-open-data#collective-creative-livelihoods-at-stake",
+      "rel": "agrees_with",
+      "dst": "2023-09-13_06_users-as-creators#ai-copyright-debate-is-a-labour-issue",
+      "note": "Both frame the AI and copyright debate as a labour issue."
+    },
+    {
+      "src": "2023-09-13_01_digital-transformation#expert-review-loop-for-shifting-terminology",
+      "rel": "agrees_with",
+      "dst": "2023-09-13_07_diversity-and-cultural-identity#keep-machine-metadata-separate-from-human-metadata",
+      "note": "Both keep humans in control of machine-generated metadata: expert review loop vs separate storage and display."
+    },
+    {
+      "src": "2023-09-13_02_culture-as-public-good#free-products-hidden-costs",
+      "rel": "agrees_with",
+      "dst": "2023-09-13_03_fair-remuneration#global-south-pays-with-information",
+      "note": "Both: 'free' services are paid for with data, privacy or cultural capital."
+    },
+    {
+      "src": "2023-09-13_02_culture-as-public-good#ai-revives-commons-excitement",
+      "rel": "agrees_with",
+      "dst": "2023-09-13_05_creativity-and-collaboration#public-gpu-allocation-for-commons",
+      "note": "Publicly secured compute is one concrete form of the shared digital public infrastructure the other panellist hopes AI revives."
+    },
+    {
+      "src": "2023-09-13_05_creativity-and-collaboration#hire-artists-to-give-tool-feedback",
+      "rel": "agrees_with",
+      "dst": "2023-09-13_07_diversity-and-cultural-identity#cross-disciplinary-stewardship-of-cultural-heritage",
+      "note": "Both argue for bringing artists and other disciplines into AI and heritage work."
+    },
+    {
+      "src": "2023-09-13_04_copyright-and-open-data#norms-faster-than-law",
+      "rel": "agrees_with",
+      "dst": "2023-09-13_05_creativity-and-collaboration#balance-bargaining-power-reduce-exploitation",
+      "note": "Both see norms (not only law) as a lever for shaping AI use."
+    },
+    {
+      "src": "2023-09-13_03_fair-remuneration#hybrid-pipelines-jasper-johns",
+      "rel": "agrees_with",
+      "dst": "2023-09-13_06_users-as-creators#iterative-ai-art-workflow",
+      "note": "Both describe artists chaining and reworking AI output across tools rather than using raw output."
+    },
+    {
+      "src": "2023-09-13_02_culture-as-public-good#ai-revives-commons-excitement",
+      "rel": "refines",
+      "dst": "2023-09-13_06_users-as-creators#open-movement-caught-up-late-on-decolonisation",
+      "note": "Caveat on the open-movement principles one panellist hopes AI revives: the movement was late on decolonisation."
+    },
+    {
+      "src": "2023-09-13_02_culture-as-public-good#ai-revives-commons-excitement",
+      "rel": "contradicts",
+      "dst": "2023-09-13_04_copyright-and-open-data#loss-of-control-discourages-sharing",
+      "note": "Opposite expectations: AI could revive excitement for sharing, or loss of control could discourage sharing."
+    },
+    {
+      "src": "2023-09-13_02_culture-as-public-good#community-curated-language-data",
+      "rel": "agrees_with",
+      "dst": "2023-09-13_07_diversity-and-cultural-identity#ask-communities-for-permission-and-collaboration",
+      "note": "Both make community participation and permission a condition for using a community's material."
+    },
+    {
+      "src": "2023-09-13_02_culture-as-public-good#community-buy-in-fallback",
+      "rel": "agrees_with",
+      "dst": "2023-09-13_07_diversity-and-cultural-identity#ask-communities-for-permission-and-collaboration",
+      "note": "Both: communicate with communities and get their buy-in or permission."
+    },
+    {
+      "src": "2023-09-13_02_culture-as-public-good#ai-lays-bare-culture-builds-on-culture",
+      "rel": "refines",
+      "dst": "2023-09-13_04_copyright-and-open-data#everything-is-a-remix-keeps-authorship",
+      "note": "'All culture builds on culture' is qualified: remix does not mean discarding authorship, citation or labour."
+    },
+    {
+      "src": "2023-09-13_01_digital-transformation#stakeholder-mapping-incl-data-subjects-and-labellers",
+      "rel": "agrees_with",
+      "dst": "2023-09-13_04_copyright-and-open-data#most-at-risk-deserve-seat-at-table",
+      "note": "Both: include the people affected by or depicted in the data as stakeholders."
+    },
+    {
+      "src": "2023-09-13_03_fair-remuneration#map-the-roots-transparency",
+      "rel": "agrees_with",
+      "dst": "2023-09-13_07_diversity-and-cultural-identity#apply-sharing-protocols-at-ai-ingestion",
+      "note": "Both want consent and context carried into AI ingestion: visible roots, community sharing protocols."
+    },
+    {
+      "src": "2023-09-13_01_digital-transformation#stakeholder-mapping-incl-data-subjects-and-labellers",
+      "rel": "agrees_with",
+      "dst": "2023-09-13_06_users-as-creators#engage-power-questions-early",
+      "note": "Both: engage power and consent questions at the start of an AI project."
+    },
+    {
+      "src": "2023-09-13_03_fair-remuneration#transparency-over-payment",
+      "rel": "agrees_with",
+      "dst": "2023-09-13_07_diversity-and-cultural-identity#press-big-tech-for-training-data-transparency",
+      "note": "Artists want to know where their images go; institutions should press for training-data transparency."
+    },
+    {
+      "src": "2023-09-13_05_creativity-and-collaboration#bargaining-power-will-dictate-genai",
+      "rel": "agrees_with",
+      "dst": "2023-09-13_06_users-as-creators#engage-power-questions-early",
+      "note": "Both centre power and bargaining power in AI conversations."
+    },
+    {
+      "src": "2023-09-13_02_culture-as-public-good#values-in-funding-criteria",
+      "rel": "agrees_with",
+      "dst": "2023-09-13_06_users-as-creators#engage-power-questions-early",
+      "note": "Both build values and power questions into AI work from the start (funding criteria, early engagement)."
+    }
+  ],
+  "reviewed_none": [
+    {
+      "a": "2023-09-13_01_digital-transformation#staff-facing-ai-first-lower-risk",
+      "b": "2023-09-13_03_fair-remuneration#indemnity-as-commercial-necessity"
+    },
+    {
+      "a": "2023-09-13_01_digital-transformation#slow-down-wait-or-experiment",
+      "b": "2023-09-13_03_fair-remuneration#indemnity-as-commercial-necessity"
+    },
+    {
+      "a": "2023-09-13_05_creativity-and-collaboration#writers-should-engage-with-language-tools",
+      "b": "2023-09-13_07_diversity-and-cultural-identity#cross-disciplinary-stewardship-of-cultural-heritage"
+    },
+    {
+      "a": "2023-09-13_03_fair-remuneration#rhizomatic-perspectives",
+      "b": "2023-09-13_06_users-as-creators#iterative-ai-art-workflow"
+    },
+    {
+      "a": "2023-09-13_03_fair-remuneration#stop-saying-ai",
+      "b": "2023-09-13_05_creativity-and-collaboration#misplaced-focus-on-selling-and-deception"
+    },
+    {
+      "a": "2023-09-13_06_users-as-creators#showcase-ai-art-process",
+      "b": "2023-09-13_07_diversity-and-cultural-identity#press-big-tech-for-training-data-transparency"
+    },
+    {
+      "a": "2023-09-13_06_users-as-creators#showcase-ai-art-process",
+      "b": "2023-09-13_07_diversity-and-cultural-identity#keep-machine-metadata-separate-from-human-metadata"
+    },
+    {
+      "a": "2023-09-13_04_copyright-and-open-data#true-attribution-technically-impossible",
+      "b": "2023-09-13_07_diversity-and-cultural-identity#press-big-tech-for-training-data-transparency"
+    },
+    {
+      "a": "2023-09-13_04_copyright-and-open-data#true-attribution-technically-impossible",
+      "b": "2023-09-13_07_diversity-and-cultural-identity#keep-machine-metadata-separate-from-human-metadata"
+    },
+    {
+      "a": "2023-09-13_01_digital-transformation#nypl-ai-working-group",
+      "b": "2023-09-13_06_users-as-creators#engage-power-questions-early"
+    }
+  ]
+}
